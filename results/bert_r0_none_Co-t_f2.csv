@@ -1,0 +1,3 @@
+student,model,cond,rep,fold,split,sec,f1,acc,tau
+indobert-ft,Co-teaching,none,0,2,clean,509.9,0.7842056932966024,0.8764044943820225,0.07627118644067798
+indobert-ft,Co-teaching,none,0,2,perturbed,509.9,0.7724242424242425,0.8651685393258427,0.07627118644067798

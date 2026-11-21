@@ -1,0 +1,5 @@
+student,model,cond,rep,fold,split,sec,f1,acc,n_removed
+indobert-ft,Gold-trained,none,0,0,clean,226.4,0.8054899903837747,0.898876404494382,
+indobert-ft,Gold-trained,none,0,0,perturbed,226.4,0.8054899903837747,0.898876404494382,
+indobert-ft,CL,none,0,0,clean,202.7,0.7238236018723824,0.8539325842696629,20.0
+indobert-ft,CL,none,0,0,perturbed,202.7,0.7197176684881602,0.8426966292134831,20.0

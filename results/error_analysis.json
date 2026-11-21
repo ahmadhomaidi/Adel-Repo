@@ -1,0 +1,457 @@
+{
+ "n_tech": 102,
+ "n_tech_neg": 52,
+ "n_tech_neu": 36,
+ "teacher_neg_as_neu": 24,
+ "teacher_neg_as_neu_tech": 21,
+ "teacher_neg_as_neu_highstar": 16,
+ "teacher_neg_as_neu_conf90": 11,
+ "teacher_neg_recall_tech": 0.5769230769230769,
+ "by_model": {
+  "emb|ADEL-Sent v1": {
+   "neg_recall": 0.5070422535211268,
+   "tech_neg_recall": 0.4807692307692308,
+   "neg_as_neu": 29,
+   "teacher_err_fixed": 31,
+   "teacher_correct_broken": 22,
+   "neutral_precision": 0.5795454545454546
+  },
+  "emb|ADEL-Sent v2": {
+   "neg_recall": 0.5211267605633803,
+   "tech_neg_recall": 0.5,
+   "neg_as_neu": 29,
+   "teacher_err_fixed": 26,
+   "teacher_correct_broken": 19,
+   "neutral_precision": 0.5591397849462365
+  },
+  "emb|CL": {
+   "neg_recall": 0.5774647887323944,
+   "tech_neg_recall": 0.5576923076923077,
+   "neg_as_neu": 27,
+   "teacher_err_fixed": 23,
+   "teacher_correct_broken": 18,
+   "neutral_precision": 0.5360824742268041
+  },
+  "emb|Co-teaching": {
+   "neg_recall": 0.6056338028169014,
+   "tech_neg_recall": 0.5769230769230769,
+   "neg_as_neu": 26,
+   "teacher_err_fixed": 21,
+   "teacher_correct_broken": 18,
+   "neutral_precision": 0.5252525252525253
+  },
+  "emb|DivideMix-lite": {
+   "neg_recall": 0.5211267605633803,
+   "tech_neg_recall": 0.5192307692307693,
+   "neg_as_neu": 27,
+   "teacher_err_fixed": 27,
+   "teacher_correct_broken": 19,
+   "neutral_precision": 0.574468085106383
+  },
+  "emb|Gold-trained (upper bound)": {
+   "neg_recall": 0.7464788732394366,
+   "tech_neg_recall": 0.8269230769230769,
+   "neg_as_neu": 14,
+   "teacher_err_fixed": 42,
+   "teacher_correct_broken": 28,
+   "neutral_precision": 0.6451612903225806
+  },
+  "emb|Silver-hard": {
+   "neg_recall": 0.5633802816901409,
+   "tech_neg_recall": 0.5384615384615384,
+   "neg_as_neu": 28,
+   "teacher_err_fixed": 24,
+   "teacher_correct_broken": 17,
+   "neutral_precision": 0.5473684210526316
+  },
+  "emb|Silver-hard + CB": {
+   "neg_recall": 0.5774647887323944,
+   "tech_neg_recall": 0.5576923076923077,
+   "neg_as_neu": 27,
+   "teacher_err_fixed": 22,
+   "teacher_correct_broken": 17,
+   "neutral_precision": 0.5408163265306123
+  },
+  "emb|Star heuristic": {
+   "neg_recall": 0.4647887323943662,
+   "tech_neg_recall": 0.4423076923076923,
+   "neg_as_neu": 12,
+   "teacher_err_fixed": 36,
+   "teacher_correct_broken": 67,
+   "neutral_precision": 0.41935483870967744
+  },
+  "emb|Teacher (zero-shot)": {
+   "neg_recall": 0.6338028169014085,
+   "tech_neg_recall": 0.5769230769230769,
+   "neg_as_neu": 24,
+   "teacher_err_fixed": 0,
+   "teacher_correct_broken": 0,
+   "neutral_precision": 0.5104166666666666
+  },
+  "hybrid|ADEL-Sent v1": {
+   "neg_recall": 0.49295774647887325,
+   "tech_neg_recall": 0.4423076923076923,
+   "neg_as_neu": 32,
+   "teacher_err_fixed": 32,
+   "teacher_correct_broken": 18,
+   "neutral_precision": 0.5824175824175825
+  },
+  "hybrid|ADEL-Sent v2": {
+   "neg_recall": 0.5211267605633803,
+   "tech_neg_recall": 0.5,
+   "neg_as_neu": 29,
+   "teacher_err_fixed": 32,
+   "teacher_correct_broken": 20,
+   "neutral_precision": 0.5760869565217391
+  },
+  "hybrid|CL": {
+   "neg_recall": 0.5492957746478874,
+   "tech_neg_recall": 0.5384615384615384,
+   "neg_as_neu": 27,
+   "teacher_err_fixed": 29,
+   "teacher_correct_broken": 18,
+   "neutral_precision": 0.5684210526315789
+  },
+  "hybrid|Co-teaching": {
+   "neg_recall": 0.5915492957746479,
+   "tech_neg_recall": 0.5576923076923077,
+   "neg_as_neu": 26,
+   "teacher_err_fixed": 27,
+   "teacher_correct_broken": 17,
+   "neutral_precision": 0.5638297872340425
+  },
+  "hybrid|DivideMix-lite": {
+   "neg_recall": 0.4647887323943662,
+   "tech_neg_recall": 0.4807692307692308,
+   "neg_as_neu": 31,
+   "teacher_err_fixed": 33,
+   "teacher_correct_broken": 22,
+   "neutral_precision": 0.5760869565217391
+  },
+  "hybrid|Gold-trained (upper bound)": {
+   "neg_recall": 0.7887323943661971,
+   "tech_neg_recall": 0.8653846153846154,
+   "neg_as_neu": 10,
+   "teacher_err_fixed": 46,
+   "teacher_correct_broken": 22,
+   "neutral_precision": 0.7454545454545455
+  },
+  "hybrid|Silver-hard": {
+   "neg_recall": 0.5492957746478874,
+   "tech_neg_recall": 0.5192307692307693,
+   "neg_as_neu": 28,
+   "teacher_err_fixed": 32,
+   "teacher_correct_broken": 16,
+   "neutral_precision": 0.5888888888888889
+  },
+  "hybrid|Silver-hard + CB": {
+   "neg_recall": 0.6056338028169014,
+   "tech_neg_recall": 0.5769230769230769,
+   "neg_as_neu": 25,
+   "teacher_err_fixed": 27,
+   "teacher_correct_broken": 16,
+   "neutral_precision": 0.5698924731182796
+  },
+  "hybrid|Star heuristic": {
+   "neg_recall": 0.4647887323943662,
+   "tech_neg_recall": 0.4423076923076923,
+   "neg_as_neu": 12,
+   "teacher_err_fixed": 36,
+   "teacher_correct_broken": 67,
+   "neutral_precision": 0.41935483870967744
+  },
+  "hybrid|Teacher (zero-shot)": {
+   "neg_recall": 0.6338028169014085,
+   "tech_neg_recall": 0.5769230769230769,
+   "neg_as_neu": 24,
+   "teacher_err_fixed": 0,
+   "teacher_correct_broken": 0,
+   "neutral_precision": 0.5104166666666666
+  },
+  "tfidf|ADEL-Sent v1": {
+   "neg_recall": 0.36619718309859156,
+   "tech_neg_recall": 0.38461538461538464,
+   "neg_as_neu": 35,
+   "teacher_err_fixed": 37,
+   "teacher_correct_broken": 32,
+   "neutral_precision": 0.5591397849462365
+  },
+  "tfidf|ADEL-Sent v2": {
+   "neg_recall": 0.38028169014084506,
+   "tech_neg_recall": 0.40384615384615385,
+   "neg_as_neu": 36,
+   "teacher_err_fixed": 35,
+   "teacher_correct_broken": 30,
+   "neutral_precision": 0.5416666666666666
+  },
+  "tfidf|CL": {
+   "neg_recall": 0.4225352112676056,
+   "tech_neg_recall": 0.4423076923076923,
+   "neg_as_neu": 35,
+   "teacher_err_fixed": 34,
+   "teacher_correct_broken": 38,
+   "neutral_precision": 0.4953271028037383
+  },
+  "tfidf|Co-teaching": {
+   "neg_recall": 0.5352112676056338,
+   "tech_neg_recall": 0.5384615384615384,
+   "neg_as_neu": 29,
+   "teacher_err_fixed": 36,
+   "teacher_correct_broken": 38,
+   "neutral_precision": 0.5145631067961165
+  },
+  "tfidf|DivideMix-lite": {
+   "neg_recall": 0.323943661971831,
+   "tech_neg_recall": 0.36538461538461536,
+   "neg_as_neu": 37,
+   "teacher_err_fixed": 34,
+   "teacher_correct_broken": 37,
+   "neutral_precision": 0.5096153846153846
+  },
+  "tfidf|Gold-trained (upper bound)": {
+   "neg_recall": 0.676056338028169,
+   "tech_neg_recall": 0.8076923076923077,
+   "neg_as_neu": 8,
+   "teacher_err_fixed": 44,
+   "teacher_correct_broken": 32,
+   "neutral_precision": 0.8095238095238095
+  },
+  "tfidf|Silver-hard": {
+   "neg_recall": 0.4084507042253521,
+   "tech_neg_recall": 0.4230769230769231,
+   "neg_as_neu": 34,
+   "teacher_err_fixed": 41,
+   "teacher_correct_broken": 35,
+   "neutral_precision": 0.550561797752809
+  },
+  "tfidf|Silver-hard + CB": {
+   "neg_recall": 0.5492957746478874,
+   "tech_neg_recall": 0.5576923076923077,
+   "neg_as_neu": 28,
+   "teacher_err_fixed": 39,
+   "teacher_correct_broken": 30,
+   "neutral_precision": 0.5510204081632653
+  },
+  "tfidf|Star heuristic": {
+   "neg_recall": 0.4647887323943662,
+   "tech_neg_recall": 0.4423076923076923,
+   "neg_as_neu": 12,
+   "teacher_err_fixed": 36,
+   "teacher_correct_broken": 67,
+   "neutral_precision": 0.41935483870967744
+  },
+  "tfidf|Teacher (zero-shot)": {
+   "neg_recall": 0.6338028169014085,
+   "tech_neg_recall": 0.5769230769230769,
+   "neg_as_neu": 24,
+   "teacher_err_fixed": 0,
+   "teacher_correct_broken": 0,
+   "neutral_precision": 0.5104166666666666
+  }
+ },
+ "examples": [
+  {
+   "cat": "fixed",
+   "text": "Gmna jika nomor yang ada di data sudah tidak aktif???",
+   "star": 3,
+   "gold": "neutral",
+   "teacher": "negative",
+   "teacher_conf": 0.8865,
+   "silver_hard": "neutral",
+   "adel_v2": "neutral",
+   "gold_trained": "neutral"
+  },
+  {
+   "cat": "fixed",
+   "text": "Mohon maap saya duabersaudara tpi kok yg muncul hanya punya adek yah?",
+   "star": 3,
+   "gold": "neutral",
+   "teacher": "negative",
+   "teacher_conf": 0.789,
+   "silver_hard": "neutral",
+   "adel_v2": "neutral",
+   "gold_trained": "negative"
+  },
+  {
+   "cat": "fixed",
+   "text": "Ini aplksinya kok gak bisa login trus kode vrivksinya gak muncul²ini gimna",
+   "star": 1,
+   "gold": "negative",
+   "teacher": "neutral",
+   "teacher_conf": 0.9068,
+   "silver_hard": "neutral",
+   "adel_v2": "negative",
+   "gold_trained": "negative"
+  },
+  {
+   "cat": "fixed",
+   "text": "Tidak bisa login",
+   "star": 4,
+   "gold": "negative",
+   "teacher": "neutral",
+   "teacher_conf": 0.8371,
+   "silver_hard": "negative",
+   "adel_v2": "negative",
+   "gold_trained": "negative"
+  },
+  {
+   "cat": "fixed",
+   "text": "Bagus nma kurang bagus",
+   "star": 1,
+   "gold": "positive",
+   "teacher": "negative",
+   "teacher_conf": 0.9921,
+   "silver_hard": "positive",
+   "adel_v2": "positive",
+   "gold_trained": "positive"
+  },
+  {
+   "cat": "fixed",
+   "text": "Bagu apliksai ini",
+   "star": 5,
+   "gold": "positive",
+   "teacher": "negative",
+   "teacher_conf": 0.4991,
+   "silver_hard": "positive",
+   "adel_v2": "positive",
+   "gold_trained": "positive"
+  },
+  {
+   "cat": "still_wrong",
+   "text": "Berkali kali masuk ga bisa,, mohon pencerahan nya🙏 sdah pkai lupa pasword jga ga bisa..",
+   "star": 4,
+   "gold": "negative",
+   "teacher": "neutral",
+   "teacher_conf": 0.7983,
+   "silver_hard": "neutral",
+   "adel_v2": "neutral",
+   "gold_trained": "negative"
+  },
+  {
+   "cat": "still_wrong",
+   "text": "Blom nyobak siihh tapi udah ngasih bintang 5",
+   "star": 5,
+   "gold": "neutral",
+   "teacher": "positive",
+   "teacher_conf": 0.9271,
+   "silver_hard": "negative",
+   "adel_v2": "negative",
+   "gold_trained": "negative"
+  },
+  {
+   "cat": "still_wrong",
+   "text": "Nomor yang terdaftar tidak bisa login, padahal sudah ganti password baru. Mohon solusinya",
+   "star": 3,
+   "gold": "negative",
+   "teacher": "neutral",
+   "teacher_conf": 0.9642,
+   "silver_hard": "neutral",
+   "adel_v2": "neutral",
+   "gold_trained": "negative"
+  },
+  {
+   "cat": "still_wrong",
+   "text": "Sudah log in pake nomer yg terdaftar tapi gak bisa, sudah dicoba lupa password masih saja gk bisa,itu gimana mohon penjelasannya?? terimakasih",
+   "star": 2,
+   "gold": "negative",
+   "teacher": "neutral",
+   "teacher_conf": 0.604,
+   "silver_hard": "neutral",
+   "adel_v2": "neutral",
+   "gold_trained": "negative"
+  },
+  {
+   "cat": "still_wrong",
+   "text": "Assalamualaikum admin. Log in nya sush msh gk bisa². Biasanya ad dftar dlu gtu. Untuk data awal daftar baiknya dikeluarkan bkan dgn nomor. Tp ckup nma dan no induk santri. Karena nomor kdg jg suka ganti. Kita jg lupa nmer mana yg sudh d daftarkan. Trus jg apalagi ada password maksudnya password itu apa? Sedangkan kita belum pernah daftar di aplikasi ini. Lalu alangkah baiknya ada pertanyaan apakah yg mondok 1 anak. 2 anak. 3 anak. Dan seterusnya. Jd data yg masuk bukan hanya 1 anak saja.",
+   "star": 1,
+   "gold": "negative",
+   "teacher": "neutral",
+   "teacher_conf": 0.7204,
+   "silver_hard": "neutral",
+   "adel_v2": "neutral",
+   "gold_trained": "neutral"
+  },
+  {
+   "cat": "still_wrong",
+   "text": "Assalamu'alaikum admin. Saya gak bisa masuk, udah konsultasi ke wa. Hasil sama",
+   "star": 1,
+   "gold": "negative",
+   "teacher": "neutral",
+   "teacher_conf": 0.9909,
+   "silver_hard": "neutral",
+   "adel_v2": "neutral",
+   "gold_trained": "negative"
+  },
+  {
+   "cat": "broken",
+   "text": "Kok gk bisa login, padahal udh diubah passwordnya,",
+   "star": 4,
+   "gold": "negative",
+   "teacher": "negative",
+   "teacher_conf": 0.8378,
+   "silver_hard": "neutral",
+   "adel_v2": "neutral",
+   "gold_trained": "negative"
+  },
+  {
+   "cat": "broken",
+   "text": "Daftarx masih susah mohon d kembangkan lagi dan mohon info untuk wali santri karna ngak semua wali santri bisa daftarnya !! Makasih",
+   "star": 1,
+   "gold": "negative",
+   "teacher": "negative",
+   "teacher_conf": 0.4027,
+   "silver_hard": "neutral",
+   "adel_v2": "neutral",
+   "gold_trained": "neutral"
+  },
+  {
+   "cat": "broken",
+   "text": "Kurang membantu.. ?! Hny berisi info pembayaran.. !!! sudah nyicil waktu pendaftaran tp blum masuk jg di aplikasi.",
+   "star": 1,
+   "gold": "negative",
+   "teacher": "negative",
+   "teacher_conf": 0.9728,
+   "silver_hard": "neutral",
+   "adel_v2": "neutral",
+   "gold_trained": "negative"
+  },
+  {
+   "cat": "broken",
+   "text": "Saya hubungi Pihak admin Asrama Putri gak pernah ada respont .. gimna untuk Solusinya ini ... Kalok emang aplikasi ini berjalan",
+   "star": 1,
+   "gold": "negative",
+   "teacher": "negative",
+   "teacher_conf": 0.5949,
+   "silver_hard": "negative",
+   "adel_v2": "neutral",
+   "gold_trained": "neutral"
+  },
+  {
+   "cat": "broken",
+   "text": "Saya sangat bersyukur dengan adanya aplikasi ini... Namun kesiapan SDM dalam mengelola aplikasi ini kayak nya kurang siap... Harusnya dengan kecanggihan teknologi semua ada di ujung jari.... Semoga simantap tidak jadi si lemot Krn mau bayar harus nunggu...",
+   "star": 3,
+   "gold": "positive",
+   "teacher": "positive",
+   "teacher_conf": 0.9403,
+   "silver_hard": "positive",
+   "adel_v2": "negative",
+   "gold_trained": "positive"
+  },
+  {
+   "cat": "broken",
+   "text": "Untuk Admin kunjungan santri sangat kurang responsif",
+   "star": 1,
+   "gold": "negative",
+   "teacher": "negative",
+   "teacher_conf": 0.9937,
+   "silver_hard": "negative",
+   "adel_v2": "positive",
+   "gold_trained": "positive"
+  }
+ ],
+ "cat_counts": {
+  "fixed": 32,
+  "still_wrong": 43,
+  "broken": 20
+ }
+}

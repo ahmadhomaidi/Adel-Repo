@@ -1,0 +1,444 @@
+id,date,app_version,star,text,p_pos,p_neu,p_neg,label_indobert,conf_indobert,label_star,gold_a1,gold_a2,gold_conf1,gold_conf2,label_gold
+1,2021-05-10T02:40:44Z,,5,Semoga bermanfaat untuk ummat,0.9444,0.0489,0.0067,positive,0.9444,positive,positive,positive,Yakin,Ragu,positive
+2,2021-05-10T03:03:10Z,1.1,5,Aplikasi ini sangat membantu saya ketika hendak membayar uang pendidikan anak saya,0.9823,0.0156,0.002,positive,0.9823,positive,positive,positive,Yakin,Yakin,positive
+3,2021-05-10T09:32:35Z,1.1,5,Alhamdulillah Semoga Bisa memudahkan wali santri dalam membayar uang tahunan pesantren dan memudahkan dalam mengetahui aktifitas santri,0.951,0.0458,0.0032,positive,0.951,positive,positive,positive,Yakin,Yakin,positive
+4,2021-05-10T12:23:14Z,1.1,2,Gimna cara daftar? 😌 Dua bintang dulu,0.0039,0.9824,0.0136,neutral,0.9824,negative,neutral,neutral,Ragu,Yakin,neutral
+5,2021-05-10T13:20:52Z,1.1,2,Gimana cara loginnya?,0.0018,0.9147,0.0835,neutral,0.9147,negative,neutral,neutral,Ragu,Yakin,neutral
+6,2021-05-10T13:56:51Z,1.1,5,Mohon bantuannya cara daftarnya gmna ya admin,0.0031,0.7404,0.2565,neutral,0.7404,positive,neutral,neutral,Ragu,Yakin,neutral
+7,2021-05-10T16:09:43Z,1.1,5,assalamualaikum ustadz.. ini gmn loginnya klo blm registrasi.. registrasinya dimn yaa..??,0.0019,0.9826,0.0155,neutral,0.9826,positive,neutral,neutral,Ragu,Yakin,neutral
+8,2021-05-10T17:45:05Z,1.1,5,pak gabisa masuk loh ini,0.0242,0.0503,0.9255,negative,0.9255,positive,negative,negative,Ragu,Ragu,negative
+9,2021-05-10T18:56:27Z,1.1,5,"Cara Daftar beremma ,taretan",0.0013,0.9978,0.001,neutral,0.9978,positive,neutral,neutral,Ragu,Yakin,neutral
+10,2021-05-11T02:04:01Z,1.1,2,Minta tolong adakan tutorial untuk daftarnya gimana??,0.0036,0.8299,0.1665,neutral,0.8299,negative,neutral,neutral,Ragu,Yakin,neutral
+11,2021-05-11T04:29:58Z,1.1,4,"Maaf sebelumnya,saya mau bertanya.gimana kalok kita ganti nomor?sedangkan nomor yang kemaren itu udah gakbisa dipakek",0.0025,0.7268,0.2707,neutral,0.7268,positive,neutral,neutral,Ragu,Yakin,neutral
+12,2021-05-11T06:17:17Z,1.1,5,Gimana Cara Login nya?,0.0019,0.8889,0.1092,neutral,0.8889,positive,neutral,neutral,Ragu,Yakin,neutral
+13,2021-05-11T08:07:12Z,1.1,5,MohonMaaf Gimana Cara Login nya?,0.0019,0.5757,0.4224,neutral,0.5757,positive,neutral,neutral,Ragu,Yakin,neutral
+14,2021-05-11T09:31:00Z,1.1,5,Semoga lebih memudahkan wali santri dalam memantau biaya pendidikan anaknya di pesanten 👍,0.1902,0.7801,0.0296,neutral,0.7801,positive,positive,positive,Yakin,Ragu,positive
+15,2021-05-11T11:11:16Z,1.1,5,Semoga bermanfaat buat semua wali santri ponpes Sukorejo se-nusantara,0.3698,0.6246,0.0057,neutral,0.6246,positive,positive,positive,Yakin,Ragu,positive
+16,2021-05-11T13:58:29Z,1.1,5,Alhamdulillah semuga aplikasi ini bermanfaat,0.9693,0.0291,0.0016,positive,0.9693,positive,positive,positive,Ragu,Yakin,positive
+17,2021-05-12T15:59:37Z,1.1,4,"Cara login gmna , terus password nya apa",0.0028,0.5156,0.4816,neutral,0.5156,positive,neutral,neutral,Ragu,Ragu,neutral
+18,2021-05-14T16:19:11Z,1.1,4,"Kok gk bisa login, padahal udh diubah passwordnya,",0.0009,0.1613,0.8378,negative,0.8378,positive,negative,negative,Ragu,Ragu,negative
+19,2021-05-14T22:13:51Z,1.1,5,"Semoga bermanfaat untuk seluruh ummat, dan mempermudah walisantri dalam segala hal...",0.8412,0.1528,0.006,positive,0.8412,positive,positive,positive,Ragu,Yakin,positive
+20,2021-05-14T22:21:37Z,1.1,5,Alhamdulillah.... Terimakasih sudah membuat app ini...,0.6395,0.3583,0.0022,positive,0.6395,positive,positive,positive,Ragu,Ragu,positive
+21,2021-05-15T03:52:36Z,1.1,5,Mantap,0.9972,0.0021,0.0007,positive,0.9972,positive,positive,positive,Yakin,Yakin,positive
+22,2021-05-15T13:02:37Z,1.1,3,Sudah coba login dengan nomer yang terdaftar tapi belum bisa masuk.. mohon solusinya..,0.0008,0.9824,0.0168,neutral,0.9824,neutral,neutral,neutral,Ragu,Yakin,neutral
+23,2021-05-15T22:33:07Z,1.1,5,"Mohon bisa pengurus IKSASS diberikan data nomor wali santri yg sudah terdaftar di central data pesantren guna mempermudah nantinya jika sosialisasi akan dilaksanakan oleh pengurus IKSASS dimasing2 wilayah, semangat untuk terus berinovasi untuk kemudahan dan kenyamanan wali santri 👍🏻👍🏻😊",0.2363,0.7269,0.0368,neutral,0.7269,positive,neutral,neutral,Ragu,Ragu,neutral
+24,2021-05-16T11:26:28Z,,5,Aslamulakum sya walisantri mq 22...mau tanya knp login selalu ggl kalau nmr gak sama dgn waktu pdftran santri gimana ya mksih wasallam,0.0086,0.8698,0.1216,neutral,0.8698,positive,neutral,neutral,Ragu,Yakin,neutral
+25,2021-05-16T11:57:55Z,,3,Gmna jika nomor yang ada di data sudah tidak aktif???,0.0013,0.1122,0.8865,negative,0.8865,neutral,neutral,neutral,Ragu,Yakin,neutral
+26,2021-05-16T12:19:21Z,1.1,3,Mohon maap saya duabersaudara tpi kok yg muncul hanya punya adek yah?,0.0016,0.2094,0.789,negative,0.789,neutral,neutral,neutral,Ragu,Yakin,neutral
+27,2021-05-16T12:27:43Z,1.1,4,"Berkali kali masuk ga bisa,, mohon pencerahan nya🙏 sdah pkai lupa pasword jga ga bisa..",0.0059,0.7983,0.1959,neutral,0.7983,positive,negative,negative,Ragu,Ragu,negative
+28,2021-05-16T14:00:49Z,,5,alhamdulillah dengan ini anak saya tak bisa lagi membohongi saya,0.9821,0.0137,0.0042,positive,0.9821,positive,positive,positive,Yakin,Yakin,positive
+29,2021-05-16T23:16:32Z,1.1,5,Alhamdulillah Semoga dipermudah,0.8004,0.1947,0.0049,positive,0.8004,positive,positive,positive,Ragu,Ragu,positive
+30,2021-05-17T03:34:31Z,1.1,1,"Assalamualaikum. Ustadz admin, anak saya ada 3 yg sekolah disana, tapi datanya cuma 1 orang yg masuk, apa mungkin data 2 anak saya yg lain tidak terdaftar? Mohon bantuannya 🙏 Wassalam...",0.0117,0.893,0.0953,neutral,0.893,negative,neutral,neutral,Ragu,Yakin,neutral
+31,2021-05-17T08:44:02Z,1.1,5,Alhamdulillah.....bangga bisa menjadi bagian ponpes sukorejo,0.9882,0.0108,0.001,positive,0.9882,positive,positive,positive,Ragu,Yakin,positive
+32,2021-05-18T03:04:29Z,,5,Blom nyobak siihh tapi udah ngasih bintang 5,0.9271,0.0444,0.0285,positive,0.9271,positive,neutral,neutral,Ragu,Ragu,neutral
+33,2021-05-18T06:28:54Z,1.1,3,Assalamualaikum... Gimana cara daftarnya,0.0034,0.9401,0.0565,neutral,0.9401,neutral,neutral,neutral,Ragu,Yakin,neutral
+34,2021-05-19T00:38:48Z,1.1,2,"Utk pengguna iPhone blm bs menggunakan aplikasi ini krn blm tersedia di AppStore. Harapannya juga pembayaran UTAP atau SPP/Biaya lainnya agar bs dilakukan secara transfer/online. Maaf & Terimakasih Sambil (menunggu virtual account), dan pengembangan aplikasi ini. #bintang2dulu",0.0636,0.9268,0.0096,neutral,0.9268,negative,neutral,neutral,Ragu,Ragu,neutral
+35,2021-05-19T08:20:52Z,1.1,1,Ini aplksinya kok gak bisa login trus kode vrivksinya gak muncul²ini gimna,0.0046,0.9068,0.0886,neutral,0.9068,negative,negative,negative,Ragu,Yakin,negative
+36,2021-05-19T13:51:12Z,1.1,3,Masih belum memanfaatkan sebagaimana fungsi nya,0.0089,0.5673,0.4238,neutral,0.5673,neutral,neutral,negative,Ragu,Ragu,neutral
+37,2021-05-20T12:02:11Z,1.1,5,Bagaimana cara aktivasi nya ?,0.0016,0.9856,0.0128,neutral,0.9856,positive,neutral,neutral,Ragu,Yakin,neutral
+38,2021-05-21T16:35:04Z,1.1,1,"Tidak bisa masuk apk, bagaimana caranya",0.0013,0.9106,0.0881,neutral,0.9106,negative,neutral,neutral,Ragu,Ragu,neutral
+39,2021-05-22T01:27:40Z,1.1,5,Bismillah... Langkah demi langkah terus berkembang demi kemudahan dan kenyamanan wali santri,0.2236,0.7743,0.0021,neutral,0.7743,positive,positive,positive,Ragu,Yakin,positive
+40,2021-05-23T07:11:11Z,1.1,3,"Nomor yang terdaftar tidak bisa login, padahal sudah ganti password baru. Mohon solusinya",0.0007,0.9642,0.0351,neutral,0.9642,neutral,negative,negative,Ragu,Ragu,negative
+41,2021-05-23T07:22:35Z,1.1,2,"Sudah log in pake nomer yg terdaftar tapi gak bisa, sudah dicoba lupa password masih saja gk bisa,itu gimana mohon penjelasannya?? terimakasih",0.0042,0.604,0.3918,neutral,0.604,negative,negative,negative,Ragu,Ragu,negative
+42,2021-05-23T19:31:37Z,1.1,5,bagus dan semoga bermanfaat,0.9628,0.0319,0.0053,positive,0.9628,positive,positive,positive,Yakin,Yakin,positive
+43,2021-05-24T01:54:48Z,1.2,5,Mantap biar lebih memudahkan kpada orang tua...,0.9881,0.0092,0.0027,positive,0.9881,positive,positive,positive,Yakin,Yakin,positive
+44,2021-05-24T11:58:20Z,1.2,4,Tidak bisa login,0.0019,0.8371,0.161,neutral,0.8371,positive,negative,negative,Ragu,Yakin,negative
+45,2021-05-24T16:37:57Z,1.2,5,👍,0.9349,0.0556,0.0095,positive,0.9349,positive,positive,positive,Yakin,Yakin,positive
+46,2021-05-26T15:29:58Z,,5,Terimakasih,0.9149,0.0814,0.0037,positive,0.9149,positive,positive,positive,Yakin,Ragu,positive
+47,2021-05-26T16:40:00Z,1.2,1,Assalamualaikum admin. Log in nya sush msh gk bisa². Biasanya ad dftar dlu gtu. Untuk data awal daftar baiknya dikeluarkan bkan dgn nomor. Tp ckup nma dan no induk santri. Karena nomor kdg jg suka ganti. Kita jg lupa nmer mana yg sudh d daftarkan. Trus jg apalagi ada password maksudnya password itu apa? Sedangkan kita belum pernah daftar di aplikasi ini. Lalu alangkah baiknya ada pertanyaan apakah yg mondok 1 anak. 2 anak. 3 anak. Dan seterusnya. Jd data yg masuk bukan hanya 1 anak saja.,0.0271,0.7204,0.2526,neutral,0.7204,negative,neutral,negative,Ragu,Yakin,negative
+48,2021-05-27T03:25:02Z,,4,Sangat membantu saya,0.9917,0.0063,0.002,positive,0.9917,positive,positive,positive,Yakin,Yakin,positive
+49,2021-05-27T05:27:21Z,,1,Bagus nma kurang bagus,0.0059,0.002,0.9921,negative,0.9921,negative,positive,positive,Ragu,Ragu,positive
+50,2021-05-27T05:56:11Z,1.2.1,5,Bagu apliksai ini,0.4275,0.0734,0.4991,negative,0.4991,positive,positive,positive,Yakin,Yakin,positive
+51,2021-05-27T12:34:52Z,,5,aq kasih 5 bintang,0.8987,0.1,0.0013,positive,0.8987,positive,positive,positive,Yakin,Ragu,positive
+52,2021-05-29T14:34:52Z,,5,Sangat berguna dgn adanya app ini jdi lebih mudah,0.9832,0.0151,0.0017,positive,0.9832,positive,positive,positive,Yakin,Yakin,positive
+53,2021-05-26T22:27:32Z,1.2,5,Sangat mm bantu dlm keperluan pondok,0.9455,0.0505,0.004,positive,0.9455,positive,positive,positive,Yakin,Yakin,positive
+54,2021-06-01T01:15:11Z,1.2.1,5,Bagus,0.9961,0.0022,0.0017,positive,0.9961,positive,positive,positive,Yakin,Yakin,positive
+55,2021-06-01T14:39:47Z,1.2.1,5,Cara isi saldo bagaimana..? Seharusnya ada kolom pilihan untuk isi saldo,0.0009,0.9894,0.0098,neutral,0.9894,positive,neutral,neutral,Yakin,Yakin,neutral
+56,2021-06-01T16:43:50Z,1.2.1,5,👍👍👍👍,0.9349,0.0556,0.0095,positive,0.9349,positive,positive,positive,Yakin,Yakin,positive
+57,2021-06-01T23:55:47Z,,5,Baik,0.9844,0.0107,0.0049,positive,0.9844,positive,positive,positive,Yakin,Yakin,positive
+58,2021-06-03T02:15:20Z,1.2.1,5,"Alhamdulillah semoga tambah maju pesantrenku dan kader"" pesantren sukorejo berguna bagi agama dan bangsa amiin 🤲🤲",0.9576,0.0355,0.0069,positive,0.9576,positive,positive,positive,Yakin,Yakin,positive
+59,2021-06-03T05:54:21Z,,5,Bagus Sekali,0.9961,0.0023,0.0016,positive,0.9961,positive,positive,positive,Yakin,Yakin,positive
+60,2021-06-03T06:15:38Z,1.2.1,5,"Bgmn caranya bs daftar/login dgn no. HP baru, krn no yg lama sdh tdk aktif. Mohon solusinya???",0.0019,0.954,0.0441,neutral,0.954,positive,positive,neutral,Yakin,Yakin,neutral
+61,2021-06-03T13:05:18Z,1.2.1,5,alhamdulillah sangat bermanfaat👍,0.9838,0.0146,0.0017,positive,0.9838,positive,positive,positive,Yakin,Yakin,positive
+62,2021-06-03T13:33:44Z,1.2.1,4,Kok gk bisa login,0.0008,0.0421,0.9571,negative,0.9571,positive,negative,negative,Ragu,Yakin,negative
+63,2021-06-03T15:55:37Z,,5,Bagus mudah dan praktis,0.9956,0.0035,0.0009,positive,0.9956,positive,positive,positive,Yakin,Yakin,positive
+64,2021-06-06T02:52:01Z,1.2.1,5,Simantap,0.996,0.0028,0.0012,positive,0.996,positive,neutral,neutral,Ragu,Ragu,neutral
+65,2021-06-07T14:13:55Z,1.2.1,1,Daftarx masih susah mohon d kembangkan lagi dan mohon info untuk wali santri karna ngak semua wali santri bisa daftarnya !! Makasih,0.2086,0.3887,0.4027,negative,0.4027,negative,negative,negative,Yakin,Ragu,negative
+66,2021-06-07T15:20:58Z,1.2.1,5,Berterima kasih dengan kemudahan aplikasi terbaru ini,0.9777,0.021,0.0013,positive,0.9777,positive,positive,positive,Yakin,Yakin,positive
+67,2021-06-08T02:09:02Z,1.2.1,3,Saya berharap semua bisa LBH mudah,0.457,0.5385,0.0045,neutral,0.5385,neutral,positive,positive,Yakin,Ragu,positive
+68,2021-06-10T08:26:29Z,,5,mantap,0.9972,0.0021,0.0007,positive,0.9972,positive,positive,neutral,Yakin,Ragu,positive
+69,2021-06-11T06:41:38Z,1.2.1,5,Mantap,0.9972,0.0021,0.0007,positive,0.9972,positive,positive,neutral,Yakin,Ragu,positive
+70,2021-06-12T05:12:25Z,,5,kok gak bisa nomer saya masuk aflikasi mantap,0.0221,0.2269,0.751,negative,0.751,positive,negative,neutral,Ragu,Ragu,negative
+71,2021-06-12T23:25:00Z,1.2.1,1,"Assalamu'alaikum admin. Saya gak bisa masuk, udah konsultasi ke wa. Hasil sama",0.0033,0.9909,0.0057,neutral,0.9909,negative,neutral,negative,Ragu,Yakin,negative
+72,2021-06-19T06:19:20Z,1.2.1,4,Alhamdulillah datanya sdh benar,0.1109,0.8869,0.0022,neutral,0.8869,positive,neutral,positive,Ragu,Yakin,positive
+73,2021-06-21T02:07:44Z,,5,Sangat mendukung,0.995,0.0034,0.0016,positive,0.995,positive,positive,positive,Yakin,Yakin,positive
+74,2021-06-29T10:04:00Z,,5,Sangat membatu untuk proses belajar satri dengan orang tua/wali satri,0.9908,0.0073,0.0019,positive,0.9908,positive,positive,positive,Yakin,Yakin,positive
+75,2021-07-12T01:01:22Z,1.2.1,1,Assalamualaikum admin Kenapa ini aplikasi nya tidak ada kata daftar ya? Kenapa terus No hp & paswort emang gimana caranya daftar Tolong bagi tau caranya ya admin terimakasih,0.0057,0.719,0.2753,neutral,0.719,negative,negative,neutral,Ragu,Yakin,neutral
+76,2021-07-25T03:10:16Z,1.2.1,2,"Assalamualaikum maaf sya mau nanya ko sya udh berapa kli coba untuk login dgn menggunakan lupa password tp no verifikasi nya ga muncul pdahal no yg sya daftarin sma dgn nomer yg sya pke? Mohon bantuan nya, terimakasih 🙏",0.0139,0.9009,0.0852,neutral,0.9009,negative,negative,negative,Ragu,Ragu,negative
+77,2021-08-12T04:27:59Z,1.2.1,5,"Alhamdulillah, smoga terus berkembang",0.9574,0.0403,0.0023,positive,0.9574,positive,positive,positive,Yakin,Yakin,positive
+78,2021-08-17T09:54:37Z,1.2.1,5,Bagus,0.9961,0.0022,0.0017,positive,0.9961,positive,positive,positive,Yakin,Yakin,positive
+79,2021-09-11T15:09:08Z,,5,Alhamdulillah...membantu,0.989,0.0094,0.0016,positive,0.989,positive,positive,positive,Yakin,Yakin,positive
+80,2021-09-25T01:02:54Z,1.2.1,3,Assalamualaikum.... Di aplikasi kok langsung masuk kan no. Hp dan password... Terus kita dapat nx dari mana tu?? Harusnya daftar dulu baru dapat password... Kan bingung ni mau gunakan😔😔😔,0.0053,0.5688,0.4258,neutral,0.5688,neutral,neutral,neutral,Ragu,Yakin,neutral
+81,2021-10-01T14:03:34Z,1.2.1,1,Kurang membantu.. ?! Hny berisi info pembayaran.. !!! sudah nyicil waktu pendaftaran tp blum masuk jg di aplikasi.,0.0019,0.0253,0.9728,negative,0.9728,negative,negative,negative,Yakin,Yakin,negative
+82,2021-10-04T01:30:06Z,,5,Mantap..!!,0.9922,0.0059,0.0019,positive,0.9922,positive,positive,neutral,Yakin,Ragu,positive
+83,2021-11-10T00:42:07Z,1.2.2,5,Memuaskan. Sangat membantu,0.9952,0.0031,0.0018,positive,0.9952,positive,positive,positive,Yakin,Yakin,positive
+84,2021-11-13T10:41:25Z,1.2.3,5,Simantap👍👍👍👍,0.9349,0.0556,0.0095,positive,0.9349,positive,positive,neutral,Yakin,Ragu,positive
+85,2021-11-13T10:52:40Z,1.2.2,5,Mantap,0.9972,0.0021,0.0007,positive,0.9972,positive,positive,neutral,Yakin,Ragu,positive
+86,2021-11-13T11:18:06Z,,5,Bagus,0.9961,0.0022,0.0017,positive,0.9961,positive,positive,positive,Yakin,Ragu,positive
+87,2021-11-13T11:48:11Z,1.2.3,3,"Asslamualaikum.sebenar apalikasi ini yg mengoprasikan siapa ya??.padahal tuk keuangan utap udah lunas,tapi setelah kami lihat ternyata masih ada tanggungan pada utap.dan lagi kami baca pada komen sebelumnya,dsuruh koordinasi dengan bagian utap.apa bagian utap gak langsung lporan ke bagian aplikasi ini.atau sbaliknya apakah yg mengoprasikan app ini tidak konfirmasi langsung dgn pihak utap.saran kami,tuk pengguna SIMANTAP bisa dpermudah dalam sgala hal mengenai info dan yang pastinya tidak ribet🙏",0.1353,0.6148,0.2499,neutral,0.6148,neutral,neutral,negative,Ragu,Yakin,neutral
+88,2021-11-13T11:52:21Z,1.2.3,5,Siamantap sangat membantu...,0.9898,0.0074,0.0028,positive,0.9898,positive,positive,positive,Yakin,Yakin,positive
+89,2021-11-13T12:11:34Z,1.2.3,5,Yg untuk Pc / Laptop ada,0.0027,0.9964,0.0009,neutral,0.9964,positive,neutral,neutral,Ragu,Yakin,neutral
+90,2021-11-13T12:28:01Z,1.2.2,5,Mantab...,0.9967,0.0024,0.0009,positive,0.9967,positive,positive,neutral,Yakin,Ragu,positive
+91,2021-11-13T21:10:05Z,1.2.2,5,Maka n maju terus berkembang pesat,0.8416,0.1515,0.007,positive,0.8416,positive,positive,positive,Yakin,Yakin,positive
+92,2021-11-14T11:21:29Z,1.2.3,5,Assalamua'alaikum.... Mohon maaf knp setelah masukkan pasword n nomer hp gk bisa... Misalkan menghubungi nomer asrama brp nomernya... Mohon penjelasannya... Terimakasihh Wassalamm,0.0096,0.9079,0.0825,neutral,0.9079,positive,neutral,neutral,Ragu,Yakin,neutral
+93,2021-11-14T12:30:41Z,1.2.3,5,Siip,0.1702,0.0194,0.8104,negative,0.8104,positive,positive,positive,Yakin,Yakin,positive
+94,2021-05-17T07:04:59Z,1.2.3,5,"Gmana cara cek nomor , sedang kan kita sdh lupa , nomor mna yg d daftar ke pesantren.....? Mohon bantuannya 🙏🙏 sangat membantu.... Sangat di rekomendasikan buat anda semua khususnya yg punya anak mondok d ppss Sukorejo .... Ayo download .... download..... download.......!!!!",0.1912,0.612,0.1969,neutral,0.612,positive,neutral,positive,Ragu,Yakin,neutral
+95,2021-11-20T00:50:28Z,,5,Good,0.9942,0.0032,0.0026,positive,0.9942,positive,positive,positive,Yakin,Yakin,positive
+96,2021-11-20T02:17:11Z,1.2.3,4,Sudah bagus tapi servernya sering lemot💆💆,0.011,0.0357,0.9533,negative,0.9533,positive,positive,negative,Ragu,Ragu,negative
+97,2021-11-20T04:01:07Z,1.2.3,3,Kalau mau masuk gimana yaaa,0.0031,0.9088,0.0881,neutral,0.9088,neutral,neutral,neutral,Ragu,Yakin,neutral
+98,2021-11-20T12:18:31Z,1.2.3,1,Saya hubungi Pihak admin Asrama Putri gak pernah ada respont .. gimna untuk Solusinya ini ... Kalok emang aplikasi ini berjalan,0.0089,0.3962,0.5949,negative,0.5949,negative,negative,negative,Ragu,Ragu,negative
+99,2021-11-21T02:24:53Z,1.2.3,1,Mohon adakan sosialisasi kepada masyarakat terkait penggunaan apk ini. Karena banyak dari masyarakat yang tidak paham cara penggunaannya. Terima kasih. Semoga segera terealisasi. Agar masyarakat bisa lebih mudah menggunakannya. Salam kiai fawaid,0.4815,0.4508,0.0677,positive,0.4815,negative,neutral,neutral,Ragu,Yakin,neutral
+100,2021-11-26T11:15:20Z,1.2.3,5,"Alhamdulillah terimakasih terbantu sekali adax aplikasi ini,sedikit terobati kangenx",0.9529,0.0411,0.006,positive,0.9529,positive,positive,positive,Yakin,Yakin,positive
+101,2021-11-26T23:57:23Z,,1,Belum bisa download,0.0018,0.9447,0.0536,neutral,0.9447,negative,neutral,negative,Ragu,Ragu,neutral
+102,2021-11-27T01:03:04Z,1.2.3,5,Mantap,0.9972,0.0021,0.0007,positive,0.9972,positive,positive,neutral,Yakin,Ragu,positive
+103,2021-11-29T07:27:20Z,,5,Kok sering gangguan,0.001,0.0099,0.9891,negative,0.9891,positive,neutral,negative,Ragu,Yakin,negative
+104,2021-12-01T11:36:11Z,1.2.3,5,Nice,0.9923,0.0035,0.0043,positive,0.9923,positive,positive,neutral,Yakin,Ragu,positive
+105,2021-11-20T02:08:49Z,1.2.3,5,Alhamdulillah sangat membatu,0.9923,0.0061,0.0015,positive,0.9923,positive,positive,positive,Yakin,Yakin,positive
+106,2021-12-04T00:49:02Z,1.2.4,3,"Alangkah baiknya berikan Menu Admin di dalam aplikasi, agar yg membutuhkan pertanyaan tidak kesulitan mencari jawaban diluar, jika seperti ini banyak yg merasa kesulitan dan sulit untuk mencari jawaban🙏🙏",0.0617,0.5728,0.3655,neutral,0.5728,neutral,neutral,neutral,Ragu,Ragu,neutral
+107,2021-12-11T04:36:10Z,1.2.4,5,Dapat membantu wali santri,0.7191,0.2713,0.0096,positive,0.7191,positive,positive,positive,Yakin,Yakin,positive
+108,2021-12-31T21:15:47Z,1.2.4,5,Bagus sekali,0.9961,0.0023,0.0016,positive,0.9961,positive,positive,positive,Yakin,Yakin,positive
+109,2021-05-18T01:40:05Z,1.3.2,1,"Aplikasinya gabisa dibuka, gatau deh knp",0.0011,0.0109,0.9879,negative,0.9879,negative,neutral,negative,Ragu,Yakin,negative
+110,2022-12-18T10:54:14Z,,1,"Gimana sih, kadang ini aplikasi eror, udah tau buat bayar-bayar sekolah, eh malah gk di benerin.. Jadi sulit mau bayar-bayar. Tolong admin perbaiki lagi",0.0007,0.0029,0.9963,negative,0.9963,negative,negative,negative,Ragu,Yakin,negative
+111,2022-12-19T00:16:31Z,1.3.2,3,Tgl brp Simantap di buka,0.0195,0.9734,0.0071,neutral,0.9734,neutral,neutral,neutral,Ragu,Yakin,neutral
+112,2022-12-23T08:04:48Z,1.3.2,4,"Sering error, gak bisa login, gak bisa logout, dan lain2....",0.0006,0.01,0.9894,negative,0.9894,positive,neutral,negative,Ragu,Yakin,negative
+113,2022-12-24T04:49:48Z,1.3.2,4,Kadang gagal login meski pw dan user sdh benar,0.0031,0.6628,0.3341,neutral,0.6628,positive,negative,negative,Ragu,Yakin,negative
+114,2022-01-29T22:46:20Z,1.2.4,4,Mantap Luar biasa,0.9968,0.0023,0.0009,positive,0.9968,positive,positive,positive,Yakin,Yakin,positive
+115,2022-01-29T21:24:11Z,1.2.4,5,Sangat membantu sekali.... Mantab 👍,0.9811,0.0126,0.0063,positive,0.9811,positive,positive,positive,Yakin,Yakin,positive
+116,2022-01-30T06:33:05Z,1.2.5,5,bagus,0.9961,0.0022,0.0017,positive,0.9961,positive,positive,positive,Yakin,Yakin,positive
+117,2022-01-30T10:49:06Z,1.2.5,4,🔜👍👍👍,0.9349,0.0556,0.0095,positive,0.9349,positive,positive,positive,Yakin,Ragu,positive
+118,2022-01-31T09:32:09Z,1.2.5,5,Bagus dan keren,0.9971,0.0017,0.0012,positive,0.9971,positive,positive,positive,Yakin,Yakin,positive
+119,2022-02-07T23:01:55Z,1.2.5,5,"Alhamdulillah, pemayaran santri smuanya dapat terkontrol dengan baik, hanya tinggal di up date ulang sj🙏🙏",0.7842,0.179,0.0368,positive,0.7842,positive,positive,positive,Yakin,Yakin,positive
+120,2022-02-10T09:03:31Z,1.2.4,5,Semoga tambah maju dan maju lagi.. PP syalafiyah sukorejo,0.4497,0.5354,0.0149,neutral,0.5354,positive,positive,positive,Yakin,Yakin,positive
+121,2022-02-11T04:21:20Z,1.2.4,5,Mantap bgt,0.9971,0.0021,0.0008,positive,0.9971,positive,positive,positive,Yakin,Ragu,positive
+122,2022-02-14T01:33:12Z,1.2.5,5,Sangat membantu dan baik..,0.9936,0.0044,0.0021,positive,0.9936,positive,positive,positive,Yakin,Yakin,positive
+123,2022-02-16T02:47:05Z,1.2.5,5,Sippp,0.9892,0.0086,0.0022,positive,0.9892,positive,positive,neutral,Yakin,Ragu,positive
+124,2022-02-16T03:29:11Z,1.2.5,5,Siiipmamamamamamamamtap Manntap,0.641,0.3386,0.0204,positive,0.641,positive,positive,positive,Yakin,Yakin,positive
+125,2022-02-16T03:44:39Z,1.2.5,4,Sangat membantu,0.9935,0.0045,0.002,positive,0.9935,positive,positive,positive,Yakin,Yakin,positive
+126,2022-02-16T06:57:59Z,1.2.7,5,Sangat membantu,0.9935,0.0045,0.002,positive,0.9935,positive,positive,positive,Yakin,Yakin,positive
+127,2022-02-16T07:05:22Z,1.2.7,5,Ok banget,0.9961,0.0026,0.0013,positive,0.9961,positive,positive,positive,Yakin,Yakin,positive
+128,2022-02-18T01:39:54Z,1.2.7,5,Baik,0.9844,0.0107,0.0049,positive,0.9844,positive,positive,positive,Yakin,Ragu,positive
+129,2022-02-18T09:18:58Z,1.2.7,1,Lemut,0.0014,0.0011,0.9976,negative,0.9976,negative,negative,negative,Yakin,Yakin,negative
+130,2022-01-29T23:36:20Z,1.2.7,5,"Bagus aplikasinya, terima kasih banyak sangat membantu kami memudahkan pembayaran kewajiban kami. Cuma foto profil pengguna tidak bisa di ganti pada profil penggunanya. Ini sekedar masukan saja. Terima kasih",0.5038,0.1842,0.312,positive,0.5038,positive,positive,positive,Yakin,Yakin,positive
+131,2022-02-22T15:08:24Z,1.2.4,5,👍👍👍👍👍👍,0.9349,0.0556,0.0095,positive,0.9349,positive,positive,positive,Yakin,Ragu,positive
+132,2022-02-27T11:08:03Z,1.2.7,5,"Sangat bagus , serta mempermudah wali murid untuk melakukan pembayaran dan keteransparanan sangat bagus",0.9963,0.0025,0.0012,positive,0.9963,positive,positive,positive,Yakin,Yakin,positive
+133,2022-03-01T17:19:02Z,1.2.8,5,Semoga aplikasi ini banyak membawa manfaat dan barokah,0.9445,0.0527,0.0028,positive,0.9445,positive,positive,positive,Yakin,Yakin,positive
+134,2022-03-02T00:49:02Z,1.2.7,5,mantappppo,0.9967,0.0024,0.0009,positive,0.9967,positive,positive,neutral,Yakin,Ragu,positive
+135,2022-03-02T00:54:48Z,1.2.8,5,Bagus,0.9961,0.0022,0.0017,positive,0.9961,positive,positive,positive,Yakin,Ragu,positive
+136,2022-03-02T00:55:00Z,1.2.8,5,Sangatlah bermanfaat untuk kami,0.9796,0.0178,0.0026,positive,0.9796,positive,positive,positive,Yakin,Yakin,positive
+137,2022-03-02T01:19:22Z,1.2.8,5,Bagus Sekali,0.9961,0.0023,0.0016,positive,0.9961,positive,positive,positive,Yakin,Yakin,positive
+138,2022-03-02T03:08:09Z,1.2.7,5,"Bagus aplikasinya,sangat membantu orang tua",0.9952,0.0036,0.0012,positive,0.9952,positive,positive,positive,Yakin,Yakin,positive
+139,2022-03-02T04:21:39Z,,5,Bgus,0.9947,0.0022,0.0032,positive,0.9947,positive,positive,positive,Yakin,Ragu,positive
+140,2022-03-02T21:48:45Z,1.2.5,5,Bagus,0.9961,0.0022,0.0017,positive,0.9961,positive,positive,positive,Yakin,Ragu,positive
+141,2022-03-05T05:17:35Z,1.2.8,5,"Aplikasinya sangat membantu dan memudahkan, Mantul Mantak Betul..",0.994,0.005,0.0011,positive,0.994,positive,positive,positive,Yakin,Yakin,positive
+142,2022-03-15T10:43:14Z,1.2.8,5,Sangat bermanfaat sekali dalam pembayaran,0.9937,0.0047,0.0016,positive,0.9937,positive,positive,positive,Yakin,Yakin,positive
+143,2022-03-16T22:22:03Z,1.2.8,5,Bismillahorang tua santri pusat,0.0088,0.9903,0.0008,neutral,0.9903,positive,positive,neutral,Yakin,Yakin,neutral
+144,2022-03-17T08:52:16Z,1.2.7,5,mantap bos... lebih meringankan kepada orang tua dan walisantri...,0.9802,0.0087,0.0111,positive,0.9802,positive,positive,positive,Yakin,Yakin,positive
+145,2022-03-22T06:47:53Z,1.2.8,5,Mantap.....memudahkan pembayaran UTAP ...👍👍👍👍👍,0.9911,0.0076,0.0013,positive,0.9911,positive,positive,positive,Yakin,Yakin,positive
+146,2022-03-25T09:11:29Z,1.2.8,3,mohon maaf sebelumnya saya ada keluhan dengan login. saya tidak bisa login pada simantap ini jadi mohon bantuannya kepada pengelola aplikasi ini untuk memberikan solusi,0.0068,0.9211,0.0721,neutral,0.9211,neutral,neutral,negative,Ragu,Yakin,negative
+147,2022-03-27T06:51:37Z,1.2.8,5,Klo bisa utap jangan naik lagi yha😆,0.0126,0.5335,0.4539,neutral,0.5335,positive,neutral,neutral,Ragu,Ragu,neutral
+148,2022-03-29T00:52:51Z,1.2.8,5,Alhamdulillah... Dengan aplikasi ini bisa mempermudah transaksi,0.943,0.0562,0.0008,positive,0.943,positive,positive,positive,Yakin,Yakin,positive
+149,2022-06-20T05:17:31Z,1.2.9,5,Sesuai nama mantaapp...!!! memudahkan dan g pakai ribet..👍👍👍💖💖🇮🇩🇮🇩,0.978,0.0179,0.0042,positive,0.978,positive,positive,positive,Yakin,Yakin,positive
+150,2022-07-03T06:36:24Z,1.2.9,5,Sangat membantu para wali santri utk mengetahui biaya pendidikan santri secara update dan transparan.... Barakallah....,0.962,0.0325,0.0055,positive,0.962,positive,positive,positive,Yakin,Yakin,positive
+151,2022-07-08T21:55:30Z,1.2.10,1,Layanan,0.9525,0.0383,0.0092,positive,0.9525,negative,neutral,neutral,Ragu,Ragu,neutral
+152,2022-07-12T09:41:34Z,1.2.10,5,"Sangat membantu, pesantren yg berkeadaban dan berperadaban.",0.9918,0.0068,0.0014,positive,0.9918,positive,positive,positive,Yakin,Yakin,positive
+153,2022-07-16T13:37:35Z,,5,Sangat membantu,0.9935,0.0045,0.002,positive,0.9935,positive,positive,positive,Yakin,Yakin,positive
+154,2022-07-18T12:43:29Z,1.2.10,5,"sangat membantu, Terimakasih",0.9702,0.0261,0.0038,positive,0.9702,positive,positive,positive,Yakin,Yakin,positive
+155,2022-07-25T04:12:57Z,1.2.10,5,Wiihh mantap jadi tahu apa saja yg perlu di lunasi hehe... Maju terus Sukorejoku....,0.9732,0.0236,0.0032,positive,0.9732,positive,positive,positive,Yakin,Yakin,positive
+156,2022-07-29T11:27:10Z,1.3.0,5,Alhamdulillah,0.9893,0.0093,0.0014,positive,0.9893,positive,positive,positive,Ragu,Ragu,positive
+157,2022-07-30T05:12:22Z,1.3.0,2,Alhamdulillah... terimakasih dengan adanya aplikasi simantap P2 S2 mudah mudahan tambah mempermudah untuk mengurus segala hal di pesantren,0.9519,0.0457,0.0024,positive,0.9519,negative,positive,positive,Yakin,Yakin,positive
+158,2022-07-31T01:06:34Z,1.3.0,3,Sya tdk tau caranya gimana masuk apa email di masukan apa nomer hp?,0.0019,0.8812,0.1169,neutral,0.8812,neutral,neutral,neutral,Yakin,Yakin,neutral
+159,2022-08-01T04:08:54Z,,5,Sangat memudahkan,0.9946,0.0043,0.0011,positive,0.9946,positive,positive,positive,Yakin,Yakin,positive
+160,2022-08-02T15:10:08Z,1.3.0,5,"Bagus.. Cuma Sumbang Saran. Menu Registrasinya tolong langsung di Aplikasi,. Biar lebih mudah dan tidak bingung.. 🙏🙏",0.059,0.889,0.052,neutral,0.889,positive,positive,positive,Ragu,Ragu,positive
+161,2022-08-05T05:01:58Z,1.3.1,5,Bagus.sangat membantu untuk transaksi pembiayaan di ponpes salafiyah syafi'iyah. Tapi untuk santri baru kok belum muncul tagihan nya.mhon pencerahan nya.🙏🙏🙏🙏🙏,0.0899,0.6926,0.2175,neutral,0.6926,positive,positive,positive,Yakin,Yakin,positive
+162,2022-08-09T05:23:45Z,1.3.1,5,"Alhamdulillah ,",0.9812,0.0174,0.0013,positive,0.9812,positive,positive,positive,Ragu,Ragu,positive
+163,2022-08-09T08:23:11Z,1.2.9,5,Membantu,0.9882,0.0075,0.0043,positive,0.9882,positive,positive,positive,Ragu,Ragu,positive
+164,2022-08-09T09:52:21Z,1.3.1,5,Good,0.9942,0.0032,0.0026,positive,0.9942,positive,positive,positive,Ragu,Ragu,positive
+165,2022-08-10T02:20:51Z,1.3.1,1,"Kok mau daftar gk bisa siih....knapa harus pakek ginian siih para ibuk"" mau bayar utap banyak yg gk tau jadi gk bayar"" dehh 😪",0.0022,0.0054,0.9924,negative,0.9924,negative,negative,negative,Yakin,Yakin,negative
+166,2022-08-11T18:16:58Z,1.3.1,5,Bagus,0.9961,0.0022,0.0017,positive,0.9961,positive,positive,positive,Yakin,Yakin,positive
+167,2022-08-11T18:47:02Z,1.3.1,5,Mntap,0.703,0.1295,0.1675,positive,0.703,positive,positive,positive,Yakin,Ragu,positive
+168,2022-08-11T20:09:14Z,1.3.1,5,Mantap,0.9972,0.0021,0.0007,positive,0.9972,positive,positive,positive,Yakin,Ragu,positive
+169,2022-08-11T23:46:30Z,1.3.1,5,Mantap Sukorejo ku,0.9949,0.0041,0.0009,positive,0.9949,positive,positive,positive,Yakin,Yakin,positive
+170,2022-08-11T23:54:24Z,1.3.2,5,Mantaf,0.9953,0.0028,0.002,positive,0.9953,positive,positive,positive,Yakin,Yakin,positive
+171,2022-08-12T04:17:30Z,1.3.2,5,TOP,0.9971,0.0021,0.0009,positive,0.9971,positive,positive,positive,Yakin,Yakin,positive
+172,2022-08-12T05:43:33Z,1.3.2,1,Sangat lancar,0.9947,0.0042,0.001,positive,0.9947,negative,positive,positive,Yakin,Yakin,positive
+173,2022-08-12T06:51:33Z,1.3.1,5,Mantaaaaaap,0.9961,0.0028,0.0011,positive,0.9961,positive,positive,positive,Yakin,Yakin,positive
+174,2022-08-12T07:31:30Z,1.3.2,4,Mantap.. Maturnuwun.. Sangat membantu,0.9898,0.0076,0.0026,positive,0.9898,positive,positive,positive,Yakin,Yakin,positive
+175,2022-08-12T08:25:20Z,,5,Sangat membantu saya,0.9917,0.0063,0.002,positive,0.9917,positive,positive,positive,Yakin,Yakin,positive
+176,2022-08-12T11:02:01Z,1.3.2,5,"Sekedar usulan, gmana klo dg adanya SIMANTAP Dikembangkan lagi agar bisa langsung tahu keaktifan santri dalam KBM",0.0268,0.904,0.0693,neutral,0.904,positive,neutral,neutral,Ragu,Yakin,neutral
+177,2022-08-12T12:12:42Z,1.3.1,5,Mantabeen,0.9969,0.0021,0.0011,positive,0.9969,positive,positive,positive,Yakin,Yakin,positive
+178,2022-08-12T12:28:47Z,,5,Mantap,0.9972,0.0021,0.0007,positive,0.9972,positive,positive,positive,Yakin,Yakin,positive
+179,2022-08-12T16:51:04Z,1.3.2,5,Sangat mudah utk memenuhi kebutuhan finansial putra kami,0.9798,0.0194,0.0009,positive,0.9798,positive,positive,positive,Yakin,Ragu,positive
+180,2022-08-12T22:44:29Z,1.3.2,3,Saya sangat bersyukur dengan adanya aplikasi ini... Namun kesiapan SDM dalam mengelola aplikasi ini kayak nya kurang siap... Harusnya dengan kecanggihan teknologi semua ada di ujung jari.... Semoga simantap tidak jadi si lemot Krn mau bayar harus nunggu...,0.9403,0.0086,0.051,positive,0.9403,neutral,positive,positive,Yakin,Yakin,positive
+181,2022-08-13T02:41:22Z,1.3.2,5,Bermanfaat 🙏👍,0.9907,0.0077,0.0015,positive,0.9907,positive,positive,positive,Yakin,Yakin,positive
+182,2022-08-13T10:51:18Z,1.3.2,5,"Alpikasi ini sangat membantu wali santri dalam pembayaran utap, dan perlu di sempurnakan setiap saat",0.9524,0.04,0.0076,positive,0.9524,positive,positive,positive,Yakin,Yakin,positive
+183,2022-08-13T14:36:26Z,1.2.9,5,Sangat bagus,0.9966,0.002,0.0014,positive,0.9966,positive,positive,positive,Yakin,Yakin,positive
+184,2022-08-14T11:54:19Z,1.3.2,3,Kenapa susah sekali untuk mencet shft kunjuganny (g bisa dipencet)?,0.0023,0.0777,0.92,negative,0.92,neutral,neutral,negative,Ragu,Yakin,negative
+185,2022-08-15T13:29:01Z,1.3.2,5,Alhamdulillah aplikasi ini sangat membantu dan bermanfaat,0.9849,0.0129,0.0022,positive,0.9849,positive,positive,positive,Yakin,Yakin,positive
+186,2022-08-17T04:59:49Z,1.2.10,5,Baik ok,0.935,0.0468,0.0182,positive,0.935,positive,positive,positive,Yakin,Yakin,positive
+187,2022-08-17T05:36:08Z,1.3.2,4,Setelah saya update ke versi 1.3.2 nama santri nya malah nggak ada / hilang,0.0039,0.0489,0.9472,negative,0.9472,positive,neutral,negative,Ragu,Yakin,negative
+188,2022-08-17T13:39:42Z,1.3.2,5,Alhamdulillah terbantu sekali dengan adanya apk SIMANTAP,0.9893,0.0095,0.0013,positive,0.9893,positive,positive,positive,Yakin,Yakin,positive
+189,2022-08-18T01:22:55Z,1.3.2,5,Bagus sekali sangat bermanfaat,0.9918,0.0053,0.0029,positive,0.9918,positive,positive,positive,Yakin,Yakin,positive
+190,2022-08-21T23:35:43Z,1.3.1,5,Ok mantap,0.9961,0.003,0.0009,positive,0.9961,positive,positive,positive,Yakin,Yakin,positive
+191,2022-08-27T04:17:57Z,1.3.2,1,Untuk Admin kunjungan santri sangat kurang responsif,0.0039,0.0024,0.9937,negative,0.9937,negative,positive,negative,Yakin,Yakin,negative
+192,2022-08-27T09:23:45Z,1.3.2,5,Mabtap,0.9608,0.0117,0.0275,positive,0.9608,positive,positive,positive,Yakin,Yakin,positive
+193,2022-08-29T10:32:54Z,1.3.2,5,Mantab,0.9971,0.0021,0.0008,positive,0.9971,positive,positive,positive,Yakin,Yakin,positive
+194,2021-06-03T05:01:30Z,1.3.2,3,"Sangat memudahkan sekali, jazaa kumullah khairon. Namun ketika kami mau bayar kadang server seeing error, di mohon kepada team it untuk segera me-refresh terkait kendala error ini. Dan apabila tidak bisa mentransfer cari pintu alternatif yg bisa memudahkan tanggungan pembayaran utap ini.",0.2231,0.5471,0.2299,neutral,0.5471,neutral,positive,positive,Yakin,Yakin,positive
+195,2022-09-03T05:54:58Z,1.3.2,5,Tambah canggih,0.9937,0.0034,0.0029,positive,0.9937,positive,positive,positive,Yakin,Yakin,positive
+196,2022-09-06T07:55:06Z,1.3.2,4,Terima Utap sangat memudahkan utk anak2 kami semoga kedepannya lebih baik lagi.,0.9488,0.0455,0.0057,positive,0.9488,positive,positive,positive,Yakin,Yakin,positive
+197,2022-09-10T12:36:48Z,1.3.2,5,Aplikasi ter baik,0.9884,0.01,0.0016,positive,0.9884,positive,positive,positive,Yakin,Yakin,positive
+198,2022-09-13T05:46:11Z,,5,Mohon maaf tolong perbaiki aplikasinya karena untuk pembayaran uang ini menyangkut uang jangan sampai gagal seperti ini. Bukan mempermudah tp ini malah menyulitkan dulu langsung ke kantor lebih mudah dibanding kan melalui seperti ini kalo pelayanan yng lain tidak masalah tetapi kalo masalah pembayaran ini sangat mengecewakan. Saya kasih bintang lima karena menghormati ponpes Salafiyah Sukorejo.,0.0046,0.001,0.9945,negative,0.9945,positive,negative,negative,Ragu,Yakin,negative
+199,2022-09-14T05:48:13Z,1.3.2,3,"Sebagai wali santri kami sangat mendukung adanya simantap,akan tetapi setiap kami mau lihat tagihan kayaknya masih harus merepotkan operator untuk mengadate tagihan",0.1429,0.025,0.8321,negative,0.8321,neutral,positive,positive,Yakin,Yakin,positive
+200,2022-09-14T10:42:02Z,1.3.2,1,Aplikasi ribet bikin pusing wali santri.gc semua wali santri paham hp android.gc semua wali santri ngerti maksud aplikasi ini.malah jadi ngeribetin wali santri .bayar utap masih mau daftar.iya yang tau caranya daftar enak.yg gc tau terus gimana?da aplikasi gampang gangguan lagi.bikin wali santri takut anaknya gc ikut ujian,0.007,0.0026,0.9905,negative,0.9905,negative,negative,negative,Ragu,Yakin,negative
+201,2022-09-25T01:30:06Z,1.3.2,1,"Untuk apk cukup bagus,simple untuk orang tua tapi untuk update biaya sangat telat santri sudah ngabarin kalau ada pembayaran tapi pas di cek masih belum update untuk pembayarannya, mau ngadu ke admin WA tapi slow respon banget , tolong di update lagi buat apk sama admin chat WA suruh fast respon karna hanya itu saja wali bisa menghubungi atau tanya tanya masalah pembayaran dan hal hal lain perihal pondok. INGAT SANTRI SANTRI DI SANA DARI BERBAGAI WILAYAH BUKAN DARI SEKITARAN SITU SITU SAJA.",0.1125,0.0628,0.8248,negative,0.8248,negative,neutral,negative,Ragu,Ragu,negative
+202,2022-09-28T04:14:42Z,1.3.2,1,Sering error..,0.0009,0.0021,0.997,negative,0.997,negative,negative,negative,Yakin,Yakin,negative
+203,2022-10-13T08:07:34Z,1.3.2,5,Pelayanannya sangat perlu ditingkatkan....dan kalau bisa pelayanannya jangan pakai WA tapi langsung diAPLIKASI..karena kalau pakai WA balasnya sangat lama banget,0.0085,0.0016,0.9899,negative,0.9899,positive,negative,negative,Yakin,Yakin,negative
+204,2022-10-27T01:13:53Z,1.3.2,3,Assalamu'alaikum.. knapa yah untuk tagihan SPP sampai sekarang masih belum tampil...setelah saya logout kenapa tidak bisa login kembali... mohon untuk di respon case ini...,0.0031,0.3476,0.6493,negative,0.6493,neutral,positive,negative,Yakin,Yakin,negative
+205,2022-10-27T09:11:41Z,,5,Mempermudah dlm segala hal,0.9711,0.0271,0.0018,positive,0.9711,positive,positive,positive,Yakin,Yakin,positive
+206,2022-10-29T06:18:00Z,,5,"Aplikasi masih sangat bnyak bug, baik dalam relog maupun beranda data, mohon untuk diperbaiki lagi agar lebih memudahkan transaksi 🙏",0.0229,0.2529,0.7242,negative,0.7242,positive,negative,negative,Yakin,Yakin,negative
+207,2022-11-04T07:13:53Z,1.3.2,5,Membantu👍,0.9349,0.0556,0.0095,positive,0.9349,positive,positive,positive,Yakin,Ragu,positive
+208,2022-11-22T10:36:16Z,1.3.2,5,Ok,0.9444,0.0488,0.0068,positive,0.9444,positive,positive,positive,Yakin,Yakin,positive
+209,2023-12-19T11:34:39Z,1.4.2,5,Alhamdulillah sangat membantu dalam proses administrasi,0.9883,0.0098,0.0019,positive,0.9883,positive,positive,positive,Yakin,Yakin,positive
+210,2023-01-20T22:38:06Z,,1,Kecewa berat dengan pengurusnya sangat lalai responnya sudah bertanya lewat WhatsApp sudah beberapa hari tidak ada respon...,0.0009,0.0009,0.9982,negative,0.9982,negative,positive,negative,Yakin,Yakin,negative
+211,2023-01-29T04:18:02Z,1.3.2,4,Assalamualaikum ya ustadz/ustadzah mohon maaf ya bagimana cara mendaftnya say saya agak sulit padahal sudah menggunakan nomer hp yamg tertera di ponpes,0.0204,0.6073,0.3723,neutral,0.6073,positive,positive,neutral,Yakin,Yakin,negative
+212,2023-01-29T10:46:09Z,,1,si mantap yang tak mantap,0.0279,0.0076,0.9645,negative,0.9645,negative,positive,negative,Yakin,Yakin,negative
+213,2023-02-07T20:38:43Z,1.3.2,3,Maaf kak .punya saya ko ga bisa masuk ya .tidak menerima kode ferifikasi,0.0009,0.9122,0.0869,neutral,0.9122,neutral,positive,negative,Yakin,Yakin,negative
+214,2023-02-14T03:04:48Z,1.3.2,5,"Aplikasinya bagus dan mudah. Tapi kalau boleh usul, bagaimana kalau di aplikasi tersebut juga di lampirkan profil pesantren, profil pendidikan, intinya di aplikasi tersebut ada brosur untuk santri baru jadi kalau ada calon santri yang mau daftar sudah ada datanya, berkas apa saja yang harus di bawak. Sukur² nanti calon santri bisa daftar pakai aplikasi ini. Jadi gak usah buka situs web yang lain. Sekian dari saya mohon maaf jika ada salah kata 🙏 dan terimakasih banyak... 🙏",0.3759,0.4798,0.1443,neutral,0.4798,positive,neutral,positive,Yakin,Yakin,neutral
+215,2023-03-14T00:42:26Z,1.3.2,5,Tingkatkan,0.9497,0.0378,0.0125,positive,0.9497,positive,positive,neutral,Yakin,Ragu,positive
+216,2023-03-19T03:20:42Z,,5,Sangat membantu,0.9935,0.0045,0.002,positive,0.9935,positive,positive,positive,Yakin,Yakin,positive
+217,2023-05-11T01:26:52Z,1.3.2,5,mantap dah pokoknya,0.9973,0.002,0.0007,positive,0.9973,positive,positive,positive,Yakin,Yakin,positive
+218,2023-05-11T04:13:03Z,1.3.2,5,Lebih mudah dan aman dlm pembiayaan santri,0.9837,0.0147,0.0015,positive,0.9837,positive,positive,positive,Yakin,Yakin,positive
+219,2023-05-11T04:47:56Z,,5,sangat baik..,0.9932,0.0036,0.0032,positive,0.9932,positive,positive,positive,Yakin,Yakin,positive
+220,2023-05-11T04:53:31Z,1.3.3,5,Semoga Allah meridhoi,0.9442,0.053,0.0028,positive,0.9442,positive,positive,neutral,Yakin,Ragu,positive
+221,2023-05-11T05:07:31Z,1.3.3,5,Aplikasi sangat membantu..,0.9918,0.0064,0.0018,positive,0.9918,positive,positive,positive,Yakin,Yakin,positive
+222,2023-05-11T09:54:44Z,1.3.2,1,Kok gk bisa di buka ya Padahal sudah update versi baru,0.0009,0.0421,0.957,negative,0.957,negative,neutral,negative,Ragu,Yakin,negative
+223,2023-05-11T12:30:44Z,1.3.2,5,Dg si mantap semua bisa di selesaikn dg mudah,0.9781,0.0202,0.0017,positive,0.9781,positive,neutral,positive,Ragu,Yakin,positive
+224,2023-05-11T12:36:41Z,1.3.2,2,Oopppps,0.6892,0.0111,0.2996,positive,0.6892,negative,positive,neutral,Yakin,Ragu,neutral
+225,2023-05-12T07:45:39Z,1.3.2,5,Mantap 👍,0.9967,0.0025,0.0008,positive,0.9967,positive,positive,positive,Yakin,Yakin,positive
+226,2023-05-12T11:03:32Z,1.3.2,5,Lebih praktis simple dan tidak ribet,0.9959,0.0034,0.0007,positive,0.9959,positive,positive,positive,Yakin,Yakin,positive
+227,2023-05-12T12:28:33Z,1.3.3,5,Mantap,0.9972,0.0021,0.0007,positive,0.9972,positive,positive,positive,Yakin,Yakin,positive
+228,2023-05-12T15:48:28Z,,5,Mantap,0.9972,0.0021,0.0007,positive,0.9972,positive,positive,positive,Yakin,Yakin,positive
+229,2023-05-11T14:38:27Z,1.3.3,1,Si.mantap,0.997,0.0024,0.0007,positive,0.997,negative,positive,neutral,Yakin,Ragu,positive
+230,2023-05-13T02:33:45Z,1.3.3,5,sangat membantu kami para wali santri,0.9833,0.0137,0.003,positive,0.9833,positive,positive,positive,Yakin,Yakin,positive
+231,2023-05-13T14:31:09Z,1.3.3,2,Simantap saya hilang terhrnti jadi gk bisa di buka bagaimana solusinya ustazd bagaimana bisa kmi melihat uang tanggungan sedangkan proses prmbayaran hanya bisa melalui simantap pke VA,0.0046,0.3363,0.6591,negative,0.6591,negative,neutral,neutral,Yakin,Ragu,neutral
+232,2023-05-14T03:11:50Z,1.3.3,5,Alhamdulillah,0.9893,0.0093,0.0014,positive,0.9893,positive,positive,positive,Yakin,Ragu,positive
+233,2023-05-14T13:07:50Z,1.3.3,3,"Sangat membantu dengan adanya aplikasi,selaku walisantri sangat berterimakasih atas kemudahan melalui aplikasi ini.",0.9656,0.0321,0.0022,positive,0.9656,neutral,positive,positive,Yakin,Yakin,positive
+234,2023-05-14T13:17:47Z,,2,"Saya wali santri, sudah apdate ulang, tapi tdk bisa buka muhon penjelasan, apa karna ganti nomor Hp.",0.001,0.9362,0.0628,neutral,0.9362,negative,neutral,negative,Yakin,Ragu,negative
+235,2023-05-16T11:05:37Z,,5,Saya ingin buat ATM santri dimana yaaaa,0.002,0.9962,0.0018,neutral,0.9962,positive,neutral,neutral,Yakin,Yakin,neutral
+236,2023-05-25T07:32:32Z,1.3.4,5,Sangat membantu dgn aplikasi ini lebih mudah membayar tangungan/spp santri🙏,0.8959,0.0887,0.0154,positive,0.8959,positive,positive,positive,Yakin,Yakin,positive
+237,2023-05-25T12:47:02Z,1.2.1,5,Sangat membantu dengan adanya aplikasi inj,0.9744,0.0213,0.0044,positive,0.9744,positive,positive,positive,Yakin,Yakin,positive
+238,2023-05-30T03:22:46Z,1.3.4,5,"Saya pribadi sbgai wali santri sangat berterima kasih kepada pihak2 terkait dgn adanya aplikasi ini sangat membantu utk memudahkan segala pembayaran,,,klo pun ada kekurangannya itu sudah biasa dan wajar namanya aja aplikasi yg tergantung dgn keadaan dan sinyal...marilah semua berjuang bersama mengabdi tanpa batas utk kemajuan Salafiyah Syafiiyah..❤️",0.6724,0.2009,0.1266,positive,0.6724,positive,positive,positive,Ragu,Ragu,positive
+239,2023-05-30T12:23:40Z,1.3.5,5,Bagus... Sangat membantu,0.9944,0.0031,0.0025,positive,0.9944,positive,positive,positive,Yakin,Yakin,positive
+240,2023-05-31T05:34:34Z,1.3.5,5,Mantap...tinggal masukan no hp pendaftaran.dan id kelahiran,0.0191,0.9797,0.0011,neutral,0.9797,positive,positive,positive,Yakin,Yakin,positive
+241,2023-05-31T20:01:48Z,1.3.5,5,"Terima kasih telah mempermudah kami. Semoga bisa lebih baik lagi, terutama untuk info detail nilai, keaktifan dll nya",0.3507,0.6385,0.0108,neutral,0.6385,positive,positive,positive,Yakin,Yakin,positive
+242,2023-06-01T09:52:08Z,1.3.4,5,Sangat membantu orangtua santri,0.9926,0.0056,0.0018,positive,0.9926,positive,positive,positive,Yakin,Yakin,positive
+243,2023-06-01T12:39:43Z,1.3.4,5,"Sangat baik, sangat bagus",0.9942,0.0031,0.0027,positive,0.9942,positive,positive,positive,Yakin,Yakin,positive
+244,2023-06-02T19:03:34Z,,5,Alhamdulillah sangat membantu dalam hal menunaikan kewajiban sebagai wali santri sesuai schedule yang sudah diberikan. Semoga yang ikut andil membuat apl Simantap mendapatkan jariah yang selalu mengalir. Aamiin,0.9901,0.0084,0.0016,positive,0.9901,positive,positive,positive,Yakin,Yakin,positive
+245,2023-06-08T23:51:17Z,1.3.5,5,tambah gampang,0.9943,0.0044,0.0013,positive,0.9943,positive,positive,positive,Yakin,Yakin,positive
+246,2023-06-09T02:19:07Z,1.3.2,4,Lanjutkan membantu wali santri mempermudah pembayaran.,0.0108,0.9878,0.0014,neutral,0.9878,positive,positive,positive,Yakin,Yakin,positive
+247,2023-06-09T10:02:11Z,1.3.4,5,Sangat memudahkan kami santri untuk bertransaksi untuk pembayaran....,0.9734,0.0253,0.0013,positive,0.9734,positive,positive,positive,Yakin,Yakin,positive
+248,2023-06-10T01:12:43Z,1.3.3,4,Mantap,0.9972,0.0021,0.0007,positive,0.9972,positive,positive,positive,Yakin,Yakin,positive
+249,2023-06-10T07:41:44Z,1.3.2,5,Ok,0.9444,0.0488,0.0068,positive,0.9444,positive,positive,positive,Yakin,Ragu,positive
+250,2023-06-13T11:12:38Z,1.3.5,5,Bagus dan mantap,0.9973,0.0018,0.0009,positive,0.9973,positive,positive,positive,Yakin,Yakin,positive
+251,2023-06-14T23:23:31Z,1.3.5,5,"Memudahkan dlm bertransaksi, cepat, tepat sasaran dan akuntabel, Trims buat semuanya",0.9366,0.0598,0.0035,positive,0.9366,positive,positive,positive,Yakin,Yakin,positive
+252,2023-06-22T14:16:37Z,1.3.5,5,Oke,0.9063,0.0878,0.006,positive,0.9063,positive,positive,positive,Yakin,Ragu,positive
+253,2023-06-24T01:44:35Z,1.3.7,5,Aplikasinya mempermudah cuma minusnya klo buka simantap kok sering kali harus login lagi login lagi dan juga sudah di update masih di minta update lagi mohon di perbaiki lagi🙏,0.0381,0.2211,0.7408,negative,0.7408,positive,positive,negative,Yakin,Ragu,negative
+254,2023-06-24T05:44:24Z,1.3.5,5,Alhamdulillah sangat membantu sekali Dgn adanya simantap GK ribet,0.9931,0.0054,0.0015,positive,0.9931,positive,positive,positive,Yakin,Yakin,positive
+255,2023-06-26T23:43:23Z,1.3.8,5,Sangat membantu,0.9935,0.0045,0.002,positive,0.9935,positive,positive,positive,Yakin,Yakin,positive
+256,2023-06-28T02:57:49Z,1.3.9,2,Assalamualaikum... Simantap memang mempermudah pembayaran tapi minusnya harus di update semalem sdh di update pagi harus di update lagi...mohon di perbaiki kembali,0.0416,0.2313,0.7271,negative,0.7271,negative,neutral,negative,Ragu,Ragu,negative
+257,2023-07-01T20:26:27Z,,5,Aplikasi membantu walisantri,0.6415,0.3543,0.0043,positive,0.6415,positive,positive,positive,Yakin,Yakin,positive
+258,2023-07-11T15:43:54Z,1.3.9,3,"Sbnarnya sgat membantu wali santri, tp gara2 ganti hp & lupa kata sandinya, akhirnya tdk bs msk. Tlg sy sbgai wali santri diksh tau cara loginnya, sdh verifikasih nmr hp tp kode blm jg dikrm. Bingung🤔😴",0.0056,0.9638,0.0307,neutral,0.9638,neutral,neutral,negative,Ragu,Ragu,negative
+259,2023-07-14T23:23:51Z,1.3.9,5,Puas bagus,0.9961,0.0022,0.0017,positive,0.9961,positive,neutral,positive,Ragu,Yakin,positive
+260,2023-07-18T04:35:01Z,1.4.0,5,Ok,0.9444,0.0488,0.0068,positive,0.9444,positive,positive,neutral,Yakin,Ragu,positive
+261,2023-07-19T05:35:23Z,1.4.0,5,"Assalamualaikum, sekedar saran klo bisa untuk pertemuan selain hari Jumat misal maulid atau idul adha sebaiknya di simantap juga bisa menyertakan menu pertemuannya, biar lebih gampang mendaftar dari pada di google form",0.0879,0.8894,0.0227,neutral,0.8894,positive,neutral,neutral,Yakin,Yakin,neutral
+262,2023-07-20T07:01:26Z,1.4.0,5,"Sesuai dengan namanya si mantap memang benar2 mantap,mempermudah semua pembayaran uang tahunan anak saya di pesantren",0.9958,0.0034,0.0009,positive,0.9958,positive,positive,positive,Yakin,Yakin,positive
+263,2023-07-21T03:59:28Z,,3,Terlalu sering di perbarui,0.0009,0.0089,0.9902,negative,0.9902,neutral,positive,negative,Yakin,Yakin,negative
+264,2023-07-24T05:06:21Z,1.3.9,5,Bagus,0.9961,0.0022,0.0017,positive,0.9961,positive,neutral,positive,Ragu,Yakin,positive
+265,2023-07-29T05:08:49Z,1.4.0,5,Cukup bagus,0.9942,0.0025,0.0033,positive,0.9942,positive,neutral,positive,Ragu,Ragu,positive
+266,2023-07-31T01:54:45Z,,5,semoga barokah,0.9484,0.0487,0.0029,positive,0.9484,positive,positive,positive,Yakin,Ragu,positive
+267,2023-08-11T16:33:24Z,1.4.0,3,"Ada yg bisa bantu saya tidak ya, saya sudah bayar lunas utap pas pembayaran gelombang pertama tapi malah di apl simantap itu di beri tau bahwasanya saya belum bayar sama sekali, tolong kepada siapapun bantu saya🙏, bukti pembayaran utap sudah hilang karna sudah lama",0.0093,0.6451,0.3456,neutral,0.6451,neutral,neutral,negative,Ragu,Ragu,negative
+268,2023-08-20T03:42:43Z,1.3.2,5,Bagus,0.9961,0.0022,0.0017,positive,0.9961,positive,positive,positive,Yakin,Yakin,positive
+269,2023-08-24T09:31:40Z,1.4.0,5,Sangat penting untuk pembayaran melalui rekening,0.0477,0.9497,0.0026,neutral,0.9497,positive,positive,positive,Yakin,Yakin,positive
+270,2023-08-26T11:23:40Z,1.4.0,5,Sangat membantu/bermanfaat,0.9892,0.0076,0.0032,positive,0.9892,positive,positive,positive,Yakin,Yakin,positive
+271,2023-08-29T09:42:59Z,,1,"Saya ga bisa nginstal simantap, gimana caranya biar bisa masuk ya",0.0012,0.9717,0.0272,neutral,0.9717,negative,neutral,neutral,Ragu,Ragu,neutral
+272,2023-09-06T07:19:28Z,,5,"Simantap Memang Mantep, Bisa Mempermudah Untuk Pembayaran dan Pendaftaran Apapun,,,,Sekalipun Saya Tidak Bisa Mendownloadnya, Tapi Mantaplah😘",0.9358,0.0491,0.0151,positive,0.9358,positive,positive,positive,Yakin,Ragu,positive
+273,2023-09-25T01:58:27Z,1.4.0,5,Alhamdulillah dengan adanya aplikasi ini. Kamu walisantri PP. Sukorejo merasa terbantu,0.7766,0.2205,0.003,positive,0.7766,positive,positive,positive,Yakin,Yakin,positive
+274,2023-11-09T02:57:02Z,,1,Ini aplikasi segerah d perbaiki,0.003,0.533,0.464,neutral,0.533,negative,negative,negative,Ragu,Ragu,negative
+275,2023-11-28T09:18:39Z,1.4.0,5,"Sangat mempermudah pembayaran tagihan spp, untap, dan lain-lain 🙏",0.4174,0.561,0.0215,neutral,0.561,positive,positive,positive,Yakin,Yakin,positive
+276,2024-12-20T05:50:25Z,1.4.6,4,Lumayan membantu,0.9933,0.0041,0.0026,positive,0.9933,positive,positive,positive,Yakin,Ragu,positive
+277,2024-12-21T07:17:36Z,,1,Aplikasinya sangat lelet dibuka,0.0009,0.0014,0.9976,negative,0.9976,negative,negative,negative,Yakin,Yakin,negative
+278,2024-01-07T14:32:26Z,1.4.0,5,Sangat membantu untuk pembayaran pondok,0.9914,0.0055,0.0031,positive,0.9914,positive,positive,positive,Yakin,Yakin,positive
+279,2024-01-11T10:36:58Z,1.4.2,5,Bagus banget,0.9969,0.0019,0.0012,positive,0.9969,positive,positive,positive,Yakin,Yakin,positive
+280,2024-01-11T12:28:45Z,1.4.3,5,Sangat mudah untuk membayar biaya kepesantrenan,0.9943,0.0048,0.001,positive,0.9943,positive,positive,positive,Yakin,Yakin,positive
+281,2024-01-11T12:55:34Z,1.4.3,3,"Kayak apa bukax ini,kok simantap berubah lgi",0.0019,0.0205,0.9776,negative,0.9776,neutral,negative,negative,Ragu,Ragu,negative
+282,2024-01-12T17:22:09Z,1.4.3,5,ok sangat membantu sekali,0.9751,0.0127,0.0122,positive,0.9751,positive,positive,positive,Yakin,Yakin,positive
+283,2024-01-14T11:30:02Z,1.4.2,4,Cukup bagus,0.9942,0.0025,0.0033,positive,0.9942,positive,positive,positive,Ragu,Ragu,positive
+284,2024-01-14T11:37:00Z,1.4.3,5,Al hamdulillah segala bentuk pembayaran lebih mudah dan nyaman,0.9879,0.0114,0.0007,positive,0.9879,positive,positive,positive,Yakin,Yakin,positive
+285,2024-01-17T05:55:15Z,1.4.2,1,Setiap buka aplikasi selalu minta di update,0.0026,0.9939,0.0035,neutral,0.9939,negative,negative,negative,Ragu,Ragu,negative
+286,2024-01-17T10:31:19Z,1.4.0,1,Kok gak bisa di dolowd,0.0014,0.0339,0.9647,negative,0.9647,negative,neutral,neutral,Ragu,Ragu,neutral
+287,2024-01-23T11:47:03Z,1.4.0,5,Mantap,0.9972,0.0021,0.0007,positive,0.9972,positive,positive,positive,Yakin,Yakin,positive
+288,2024-01-26T11:17:35Z,1.4.3,5,Di lebih baguskan lagi,0.8879,0.0068,0.1054,positive,0.8879,positive,neutral,neutral,Ragu,Ragu,neutral
+289,2024-01-27T20:34:08Z,1.4.3,1,Pulihkan,0.6463,0.111,0.2427,positive,0.6463,negative,negative,negative,Ragu,Ragu,negative
+290,2024-01-26T22:53:42Z,1.4.4,1,"Baru seminggu yg lalu update, skr update lgi, msa tiap buka dsruh update terus2an, sampe hrs hapus bbrpa aplikasi cm gara2 update ini aplikasi, harusnya kl memang update ada peningkatan pelayanan diperbaiki lagi, ini sama saja isinya juga g ada yg berubah, ketahanan hp tiap org beda dan memori g ckup terus tiap update",0.0462,0.1171,0.8368,negative,0.8368,negative,negative,negative,Yakin,Yakin,negative
+291,2024-02-08T04:10:49Z,1.4.4,3,Kenapa setiap buka kok minta update terus ya ? Dari bula Januari hingga Februari ini sudah 2 × minta update .,0.0036,0.8896,0.1068,neutral,0.8896,neutral,negative,negative,Yakin,Yakin,negative
+292,2024-02-18T07:57:11Z,1.4.4,5,"Sangat membantu saya dalam pembayaran biaya putra saya di pondok, jadi tidak membebani santri dalam urusan pembayaran, tapi sayangnya kok sering update,,, saya harus menghapus beberapa aplikasi lain dulu... Kalo bisa jangan sering update terus ustadz... 🙏🙏🙏",0.1047,0.1064,0.7889,negative,0.7889,positive,negative,negative,Ragu,Ragu,negative
+293,2024-02-18T13:23:23Z,,5,"aplikasi👍👍 sangat membantu mempermudah pembayaran utap dll. saran : 1. kalau ditambah deadline pembayaran, akan sangat membantu 2. berhubung utap adalah key dari semua pembayaran, mungkin bisa untuk tagihan yang lain ditampilkan/diproses, dgn syarat utap harus lunas.",0.5921,0.3548,0.0531,positive,0.5921,positive,positive,positive,Yakin,Yakin,positive
+294,2024-03-03T08:22:44Z,1.4.4,5,Mantap sekali,0.9973,0.0019,0.0008,positive,0.9973,positive,positive,positive,Yakin,Yakin,positive
+295,2024-04-16T09:12:55Z,1.4.5,5,Sangat baik sekali dan sangat membantu kami sebagai wali santri,0.9911,0.0065,0.0024,positive,0.9911,positive,positive,positive,Yakin,Yakin,positive
+296,2024-05-09T01:36:02Z,1.4.6,5,Membantu,0.9882,0.0075,0.0043,positive,0.9882,positive,positive,positive,Ragu,Ragu,positive
+297,2024-06-20T01:48:53Z,1.4.6,5,Mantab,0.9971,0.0021,0.0008,positive,0.9971,positive,positive,positive,Yakin,Yakin,positive
+298,2024-07-02T21:53:38Z,,5,Bagus,0.9961,0.0022,0.0017,positive,0.9961,positive,positive,positive,Yakin,Yakin,positive
+299,2024-07-16T12:32:22Z,1.4.6,5,Sangat membantu orangbtua dalam mempermudah membayar biaya pesantren,0.9914,0.0065,0.0021,positive,0.9914,positive,positive,positive,Yakin,Yakin,positive
+300,2024-07-24T06:42:49Z,1.4.6,5,Ok,0.9444,0.0488,0.0068,positive,0.9444,positive,positive,positive,Ragu,Ragu,positive
+301,2024-07-24T12:21:47Z,1.4.6,5,Sangat membantu wali santri,0.9927,0.0055,0.0018,positive,0.9927,positive,positive,positive,Yakin,Yakin,positive
+302,2024-08-10T05:42:42Z,1.4.6,5,Bagus,0.9961,0.0022,0.0017,positive,0.9961,positive,positive,positive,Ragu,Ragu,positive
+303,2024-08-14T01:31:22Z,1.4.6,5,Profesional,0.9935,0.0044,0.0021,positive,0.9935,positive,neutral,neutral,Ragu,Ragu,neutral
+304,2024-09-05T02:16:12Z,,5,Good,0.9942,0.0032,0.0026,positive,0.9942,positive,positive,positive,Ragu,Ragu,positive
+305,2024-09-12T06:25:30Z,,1,Aplikasinya kacau. Sering ceket,0.0008,0.0014,0.9978,negative,0.9978,negative,negative,negative,Yakin,Yakin,negative
+306,2025-12-21T13:39:04Z,2.2.2,5,sangat membantu kami,0.9922,0.0061,0.0017,positive,0.9922,positive,positive,positive,Yakin,Yakin,positive
+307,2025-08-14T03:14:08Z,2.3.1,4,aplikasinya ngeleg kode VA yang diberikan selalu error ketika diuat untuk pembayaran,0.0006,0.0072,0.9922,negative,0.9922,positive,negative,negative,Yakin,Yakin,negative
+308,2025-12-25T03:53:14Z,2.3.0,5,good,0.9942,0.0032,0.0026,positive,0.9942,positive,positive,positive,Yakin,Yakin,positive
+309,2025-12-25T10:13:58Z,,1,sangat membantuu,0.9921,0.005,0.0029,positive,0.9921,negative,positive,positive,Yakin,Yakin,positive
+310,2025-12-27T06:30:33Z,,4,Fitur lebih lengkap dan pelayanannya oke.,0.9928,0.0067,0.0005,positive,0.9928,positive,positive,positive,Yakin,Yakin,positive
+311,2025-12-27T10:13:28Z,2.3.0,5,"sangat membantu untuk saya pribadi, dan seluruh wali santri",0.9684,0.0268,0.0048,positive,0.9684,positive,positive,positive,Yakin,Yakin,positive
+312,2025-12-28T15:39:50Z,1.4.6,2,"knapa el santre jika satu aplikasi, berbagi dg orang lain. selalu erorr (satu aplikasi el santri dipake oleh beberapa santri/orang sering erorr)",0.0023,0.0051,0.9926,negative,0.9926,negative,negative,negative,Yakin,Yakin,negative
+313,2025-01-09T00:38:50Z,,4,Maaf...klo siang sering eror,0.001,0.015,0.984,negative,0.984,positive,negative,negative,Yakin,Yakin,negative
+314,2025-03-19T16:35:41Z,,5,best,0.9965,0.0023,0.0012,positive,0.9965,positive,positive,positive,Yakin,Yakin,positive
+315,2025-03-20T16:42:03Z,,5,i like this app bcz make the payment of islamic student will be easily and for the money will controlled by the parents from house,0.016,0.9778,0.0062,neutral,0.9778,positive,positive,positive,Yakin,Yakin,positive
+316,2025-04-09T12:21:47Z,1.4.6,5,"sangat dan sangaaat bermanfa,at jazakumulloh khoiron",0.9338,0.0621,0.0041,positive,0.9338,positive,positive,positive,Yakin,Yakin,positive
+317,2025-04-17T08:52:36Z,1.4.6,5,bermanfaat 🙏👍,0.9907,0.0077,0.0015,positive,0.9907,positive,positive,positive,Yakin,Yakin,positive
+318,2025-04-18T04:56:34Z,1.4.6,3,tidak bisa masuk aplikasinya saat mau login ke simantap,0.0017,0.951,0.0473,neutral,0.951,neutral,negative,negative,Yakin,Yakin,negative
+319,2022-07-02T11:41:07Z,1.4.7,5,Mhon maaf sebelumnya Sy sangat mendukung sekali dengan aplikasi ini Cuman ada keluhan sedikit Tentang pembayaran utap sudah lunas Tapi msh muncul ada tunggakan Sekali lagi mohon maaf 🙏🙏🙏,0.0488,0.7194,0.2318,neutral,0.7194,positive,negative,negative,Ragu,Ragu,negative
+320,2025-05-19T21:07:10Z,1.4.6,5,Alhamdulillah..sangat bagus aplikasinya,0.995,0.0039,0.0011,positive,0.995,positive,positive,positive,Yakin,Yakin,positive
+321,2025-05-20T10:13:03Z,1.4.6,5,mantap aplikasi yg sangat membantu untuk membayar pendidikan anak saya di pondok salafiyah safiiyah,0.9911,0.0065,0.0024,positive,0.9911,positive,positive,positive,Yakin,Yakin,positive
+322,2025-05-21T04:00:29Z,,5,mantappp,0.9971,0.0021,0.0007,positive,0.9971,positive,positive,positive,Yakin,Yakin,positive
+323,2025-05-21T09:45:54Z,1.4.7,5,"Kami sampaikan terimakasih dan apresiasi yang sebesar besarnya, telah dibuatkan layanan/aplikasi yang sangat bermanfaat, memudahkan kami, wali santri memantau dan mengatur administrasi santri.",0.9646,0.033,0.0025,positive,0.9646,positive,positive,positive,Yakin,Yakin,positive
+324,2025-05-24T15:34:08Z,1.4.6,5,Sangat membantu,0.9935,0.0045,0.002,positive,0.9935,positive,positive,positive,Yakin,Yakin,positive
+325,2025-06-08T22:18:52Z,1.4.7,5,Terimakasih,0.9149,0.0814,0.0037,positive,0.9149,positive,positive,positive,Ragu,Ragu,positive
+326,2025-06-17T01:22:27Z,1.4.7,3,cukup membantu,0.9619,0.0239,0.0142,positive,0.9619,neutral,positive,positive,Yakin,Yakin,positive
+327,2025-07-01T23:29:18Z,1.4.7,4,sangat memudahkan utk pembayaran,0.9905,0.0086,0.0009,positive,0.9905,positive,positive,positive,Yakin,Yakin,positive
+328,2025-07-03T03:51:33Z,1.4.7,5,aplikasi yang simpel dan memudahkan wali santri untuk akses tagihan dan pembayaran UTAP dan segala sesuatunya terkait santri ...,0.9552,0.0432,0.0015,positive,0.9552,positive,positive,positive,Yakin,Yakin,positive
+329,2025-07-04T15:35:00Z,1.4.7,5,sangat baik dan efisien,0.9958,0.0028,0.0013,positive,0.9958,positive,positive,positive,Yakin,Yakin,positive
+330,2024-01-12T06:11:56Z,1.4.7,5,"simantap memang mantaaaaap... mempermudah pembayaran,simple dan praktis...",0.9967,0.0026,0.0007,positive,0.9967,positive,positive,positive,Yakin,Yakin,positive
+331,2025-07-29T02:19:44Z,2.0.0,5,bismillah,0.8202,0.1772,0.0027,positive,0.8202,positive,neutral,neutral,Ragu,Ragu,neutral
+332,2025-07-29T12:43:09Z,1.4.7,5,dengan adanya aplikasi ini kita bisa lebih tahu tentang pengeluaran anak di pondok,0.0634,0.93,0.0066,neutral,0.93,positive,positive,positive,Yakin,Yakin,positive
+333,2025-07-29T14:51:12Z,1.4.7,5,Alhamdulillah,0.9893,0.0093,0.0014,positive,0.9893,positive,neutral,neutral,Ragu,Ragu,neutral
+334,2025-07-30T06:47:07Z,,5,mantap,0.9972,0.0021,0.0007,positive,0.9972,positive,positive,positive,Yakin,Yakin,positive
+335,2025-07-30T07:34:53Z,2.0.0,4,masih perlu perbaikan,0.0552,0.6839,0.2609,neutral,0.6839,positive,negative,negative,Yakin,Yakin,negative
+336,2025-07-30T10:37:50Z,2.0.0,5,masyaallah semakin canggih media pesantren .,0.7965,0.0642,0.1393,positive,0.7965,positive,positive,positive,Yakin,Yakin,positive
+337,2025-07-30T13:46:49Z,1.2.3,5,Barokallah...,0.1726,0.0229,0.8045,negative,0.8045,positive,neutral,neutral,Yakin,Yakin,neutral
+338,2025-07-30T19:38:25Z,2.0.0,5,"Apapun yang Guru tentukan untuk mendidik putra putri saya, saya akan patuh terhadap keputusannya dan saya akan terus mendukung walau hanya melalui doa.",0.8937,0.1036,0.0026,positive,0.8937,positive,positive,positive,Yakin,Yakin,positive
+339,2025-07-31T11:25:52Z,2.0.0,5,semoga kedepannya lebih baik,0.9527,0.0384,0.0089,positive,0.9527,positive,positive,positive,Yakin,Yakin,positive
+340,2025-07-31T17:45:39Z,2.0.0,5,mantap,0.9972,0.0021,0.0007,positive,0.9972,positive,positive,positive,Yakin,Yakin,positive
+341,2025-08-02T06:18:07Z,2.0.0,5,mau bertanya ust.. ko mau bayar utap dsni gak bisa y di pencet?,0.0018,0.4857,0.5125,negative,0.5125,positive,neutral,neutral,Yakin,Yakin,neutral
+342,2025-08-03T08:14:46Z,2.0.0,4,lebih lengkap namun perlu pembenahan,0.1713,0.5359,0.2928,neutral,0.5359,positive,positive,positive,Ragu,Ragu,positive
+343,2025-08-06T08:10:21Z,2.0.0,5,masih banyak yang perlu d benahi,0.3787,0.5981,0.0232,neutral,0.5981,positive,positive,positive,Ragu,Ragu,positive
+344,2025-08-06T14:28:34Z,2.0.0,5,sangat sigap dan profeseonal,0.9927,0.0064,0.0009,positive,0.9927,positive,positive,positive,Yakin,Yakin,positive
+345,2025-08-06T15:16:47Z,2.0.0,5,"Sangat mendukung, mempermudah ,dan setiap kendala selalu mendapat solusi admin respon cepat dan ramah, Barokallahufikum ❤️",0.8629,0.1302,0.007,positive,0.8629,positive,positive,positive,Yakin,Yakin,positive
+346,2025-08-06T15:18:02Z,2.0.0,5,Alhamdulillah sangat terbantu dengan adanya El santri urusan Jadi mudah dan kalo ada kendala cepat di respon Jadi pikiran tentang 🙏🙏☺️,0.8018,0.1829,0.0153,positive,0.8018,positive,positive,positive,Yakin,Yakin,positive
+347,2025-08-07T03:48:05Z,2.0.0,5,Aplikasi ringan namun berbobot. Sangat membantu orang tua/wali santri dalam hal perkembangan santrinya. Salut lagi pada pelayanan admin sangat garcep. Maju selalu salafiyah Syafi'iyah amin....,0.9958,0.0028,0.0014,positive,0.9958,positive,positive,positive,Yakin,Yakin,positive
+348,2025-08-08T06:59:53Z,,5,ok,0.9444,0.0488,0.0068,positive,0.9444,positive,neutral,neutral,Ragu,Ragu,neutral
+349,2025-08-09T10:23:54Z,2.0.0,4,"untuk metode pembayaran, mohon ditambah lagi bank nya🙏 bank mandiri gaada",0.0023,0.9952,0.0025,neutral,0.9952,positive,neutral,neutral,Ragu,Ragu,neutral
+350,2025-08-14T04:24:21Z,2.0.1,5,"saya sangat mendukung aplikasi ini, saya mau tanya untuk login ke utap pakai apa, karena kemarin aplikasinya hilang mungkin tehapus",0.0092,0.6007,0.3901,neutral,0.6007,positive,neutral,neutral,Yakin,Yakin,neutral
+351,2025-08-14T05:03:16Z,2.0.1,5,super bagus banget,0.9972,0.0017,0.0011,positive,0.9972,positive,positive,positive,Yakin,Yakin,positive
+352,2025-08-15T16:52:33Z,2.0.1,5,aplikasi khusus buat wali santri Joss mantap,0.9943,0.0048,0.0009,positive,0.9943,positive,positive,positive,Yakin,Yakin,positive
+353,2025-08-20T22:48:03Z,2.0.1,5,punya saya masih pengembangan.. mau top up unag saku tidak bisa,0.0022,0.7078,0.29,neutral,0.7078,positive,negative,negative,Ragu,Ragu,negative
+354,2025-08-25T03:05:31Z,2.0.1,5,sangat bagus,0.9966,0.002,0.0014,positive,0.9966,positive,positive,positive,Yakin,Yakin,positive
+355,2025-08-27T02:19:38Z,,5,berkah,0.9944,0.0043,0.0013,positive,0.9944,positive,neutral,neutral,Yakin,Yakin,neutral
+356,2025-08-28T00:16:51Z,,5,Aplikasinya kok pembayaran cicil tidak ada ust... itu sangat membantu untuk mencicil terutama pembayaran utap,0.9217,0.0498,0.0285,positive,0.9217,positive,neutral,neutral,Yakin,Yakin,neutral
+357,2025-08-28T23:50:20Z,,1,"kapan kira-kira aktifnya menu cicilan, mohon responnya. karena anak kami tiga yg mondok di Sukorejo.",0.0011,0.9955,0.0034,neutral,0.9955,negative,neutral,neutral,Yakin,Yakin,neutral
+358,2025-08-31T06:09:34Z,2.0.1,5,apknya bagus,0.9904,0.0056,0.004,positive,0.9904,positive,positive,positive,Yakin,Yakin,positive
+359,2025-09-01T14:39:28Z,2.1.0,5,bg mana cara pindah kan saldo dari elsantri lama ke elsantri baru makasi,0.0063,0.975,0.0186,neutral,0.975,positive,neutral,neutral,Yakin,Yakin,neutral
+360,2025-09-01T15:26:39Z,,5,Alhamdulillah sangat membantu.. semoga bermanfaat,0.9612,0.0343,0.0045,positive,0.9612,positive,positive,positive,Yakin,Yakin,positive
+361,2025-07-29T11:45:03Z,2.1.0,5,"Hasil Update 1 september Sudah bisa cek saldo, skedar saran agar dapat mnsmbah Pilihan TopUp Bank lain selain BCA & BNI, Mengingat kami keduamya tidak punya. mohpn maaf dan terimakasih",0.0032,0.9911,0.0057,neutral,0.9911,positive,positive,positive,Ragu,Ragu,positive
+362,2025-09-02T09:13:32Z,2.0.1,5,maaf aplikasinya simantap kok tiba2 hilang sendiri.... tlng di konfirmasi...,0.0009,0.0954,0.9037,negative,0.9037,positive,negative,negative,Yakin,Yakin,negative
+363,2025-09-03T00:26:39Z,1.4.6,1,tambah parah tidak bisa lupa PIN,0.0024,0.0027,0.9949,negative,0.9949,negative,negative,negative,Yakin,Yakin,negative
+364,2025-09-03T01:10:29Z,2.1.0,5,aplikasi nya bagus dan mudah tapi untuk topup uang saku mohon di tambah dari bank lain selain bni dan bca. karena sebagian gak punya rekening bank tersebut. untuk sebagian besar masyarakat yang menengah ke bawah yang pasti menggunakan bank BRI.,0.4932,0.1056,0.4011,positive,0.4932,positive,positive,positive,Ragu,Ragu,positive
+365,2025-09-04T17:14:50Z,2.1.0,1,habis pakai pin gak bisa masuk terus salah pin terus gmna kk mohon solusi kk,0.002,0.4855,0.5125,negative,0.5125,negative,negative,negative,Yakin,Yakin,negative
+366,2021-05-23T13:17:44Z,2.1.0,3,Knp barusan mau masuk ke elsantri habis install keluar tulisan masukkan pin anda ya min? sy tulis lupa pin ganti pin baru..keluar kesalahan input gak bisa masuk ke elsantrinya ..knp ya min,0.0024,0.3977,0.5999,negative,0.5999,neutral,neutral,neutral,Ragu,Ragu,neutral
+367,2025-09-04T23:28:27Z,2.1.0,5,"sekedar usulan, minta tolong di aplikasi juga ada informasi tentang deadline pembayaran",0.0011,0.9941,0.0049,neutral,0.9941,positive,neutral,neutral,Yakin,Yakin,neutral
+368,2025-09-05T17:15:16Z,,5,Mohon ditambahkan Bank Lain Selain BCA dan BNI.,0.0012,0.9977,0.0011,neutral,0.9977,positive,neutral,neutral,Yakin,Yakin,neutral
+369,2025-09-06T20:48:23Z,2.1.0,5,muantap,0.9961,0.0029,0.0009,positive,0.9961,positive,positive,positive,Yakin,Yakin,positive
+370,2025-09-07T03:33:57Z,2.1.0,5,"Aplikasi bagus, cuma ada kendala tidak bisa di buka dan kami melayani wali santri yg tidak punya hp android biasanya lancar sekarang tidak bisa, mohon penjelasannya",0.0097,0.9654,0.0249,neutral,0.9654,positive,negative,negative,Ragu,Ragu,negative
+371,2025-08-19T07:25:21Z,,1,"Sedih bgt tdk bisa dilakukan pembayaran melalui bank BRI, BNI, BSI dan BCA, walaupun sudah tersedia bank nya🙏🥹",0.0035,0.0315,0.9651,negative,0.9651,negative,negative,negative,Ragu,Ragu,negative
+372,2025-09-08T15:49:17Z,2.1.0,5,Sangat Membantu bagi Kami Wali Santri,0.9746,0.0199,0.0055,positive,0.9746,positive,positive,positive,Yakin,Yakin,positive
+373,2025-09-09T00:01:33Z,2.1.0,5,Alhamdulillah di bantu dengan mudah,0.9537,0.0437,0.0027,positive,0.9537,positive,positive,positive,Yakin,Yakin,positive
+374,2025-09-09T01:32:16Z,2.1.0,5,Mantap aplikasi ini sangat bermanfaat untuk anak yang lagi di pondok pesantren 👍👍,0.9871,0.0101,0.0028,positive,0.9871,positive,positive,positive,Yakin,Yakin,positive
+375,2025-09-09T01:49:29Z,2.1.0,5,respon pelayanan yang cepat ketika ada kendala menggunakan aplikasi,0.9164,0.0819,0.0017,positive,0.9164,positive,positive,positive,Yakin,Yakin,positive
+376,2025-09-09T07:38:24Z,,5,"Sebagai wali santri sangat merasa terbantu dengan aplikasi ini, untuk aplikasi uang saku semoga bisa ditambahkan bank BRI dan bank lainya",0.7261,0.2674,0.0065,positive,0.7261,positive,positive,positive,Ragu,Ragu,positive
+377,2025-09-09T09:56:46Z,2.1.0,5,"sangat terbantu dengan ElSantri, karena pembayaran lebih mudah dan proses cepat. terimakasih ElSantri 😍😍",0.8679,0.1293,0.0028,positive,0.8679,positive,positive,positive,Yakin,Yakin,positive
+378,2025-09-09T11:25:01Z,2.1.0,5,mudah2n segera aktif semua fiturnya dan tambahkan dong pilihan bank nya utk top up uang saku,0.0232,0.9738,0.003,neutral,0.9738,positive,positive,positive,Yakin,Ragu,positive
+379,2025-09-09T12:13:59Z,2.1.0,5,"mudah dan sangat membantu buat anak2 yang ada di pesantren sekaligus tidak ada lagi kebohongan soal uang tambahan pesantren dll yang kadang dilakukan oleh anak, jazakumullahu ahsanal jaza",0.9668,0.0286,0.0047,positive,0.9668,positive,positive,positive,Yakin,Yakin,positive
+380,2025-09-09T22:24:20Z,2.1.0,3,"tidak bisa login kak,pake mode lupa pin tapi pas di masukkan kodenya ada tulisan kesalahan input trus",0.0011,0.8008,0.1981,neutral,0.8008,neutral,neutral,negative,Ragu,Ragu,negative
+381,2025-09-10T09:21:59Z,2.1.0,5,"assalamualaikum ustd, saya selaku wali santri ingin mengusulkan tentang pembayaran yang Bank mandiri mohon segera di sediakan supaya lebih gampang transaksi nya, sekian jazakumullah khairon",0.1103,0.8732,0.0166,neutral,0.8732,positive,neutral,neutral,Ragu,Ragu,neutral
+382,2025-09-10T12:05:51Z,2.1.0,5,mantapp,0.9972,0.002,0.0008,positive,0.9972,positive,positive,positive,Yakin,Yakin,positive
+383,2025-09-10T12:14:10Z,2.1.0,5,"sangat bagus, sangat memudahkan, masya Allah",0.9953,0.0034,0.0013,positive,0.9953,positive,positive,positive,Yakin,Yakin,positive
+384,2024-05-17T05:56:02Z,2.1.0,5,"tidak bisa masuk eror terus,,,",0.0007,0.0722,0.9271,negative,0.9271,positive,neutral,negative,Ragu,Yakin,negative
+385,2025-09-11T09:30:00Z,2.1.0,5,alhmdulillaah jadi mudah semuanya berkat el santri.. syukron jazakillaah admin el santri barokallooh fiikum jamii'an... 🙏☺🙏👍👍👍,0.7985,0.1903,0.0113,positive,0.7985,positive,positive,positive,Yakin,Yakin,positive
+386,2025-09-11T16:56:16Z,2.1.0,5,Aplikasi Luar Biasa Respon Adminnya Baik Cepat. Semoga sehat selalu ya semuanya...,0.9913,0.0067,0.0019,positive,0.9913,positive,positive,positive,Yakin,Yakin,positive
+387,2025-09-12T00:50:00Z,2.1.0,5,Alhamdulillah memudahkan wali santri dan transparans n adminnya ramah,0.9774,0.0213,0.0014,positive,0.9774,positive,positive,positive,Yakin,Yakin,positive
+388,2025-09-13T03:21:23Z,2.1.0,5,Sangat membantu dan fast respon,0.9765,0.0215,0.0021,positive,0.9765,positive,positive,positive,Yakin,Yakin,positive
+389,2025-09-13T03:28:45Z,2.1.0,5,sejak adanya aplikasi elsantri kami sebagai pengurus iksass dan wali santri sangat membantu & memudahkan terimakasih 🙏,0.3069,0.6758,0.0173,neutral,0.6758,positive,positive,positive,Yakin,Yakin,positive
+390,2025-09-13T03:47:18Z,2.1.0,5,Alhamdulillah sangat membantu kami dg sangat baik,0.9845,0.0133,0.0022,positive,0.9845,positive,positive,positive,Yakin,Yakin,positive
+391,2025-09-13T05:26:27Z,2.1.0,5,sangat membantu,0.9935,0.0045,0.002,positive,0.9935,positive,positive,positive,Yakin,Yakin,positive
+392,2025-09-13T05:39:02Z,2.1.0,5,masyaallah grecep banget cust ny di permudah semua nya trimakasih🙏,0.9423,0.04,0.0177,positive,0.9423,positive,positive,positive,Yakin,Yakin,positive
+393,2025-09-13T07:54:56Z,,5,aplikasi yang sangat membantu dan memudahkan segala sesuatu yang berkaitan dengan santri the best🤩🤩🤩😍,0.8905,0.0994,0.0101,positive,0.8905,positive,positive,positive,Yakin,Yakin,positive
+394,2025-09-18T02:38:51Z,2.1.0,4,"aplikasinya bagus tp untuk loginnya jgn trlalu ribet hrs mggunakan sidik jari atau scan wajah,banyak yg tdk bs kebaca jdinya ksulitan masuk nanti akan berpengaruh kpd pembayaran krn tdk bs mengases elsantri..smoga bs di sederhanakan untuk loginnya.",0.6275,0.175,0.1975,positive,0.6275,positive,neutral,negative,Yakin,Ragu,negative
+395,2025-09-21T08:37:06Z,2.1.0,5,Good job,0.993,0.005,0.002,positive,0.993,positive,positive,positive,Yakin,Yakin,positive
+396,2025-10-04T05:53:25Z,2.1.0,5,Alhamdulillah aplikasi Elsantri semakin bagus..fitur nya semakin lengkap,0.9917,0.0076,0.0006,positive,0.9917,positive,positive,positive,Yakin,Yakin,positive
+397,2023-07-23T03:41:13Z,2.2.1,5,keluhan2 sebelumnya sudah di dengar dan aplikasi sudah mudah di gunakan pembayaran juga sudah sangat mudah,0.8895,0.1051,0.0055,positive,0.8895,positive,positive,positive,Yakin,Yakin,positive
+398,2025-10-13T08:18:38Z,,5,bayar SPP dan biaya pesantren jadi mudah,0.9771,0.0221,0.0007,positive,0.9771,positive,positive,positive,Yakin,Yakin,positive
+399,2025-10-14T15:36:32Z,2.2.1,5,lebih mudah dalam transaksi pembayaran utap,0.9614,0.0375,0.0011,positive,0.9614,positive,positive,positive,Yakin,Yakin,positive
+400,2025-10-19T04:32:03Z,2.2.2,5,Mohon ditambah Bank yang lainnya utk Top Up uang saku santri,0.0016,0.9969,0.0015,neutral,0.9969,positive,neutral,neutral,Yakin,Ragu,neutral
+401,2024-01-13T00:00:44Z,2.2.2,1,"kenapa metode pembayaran bank yg tertera selalu berubah2? dan sangat tidak memudahkan pembayaran. tidak bisa melalui mbanking, bagi sebagian orang untuk pergi ke atm mungkin bisa dibilang cukup jauh hanya untuk mengirim uang saku. tolong perbaikannya",0.0048,0.0073,0.9879,negative,0.9879,negative,negative,negative,Ragu,Ragu,negative
+402,2023-03-29T10:05:44Z,2.2.2,1,gak cocok mondok di ponpes skj mahal2 padahal santri sdh belix d dalam dawuhx alm kiai fawaid kalau beli d ponpes akan d kurangi utapx gak taunya tambah jadi,0.0027,0.0018,0.9955,negative,0.9955,negative,negative,negative,Ragu,Ragu,negative
+403,2025-11-06T16:18:31Z,2.2.2,5,sangat membantu...,0.9929,0.0045,0.0026,positive,0.9929,positive,positive,positive,Yakin,Yakin,positive
+404,2025-11-06T22:57:47Z,,5,Aplikasi ini sangat membantu,0.9905,0.0074,0.0021,positive,0.9905,positive,positive,positive,Yakin,Yakin,positive
+405,2025-11-07T21:31:37Z,,5,sangat membantu 😃,0.9852,0.0113,0.0035,positive,0.9852,positive,positive,positive,Yakin,Yakin,positive
+406,2025-11-11T16:06:42Z,2.3.0,5,"terimakasih, karena aplikasinya sangat mudah digunakan dan mempermudah kami wali santri,dan bisa memantau anak kami juga karena fiturnya lengkap bertahap di upgrade",0.981,0.0179,0.0011,positive,0.981,positive,positive,positive,Yakin,Yakin,positive
+407,2025-11-14T23:23:49Z,,5,semoga terus berkembang,0.8547,0.14,0.0053,positive,0.8547,positive,positive,positive,Yakin,Yakin,positive
+408,2025-11-16T08:14:13Z,2.2.2,5,isi aplikasi nya lebih lengkap dan mudah dimengerti,0.9496,0.0485,0.002,positive,0.9496,positive,positive,positive,Yakin,Yakin,positive
+409,2025-11-21T22:17:35Z,2.2.1,5,Bagus,0.9961,0.0022,0.0017,positive,0.9961,positive,positive,positive,Yakin,Yakin,positive
+410,2025-11-26T02:01:10Z,2.3.0,5,mantappp,0.9971,0.0021,0.0007,positive,0.9971,positive,positive,positive,Yakin,Yakin,positive
+411,2026-03-07T11:57:13Z,2.3.1,5,baguss,0.9955,0.0021,0.0024,positive,0.9955,positive,positive,positive,Yakin,Yakin,positive
+412,2026-04-29T23:43:54Z,2.3.1,5,"Aplikasinya sangat membantu dan memudahkan, the best lah pokoknya.",0.9968,0.0026,0.0006,positive,0.9968,positive,positive,positive,Yakin,Yakin,positive
+413,2026-01-21T21:57:02Z,2.3.1,1,"tolong untuk top up el santri untuk bank jatim dan bank bri di adakan,,, kmi ksulitn untuk top up",0.007,0.9795,0.0135,neutral,0.9795,negative,positive,positive,Yakin,Yakin,positive
+414,2026-05-08T11:03:32Z,2.3.1,5,sangat membantu bayar pendidikan adek say,0.989,0.0061,0.0048,positive,0.989,positive,positive,positive,Yakin,Yakin,positive
+415,2026-05-09T15:40:15Z,2.3.1,5,❤,0.9349,0.0556,0.0095,positive,0.9349,positive,positive,positive,Yakin,Yakin,positive
+416,2026-05-15T21:39:18Z,,5,Sangat bagus mempermudah utk keuangan santri,0.9914,0.0064,0.0022,positive,0.9914,positive,positive,positive,Yakin,Yakin,positive
+417,2026-05-18T15:06:02Z,2.3.1,5,sangat membantu dan ramah pelayanan nya syukran kastiran,0.9888,0.0084,0.0028,positive,0.9888,positive,positive,positive,Yakin,Yakin,positive
+418,2026-05-19T02:58:23Z,2.3.1,5,dengan adanya aplikasi ini saya sangat terbantu terimakasih 🙏,0.6147,0.3732,0.012,positive,0.6147,positive,positive,positive,Yakin,Yakin,positive
+419,2026-06-07T09:00:07Z,,5,sangat memuaskan bagi para wali santri agar bisa melihat rekam jejak pengeluaran dan tanggungan para anak didiknya,0.9841,0.0069,0.009,positive,0.9841,positive,neutral,neutral,Ragu,Ragu,neutral
+420,2026-06-10T11:06:23Z,,5,Sangat bagus,0.9966,0.002,0.0014,positive,0.9966,positive,positive,positive,Yakin,Yakin,positive
+421,2026-06-30T18:07:31Z,2.3.1,5,mantap,0.9972,0.0021,0.0007,positive,0.9972,positive,positive,positive,Yakin,Yakin,positive
+422,2026-07-06T10:25:47Z,2.3.1,3,"saya walisantri baru tahun 2026 - 2027. anak saya ada di asrama Ma'hadul Qur'an / Asrama putra. saat saya penyerahan santri dg ketua kamar, ketua kamar memberi tahu saya kalau kartu santri tidak bisa di pakai buat kebutuhan sehari hari seperti makan dan jajan di area asrama Tahfiz. info yg sy dapatkan kartu santri hanya bisa di pakai di asrama pusat. yg mau saya tanyakan. apakah kartu santri bisa di pakai TARIK TUNAI di kantornya? kalau bisa apa nama kantornya? mohon infonya",0.0178,0.9418,0.0404,neutral,0.9418,neutral,neutral,neutral,Ragu,Ragu,neutral
+423,2026-07-11T06:39:41Z,2.3.1,5,sangat membantu. admin juga membalas dengan cepat saat ada kendala,0.9828,0.0156,0.0017,positive,0.9828,positive,positive,positive,Yakin,Yakin,positive
+424,2026-07-30T13:20:59Z,,5,aplikasi elsantri ini memudahkan untuk pembayaran santri putra putri nya dan melihat berita di pondok pesantren juga,0.3469,0.6498,0.0033,neutral,0.6498,positive,positive,positive,Yakin,Yakin,positive
+425,2026-08-29T02:44:24Z,2.4.1,5,sangat menbatu sekali..... kembang kan lagi kak,0.9838,0.0044,0.0118,positive,0.9838,positive,positive,positive,Yakin,Yakin,positive
+426,2026-08-29T05:55:01Z,2.4.1,5,mudah memantau biaya santri,0.9886,0.0101,0.0013,positive,0.9886,positive,positive,positive,Yakin,Yakin,positive
+427,2026-08-29T11:12:43Z,2.3.1,5,"sangat membantu kpd kami, khususnya wali santri, karena kami sebagai wali santri bisa memantau putra dan putri kami dari rumah 👍🙏❤️",0.7096,0.2793,0.0111,positive,0.7096,positive,positive,positive,Yakin,Yakin,positive
+428,2026-08-29T11:29:49Z,2.4.1,5,"aplikasi termudah untuk santri dari luar daerah,mudah di pakai pengguna dan orang tua yg ingin memberikan bekal untuk anaknya..aman, nyaman, dan mudah di pakai...pokoknya oke deh good very good.",0.9977,0.0014,0.0009,positive,0.9977,positive,positive,positive,Yakin,Yakin,positive
+429,2026-09-01T00:00:47Z,2.3.1,5,sangat bermanfaat seluruh akses pendidikan di pondok.,0.9905,0.008,0.0015,positive,0.9905,positive,positive,positive,Yakin,Yakin,positive
+430,2026-09-12T00:37:18Z,2.3.1,5,mudah digunakan dan dinavigasi,0.9593,0.0385,0.0022,positive,0.9593,positive,positive,positive,Yakin,Yakin,positive
+431,2026-01-01T21:46:58Z,2.3.1,5,sangat membantu saya sebagai waki santri,0.9792,0.0159,0.0049,positive,0.9792,positive,positive,positive,Yakin,Yakin,positive
+432,2026-01-14T02:30:02Z,2.3.1,5,sangat membantu. tapi tolong jangan terlalu besar kapasitas Memorinya . karena sebagian hp tidak kuat,0.0147,0.0095,0.9757,negative,0.9757,positive,positive,positive,Yakin,Yakin,positive
+433,2026-01-17T03:02:14Z,2.3.1,5,sangat bermanfaat bagi orang tua dlm memantau perkembangan putra/i yg sdg belajar di Ponpes Salafiyah Syafi'iyah Sukorejo Situbondo,0.7431,0.2504,0.0065,positive,0.7431,positive,positive,positive,Yakin,Yakin,positive
+434,2026-01-17T15:07:14Z,2.3.1,5,"saya bangga menjadi alumni sukorejo, sekarang sdh gak perlu repot"" dan hawatir jika ada pembayaran utap, ujian, bahkan uang transportasi untuk puja, bayar lewat el santri, baguss bangettt terbantu adanya aplikasi ini, barokallah",0.9966,0.0023,0.0011,positive,0.9966,positive,positive,positive,Yakin,Yakin,positive
+435,2026-01-18T06:55:37Z,2.3.1,5,top,0.9971,0.0021,0.0009,positive,0.9971,positive,positive,positive,Yakin,Yakin,positive
+436,2026-01-19T01:14:35Z,,5,bagus,0.9961,0.0022,0.0017,positive,0.9961,positive,positive,positive,Yakin,Yakin,positive
+437,2026-01-21T00:33:42Z,2.3.1,5,mantabp,0.9971,0.0019,0.0011,positive,0.9971,positive,positive,positive,Yakin,Yakin,positive
+438,2026-01-28T00:01:07Z,2.3.1,2,knp saat saya sdh bayar tpi di aplkasi blm bayar spp padahal sudah bayar,0.002,0.6553,0.3427,neutral,0.6553,negative,neutral,neutral,Ragu,Ragu,neutral
+439,2026-01-31T06:31:44Z,2.3.1,5,Kami sebagai walisantri merasa sangat terbantu dengan adanya aplikasi ini karena memudahkan kami dalam hal pembayaran administrasi putra putri kami yg ada di pondok... Semoga aplikasi ini berkembang menjadi lebih baik lagi kedepannya...,0.977,0.0193,0.0037,positive,0.977,positive,positive,positive,Yakin,Yakin,positive
+440,2026-02-10T13:43:19Z,,5,"Alhamdulillah,dengan adanya apk ini jadi lebih mudah mengetahui kondisi santri di pondok dan update informasi tentang pondok",0.9139,0.0832,0.0029,positive,0.9139,positive,positive,positive,Yakin,Yakin,positive
+441,2026-02-12T03:42:36Z,2.3.1,5,sangat membantu kelancaran dlm pembayaran semua tangguhan santri d pesantren,0.9865,0.0112,0.0022,positive,0.9865,positive,positive,positive,Yakin,Yakin,positive
+442,2026-02-21T22:18:56Z,2.3.1,5,GK tau mau ngasih alasan apalagi karena apk bgs bngt,0.0123,0.004,0.9838,negative,0.9838,positive,positive,positive,Yakin,Yakin,positive
+443,2026-02-25T17:27:37Z,2.3.1,5,sangat baik,0.9952,0.0031,0.0017,positive,0.9952,positive,positive,positive,Yakin,Yakin,positive

@@ -1,0 +1,174 @@
+{
+ "teacher_f1_typo": 0.7232274688912156,
+ "teacher_keep_typo": 0.9322799097065463,
+ "changed_typo": 0.7110609480812641,
+ "teacher_f1_emoji": 0.6802605591959362,
+ "teacher_keep_emoji": 0.8826185101580135,
+ "changed_emoji": 1.0,
+ "teacher_f1_codemix": 0.7460770836262952,
+ "teacher_keep_codemix": 0.9751693002257337,
+ "changed_codemix": 0.6117381489841986,
+ "teacher_f1_regional": 0.7267593824554467,
+ "teacher_keep_regional": 0.927765237020316,
+ "changed_regional": 0.49435665914221216,
+ "teacher_f1_clean": 0.7390964960732402,
+ "oracle_keep_typo": 0.9345372460496614,
+ "oracle_keep_emoji": 0.9548532731376975,
+ "oracle_keep_codemix": 0.963882618510158,
+ "oracle_keep_regional": 0.9706546275395034,
+ "aug_n": 1772,
+ "aug_teacher_keep": 0.9001128668171557,
+ "aug_oracle_keep": 0.922686230248307,
+ "aug_teacher_keep_pos": 0.9323432343234324,
+ "aug_oracle_keep_pos": 0.9595709570957096,
+ "aug_teacher_keep_neu": 0.8478260869565217,
+ "aug_oracle_keep_neu": 0.8586956521739131,
+ "aug_teacher_keep_neg": 0.8133802816901409,
+ "aug_oracle_keep_neg": 0.8274647887323944,
+ "aug_identical_frac": 0.2144469525959368,
+ "examples": [
+  {
+   "source": "Aplikasi ini sangat membantu untuk bayar tagihan",
+   "slang": "apk ini sngt mmbantu utk bayar tagihan",
+   "typo": "apikasi ini sagat membantu untk bayar tagihna",
+   "drop": "aplikasi ini membantu untuk bayar tagihan",
+   "elong": "aplikasi ini sangat membantu untuk bayar tagihannn",
+   "combined": "apliksainya ini sngt mmbantu buat bayarr taihan",
+   "test_typo": "Aplikasi ini sangat membantu untuk bayar tghn",
+   "test_emoji": "Aplikasi ini sangat membantu ⏳ 🏫 untuk bayar 🙏 tagihan",
+   "test_codemix": "app ini very helpful untuk bayar tagihan",
+   "test_regional": "Aplikasi iki pol membantu untuk bayar tagihan"
+  },
+  {
+   "source": "Kenapa tidak bisa login padahal sudah daftar",
+   "slang": "kenapa gak bs login padahal udh daftar",
+   "typo": "khenapa tidak bisa login padhal sudah dahftar",
+   "drop": "kenapa tidak login padahal sudah daftar",
+   "elong": "kenapa tidak bisa login padahal sudah daftarrr",
+   "combined": "kenapa nggk biassss login padahal sudah daftar",
+   "test_typo": "Kenapa tidak bisa login padahal sudah dftr",
+   "test_emoji": "Kenapa tidak bisa login ⏳ 🏫 padahal sudah 🙏 daftar",
+   "test_codemix": "Kenapa can't login padahal sudah daftar",
+   "test_regional": "ngapa ndak saget login padahal sudah daftar"
+  },
+  {
+   "source": "Terima kasih, mantap aplikasinya",
+   "slang": "makasih, mantul aplikasinya",
+   "typo": "teria kasih, matnap aplikasinya",
+   "drop": "terima kasih, aplikasinya",
+   "elong": "terima kasih, mantap aplikasinyaaa",
+   "combined": "terima kasi, manatp aplikasinya",
+   "test_typo": "Terima kasih, mantap aplikasinya",
+   "test_emoji": "Terima kasih, 🏫 ⏳ mantap 🏫 aplikasinya",
+   "test_codemix": "thank you, nice aplikasinya",
+   "test_regional": "suwun, josss aplikasinya"
+  }
+ ],
+ "aug_label_change_examples": [
+  {
+   "src": "Aplikasi ini sangat membantu saya ketika hendak membayar uang pendidikan anak saya",
+   "aug": "aplikasi ini sangtaa mefmbantu sy ketika hendak membayar uang pendidikan anak",
+   "teacher_src": 0,
+   "teacher_aug": 1,
+   "gold": 0
+  },
+  {
+   "src": "Maaf sebelumnya,saya mau bertanya.gimana kalok kita ganti nomor?sedangkan nomor yang kemaren itu udah gakbisa dipakek",
+   "aug": "maaf sebelumnya,saya mau bertanya.gimana kalok kita ganti nomor?sedangkan nomor yg kemaren itu udgahhh diapkek",
+   "teacher_src": 1,
+   "teacher_aug": 2,
+   "gold": 1
+  },
+  {
+   "src": "MohonMaaf Gimana Cara Login nya?",
+   "aug": "mohonmaaf gimana cxaraaa nya?",
+   "teacher_src": 1,
+   "teacher_aug": 2,
+   "gold": 1
+  },
+  {
+   "src": "Semoga bermanfaat buat semua wali santri ponpes Sukorejo se-nusantara",
+   "aug": "semoga bermanfaat bautttt semua santri ponpes sukorejo se-nusantara",
+   "teacher_src": 1,
+   "teacher_aug": 0,
+   "gold": 0
+  },
+  {
+   "src": "Semoga bermanfaat buat semua wali santri ponpes Sukorejo se-nusantara",
+   "aug": "semga bermanfaat buat sema wali santri ponpes sukorejoooo se-nusantara",
+   "teacher_src": 1,
+   "teacher_aug": 0,
+   "gold": 0
+  },
+  {
+   "src": "Semoga bermanfaat buat semua wali santri ponpes Sukorejo se-nusantara",
+   "aug": "semsogaa bermanfaat baut semua wanli santri poonpes sukorejo se-nusantara",
+   "teacher_src": 1,
+   "teacher_aug": 0,
+   "gold": 0
+  },
+  {
+   "src": "Cara login gmna , terus password nya apa",
+   "aug": "cara login gmna , tedrus password nya",
+   "teacher_src": 1,
+   "teacher_aug": 2,
+   "gold": 1
+  },
+  {
+   "src": "Alhamdulillah.... Terimakasih sudah membuat app ini...",
+   "aug": "alhamdulillah.... terimakasih udh membat apppp",
+   "teacher_src": 0,
+   "teacher_aug": 1,
+   "gold": 0
+  },
+  {
+   "src": "Aslamulakum sya walisantri mq 22...mau tanya knp login selalu ggl kalau nmr gak sama dgn waktu pdftran santri gimana ya mksih wasallam",
+   "aug": "aslamulakum sya walisantrii mqqqq knp sealu ggl klo nmrrrr gakkkk sama waktu pdftran sntri gimana ya wasallam",
+   "teacher_src": 1,
+   "teacher_aug": 2,
+   "gold": 1
+  },
+  {
+   "src": "Aslamulakum sya walisantri mq 22...mau tanya knp login selalu ggl kalau nmr gak sama dgn waktu pdftran santri gimana ya mksih wasallam",
+   "aug": "aslamulakum sya walisantriii mq knp login selalu ggl nmr gak waktu pdftrannn gimana ya mksih wasallam",
+   "teacher_src": 1,
+   "teacher_aug": 2,
+   "gold": 1
+  },
+  {
+   "src": "Gmna jika nomor yang ada di data sudah tidak aktif???",
+   "aug": "gkmnaaaa jika nomor yg ada di data udah aktif???",
+   "teacher_src": 2,
+   "teacher_aug": 1,
+   "gold": 1
+  },
+  {
+   "src": "Mohon maap saya duabersaudara tpi kok yg muncul hanya punya adek yah?",
+   "aug": "mohon maiap saya duabersaudara tpi kok muncul hanya punya adek yha?",
+   "teacher_src": 2,
+   "teacher_aug": 1,
+   "gold": 1
+  },
+  {
+   "src": "alhamdulillah dengan ini anak saya tak bisa lagi membohongi saya",
+   "aug": "alhamdulillah dg ini ank aq tak bsa lagiii membohongiiii aq",
+   "teacher_src": 0,
+   "teacher_aug": 2,
+   "gold": 0
+  },
+  {
+   "src": "Assalamualaikum... Gimana cara daftarnya",
+   "aug": "assalamualaikum... gimanaaa cara",
+   "teacher_src": 1,
+   "teacher_aug": 2,
+   "gold": 1
+  },
+  {
+   "src": "Masih belum memanfaatkan sebagaimana fungsi nya",
+   "aug": "masih belum memanfaatkan fungis nya",
+   "teacher_src": 1,
+   "teacher_aug": 2,
+   "gold": 1
+  }
+ ]
+}
