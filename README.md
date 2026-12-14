@@ -1,7 +1,7 @@
 # ADEL-Sent — Adaptive Error-Driven Learning for Robust Indonesian Sentiment Analysis
 
 Code, data and annotation material for the article *"ADEL-Sent: Error-Based Adaptive Learning for Robust Indonesian
-Sentiment Analysis Using IndoBERT's Automatic Labelling"* (JOIV, under revision), together with **ADEL-Sent Studio**, a
+Sentiment Analysis Using IndoBERT's Automatic Labelling"*, together with **ADEL-Sent Studio**, a
 Streamlit application that runs the whole workflow step by step.
 
 > Ringkasan (ID): repositori ini berisi kode eksperimen, dataset teranonimkan beserta label dua anotator dan label emas,
