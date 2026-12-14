@@ -1,7 +1,7 @@
 # ADEL-Sent — Adaptive Error-Driven Learning for Robust Indonesian Sentiment Analysis
 
 Code, data and annotation material for the article *"ADEL-Sent: Error-Based Adaptive Learning for Robust Indonesian
-Sentiment Analysis Using IndoBERT's Automatic Labelling"* (under revision), together with **ADEL-Sent Studio**, a
+Sentiment Analysis Using IndoBERT's Automatic Labelling"* (JOIV, under revision), together with **ADEL-Sent Studio**, a
 Streamlit application that runs the whole workflow step by step.
 
 > Ringkasan (ID): repositori ini berisi kode eksperimen, dataset teranonimkan beserta label dua anotator dan label emas,
@@ -60,6 +60,38 @@ labels → neutral, `U2N40` = 40 % neutral → negative, `FD20` = 20 % least-con
 Outer splits `StratifiedKFold(5, shuffle=True, random_state=100+rep)`; method seed `10*rep+fold`; synthetic noise
 `np.random.default_rng(1000*rep+fold)`; augmentation pool `random.Random(42)`; test perturbations
 `random.Random(7919*i+j)` per review *i* and operator *j*.
+
+## Revision 2 (JOIV second-round review)
+
+All revision-2 analyses live in `experiments/r2/`, `results/r2/` and `crossapp/`. They reuse the frozen protocol
+(`adel_core.py` is unchanged); analyses defined after the protocol was frozen are post-hoc diagnostics.
+
+| Script (run from `experiments/`) | Reviewer point | Output (`results/r2/`) |
+|---|---|---|
+| `python r2/r2_perclass.py` | A5 class-wise P/R/F1 + corrected CI, Holm | `perclass_summary.csv`, `perclass_compare.csv`, `perclass_folds.csv` |
+| `python r2/r2_audit_changes.py` | A6 changed = fixed + broken + wrong→wrong; gold-free safeguards | `audit_changes_items.csv`, `audit_mitigation_*.csv`, `audit_profile.json` |
+| `python r2/r2_nested.py <emb/hybrid> 0,1,2,3,4 none,U20,U30,FD20 all` then `python r2/r2_summarize.py` | A6 safeguards, A9 joint ablation (−correction −reweighting), A7 technical signal (nested) | `nested_*_r01234.csv`, `nested_summary.csv` |
+| `python r2/r2_techcomplaint.py` | A7 follow-up study (separate from frozen protocol) | `tech_followup.json`, `tech_refine_seeds.csv` |
+| `python r2/r2_adjudication_sensitivity.py` | B3 agreed-only / annotator-1 / annotator-2 references | `adjudication_sensitivity.*` |
+| `python r2/r2_aug_human_audit.py sample` / `score A.xlsx B.xlsx` | B1 human audit of 100 augmentation variants | `annotation/aug_audit_n100.xlsx` (+ `_key.csv`) |
+| `python r2/r2_crossapp.py --data new_app.csv --name appB` | A1 cross-application protocol (`crossapp/protocol_crossapp.md`) | `results/crossapp/appB/` |
+| `python r2/r2_check_equiv.py` | check that `adel_r2.ADELSentR2` without options equals `adel_core.ADELSent` | – |
+
+**Exact reproduction.** `experiments/emb_cache_r2.npz` (+ `emb_cache_r2_texts.json`) holds the frozen IndoBERT
+mean-pooled embeddings used for revision 2; `data.py` loads it automatically when no `emb_cache.pkl` exists. Re-computing
+the embeddings with other library versions changes them at floating-point level, which leaves natural-noise results
+unchanged but can shift synthetic-noise means by up to ~0.7 macro-F1 points; for that reason every revision-2 comparison
+is paired with a v2 run from the same session.
+
+**Cross-application check (A1):** BRImo (mobile banking), 400 reviews, two annotators + two adjudicators:
+`crossapp/brimo_annotated.csv` (labels, star rating, teacher probabilities), `crossapp/brimo_annotation_workbook.xlsx`,
+results in `results/crossapp/brimo/` (main run, with ratings) and `results/crossapp/brimo_norating/` (supplementary run
+without ratings, made before the ratings were available). Reproduce with
+`python r2/r2_crossapp.py --data ../crossapp/brimo_annotated.csv --name brimo --students emb,hybrid`.
+
+**Human augmentation audit (B1):** two auditors on 100 variants (`annotation/aug_audit_n100_auditorA.xlsx`,
+`..._auditorB.xlsx`); score with `python r2/r2_aug_human_audit.py score ../annotation/aug_audit_n100_auditorA.xlsx
+../annotation/aug_audit_n100_auditorB.xlsx` → `results/r2/aug_audit_result.json`, `aug_audit_nonpreserved.csv`.
 
 ## Hyper-parameters (fixed a priori)
 

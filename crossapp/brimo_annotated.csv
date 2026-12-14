@@ -1,0 +1,401 @@
+review_id,text,star,gold_a1,gold_a2,gold_conf1,gold_conf2,label_gold,rule_applied,p_pos,p_neu,p_neg
+1,Mudah dan cepat,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9867335,0.011977326,0.0012891572
+2,Bagus,4,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9961093,0.0022218488,0.0016688667
+3,Bagus banget mempermudah transaksi,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99673116,0.0022536588,0.0010152418
+4,"Aplikasinya bagus, fasilitas lengkap, sangat membantu.",5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9962813,0.0029121991,0.00080655504
+5,"Yang pada ngasih bintang 1 atau yg gangguan BRIMOnya mungkin ada masalah pada hp nya, seumur2 pake BRIMO lancar jaya terus, semua transaksi cepat real time, dibanding mobile banking bank lain BRIMO sih yg paling TOP!",5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9968263,0.00215546,0.0010182129
+6,Mantap dan lancar,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9961583,0.0030420076,0.0007996898
+7,Nice🤙🏻,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9349061,0.055563238,0.009530655
+8,apan setiap ada transaksi emng gk di potong abis tapi 2-4 hari ke depan kena biaya SMS?? di potong terus. GOD JOB,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.018279657,0.14208432,0.839636
+9,Sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+10,Mudah dan nyaman,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9960853,0.003238003,0.00067673484
+11,Luvvv,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.7182705,0.22925417,0.05247533
+12,Memudshkan,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.97983664,0.014676091,0.0054872404
+13,Sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+14,Mempermudah transaksi,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9856,0.013156198,0.0012437864
+15,mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+16,Apakah saya bisa pinjam uang di brimo,5,neutral,neutral,confident,confident,neutral,neutral: pertanyaan pinjaman tanpa keluhan,0.0018852087,0.99127793,0.006836967
+17,Ini BRImo tiap hr update nie buat apa kah...? Tiap mau transaksi sy hrs update aplikasi terus. Apa2an sih...????,3,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0062948163,0.31053996,0.68316525
+18,"Mo login sja susahnya minta ampunnn😡😡😡😡😡notif smsnya ndak kluar pdhl sdh mencoba puluhan kali.gitu kok minta bintang 5,tambah ribet dan makin payah aplikasi BRIMO ini.gmn nasabah mo puas?!!!bikin kecewa kok trs""an😡😡😡😡😡",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0077054845,0.011694745,0.9805997
+19,sangat memuaskan bayar apapun jadi cepat,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9960233,0.0024850194,0.0014916615
+20,Mudah dan berguna,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.993291,0.0054319114,0.0012770874
+21,mantap dan mudah dipakai,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99717736,0.0021170757,0.00070555083
+22,Ok bgt,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99503374,0.0036067388,0.0013594298
+23,ra ndue duet utabg bri,5,neutral,neutral,unsure,unsure,neutral,unclear: pernyataan utang/uang tidak jelas; unsure,0.06464456,0.07072445,0.86463094
+24,Mantap bank bri👍,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9958152,0.0032685744,0.0009161586
+25,Gimana nih mau daftar aja susah amat.muter muter terus,2,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0005986949,0.0038628757,0.9955384
+26,Sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+27,Mantap...semoga makin maju brimo,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9907002,0.0077476692,0.0015522168
+28,"Kemarin aplikasinya masih bisa masuk sekarang sudah tidak bisa,alasan tidak bisa masuk karna ada bug Tolong di perbaiki",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0021221125,0.4685515,0.52932644
+29,Verifikasi wajah gagal terussss...G kelar2 ...ini gimana sih??,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.00050217746,0.002774331,0.9967235
+30,Good,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9941697,0.0032172643,0.0026130367
+31,SANGATLAH MEMBANTU,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9929652,0.0053225276,0.0017122744
+32,"Mau login Koneksi internet buruk, padahal sinyal bagus, update ngga bikin bagus malah bikin buruk hadehh",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0006115753,0.0016044589,0.99778396
+33,Nyaman aman,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9966876,0.0024772831,0.0008351607
+34,Sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+35,"Maaf saya kurangin bintang nya soal y apk sering error(brimo tidak menanggapi) lemot, buka sesuatu ngebug dlu kadang keluar sendiri, sedikit kecewa transaksi jadi terhambat,dan sangat mengganggu nasabah",2,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0024499234,0.0013572332,0.9961928
+36,Semoga menjadi semakin mudah dan banyak hadiah menarik,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9752273,0.02372387,0.001048697
+37,"Saya ingin setiap input PIN saat transaksi hanya beberapa kolom saja yang di isi, seperti octo Mobile. Supaya tetap aman dari CCTV atau orang di samping.",4,neutral,neutral,confident,confident,neutral,neutral: saran keamanan tanpa keluhan,0.005983416,0.98529273,0.008723854
+38,Sangat Baik,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99522275,0.003105036,0.0016722193
+39,Matep dah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.43948585,0.018733088,0.54178107
+40,"cepat,mudah",5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.991595,0.0070823124,0.0013227073
+41,"Sangat membantu, fitur lumayan lengkap dan mudah digunakan. tp msh ada kendala saat login di perangkat lain, sehingga hrs ke cs lg.",4,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.915754,0.0776215,0.0066245487
+42,"Alhamdulillah,semuanya jdi mudah buat transaksi dijaman sekarang",5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9835005,0.015832648,0.0006668415
+43,"Tapi yesel gua bilang ya ,, kalau ada yg telpon masalah asuransi jangan km angkat langsung matiin , tar uang km di ambil secara paksa 727 RB tiap bulan nya udah hebat BRI sekarang ,, ambil langsung debit ,, iya kalau orang kaya orang kaya saya buat makan aja sudah. Di ambil udah di ambil 3 di ambil udah di stop juga di hp tetep di ambil ,mudah mudahan cuma. Saya yg ngalamin ini terima kasih",5,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.10660548,0.085810356,0.80758417
+44,Sangat sangat sangat baguuussss😊😊,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9876993,0.007895116,0.004405579
+45,Lebih mudah bertransaksi,4,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.98881453,0.010271052,0.00091450254
+46,Sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+47,"aplikasi nya mudah di fahami, mudah di mengerti dan banyak fitur terbaru yg sangat mendukung dalam transaksi keseharian",5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9947403,0.004346776,0.0009129298
+48,sangat puas dan sangat membantu sekali,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9917631,0.0047701467,0.003466737
+49,Mntap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.7030252,0.12950757,0.16746716
+50,Baik,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.98441815,0.010699921,0.004881926
+51,kenapa pin tidak bisa di gunakan,4,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0014141502,0.571276,0.4273099
+52,Bagus,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9961093,0.0022218488,0.0016688667
+53,bagus pelayanan cepat,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9960217,0.0022284382,0.0017498846
+54,Sangat puas,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99635375,0.0023432586,0.0013029703
+55,Bagus dan mudah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99622726,0.0025302374,0.001242501
+56,"Sangat membantu. Sedikit saran, supaya mata lebih nyaman, kalau bisa ada fitur mode gelap. Terima kasih...",5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.8165448,0.102659725,0.08079547
+57,Memudahkan semua transaksi 👍👍👍,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.88069904,0.117015876,0.0022850991
+58,"Buruk, sistem selalu gangguan, tidak bisa melakukan pengajuan",2,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0010832899,0.0074706846,0.991446
+59,Trimaksih,3,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.7871788,0.20143256,0.011388588
+60,Dear Bank BRI yang terhormat per tanggal 12 mei hari minggu ketika saya mau datang ke atm buat narik uang transaksi kenapa gagal ya apakah ada gangguan kah dari bri nya thanks,4,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0038529332,0.9415085,0.054638553
+61,transaksi lebih mudah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99254394,0.006748136,0.0007079587
+62,Sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+63,niat bikin aplikasi gk sih....mau verif wajah aja susahnya minta ampun.....ketat boleh tp ya jgn mempersulit.....🤬,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.013703662,0.123521365,0.862775
+64,"Mohon perbaiki aplikasi brimo nya, pendaftaran buka rekening online brimo selalu gagal terus,pencarian lokasi kantor Bank BRI terdekat selalu gagal, verifikasi data gagal, verifikasi foto KTP gagal, perekaman video 8 detik gagal, foto selfie KTP gagal Verifikasi wajah gagal,kode otp lambat datang ,memang aplikasi brimo adalah aplikasi produk gagal no satu di Dunia",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0429789,0.052574735,0.90444636
+65,Brimo mantul,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.98546696,0.012136776,0.002396319
+66,apk nya sangat bagus dan membantus semoga sukses selalu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.96228236,0.026947439,0.010770208
+67,Setelah menggunakan BriMo semuanya gampang. I like it,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.64677864,0.350971,0.0022502986
+68,Sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+69,Simple praktis,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9963337,0.0026963523,0.00096991466
+70,Wow,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99365604,0.0042037843,0.0021401762
+71,Apk yg bgus cepat dan mudah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9624374,0.032802418,0.0047602043
+72,Memakai Brimo BRI Sudah Sangat bagus Dan Ke amanan Juga Bagus. Bisa Liat Jumlah saldo melalui Di Hp saja. Semoga ke depan Lebih Lengkap dan Ke amanan Nya selalu di tingkatkan banyak Penipu Mau cari celah. Tapi Saat Ini ibu Saya Tidak Bisa Pakai Brimo Krena tidak Punya Hp. Jadi Pakai Hp Saya. Tapi Ketika masuk ke akun saya Lagi nunggu 1 hari lagi untuk kembali normal. Ternyata tidak Bisa pakai 2 akun Brimo. Saya ingin Bisa Pakai 2 akun brimo semoga ada kemudahan dan Ada peningkatan.,2,positive,negative,confident,confident,negative,mixed: pujian diikuti keluhan akses dua akun,0.90476465,0.048305035,0.04693029
+73,Mantap lah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.997419,0.0018628649,0.0007182173
+74,BRImobmantabb 👍👍,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.27776954,0.6868765,0.035354074
+75,Good,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9941697,0.0032172643,0.0026130367
+76,Sangat memuaskan,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.996494,0.0022195762,0.0012864021
+77,Mantap aplikasinya,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99473685,0.004710348,0.0005528477
+78,Oke,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9062748,0.087772466,0.0059527694
+79,Mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+80,Mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+81,Bagus banget aplikasinya,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9963433,0.0027475138,0.0009092002
+82,Sangat puas bertransaksi pakai BRImo,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9945867,0.0048252554,0.00058804645
+83,Good,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9941697,0.0032172643,0.0026130367
+84,"Tolong di perbaiki lagi yaa, masa habis perbarui kemarin, pas login jaringan internet kamu kurang baik trus, dan tdk bisa masuk. Bagimna itu, persaan jaringan yg saya pakai bagus..dan sm dgn jaringan sebelum sy perbarui BRImo ini. Tolong dong di perbaiki lagi sistemnya",2,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.013490524,0.028780717,0.95772874
+85,Mantap,4,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+86,Mantap 👍👍,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9966601,0.002541031,0.00079887424
+87,Ribet banget salah 3kali harus tunggu 1jam 🖕🏼,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0028699765,0.014553296,0.98257667
+88,Good service good job,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.98537004,0.007220436,0.0074095055
+89,"Wah adakah oknum di aplikasi ini🤸, niat hati mau perbaiki pin yang keblokir, eh malah saldo kepotong abis",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0025008346,0.41224578,0.5852534
+90,"brimo skrg ngawur, saya transfer utk pembelian barang sejumlah 6 juta ke rek lain tp tdk muncul kata transaksi berhasil, saldo saya sdh terpotong 6jt + biaya BI fast. saya tdk bs membuktikan klo saya sdh transfer, sedangkan uang saya sdh berkurang. setelah cek hanya ada tulisan transaksi gagal kode CCVE. mksudnya apa ini. saya pengguna brimo sdh lama. jgn bgtu..!!! tolonglah laporannya transaksi berhasil atas transfer nya mana..!!!!",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.005103889,0.012972202,0.9819239
+91,Sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+92,saldo hilang semua.. 🗿🗿,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.00049598946,0.008418699,0.99108535
+93,"Sangat baik, semoga banyak bonusnya",5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9890883,0.0091578625,0.0017538454
+94,Sangat bagus,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99656624,0.00200736,0.0014264148
+95,Sangat membantu transaksi lebih mudah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99491537,0.0040705623,0.0010140116
+96,mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+97,Bagus,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9961093,0.0022218488,0.0016688667
+98,Membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9882052,0.0075080665,0.0042866846
+99,Top,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9970553,0.0020597896,0.00088492245
+100,Semua lebih mudah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9909121,0.0076080267,0.0014798815
+101,"Update terbaruny jelek bgt, kenapa di update kalau jadi nambah jelek",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.00064537267,0.0010530473,0.9983015
+102,Sangat membantu,4,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+103,Sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+104,Saya suka,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9950905,0.0042971508,0.0006122838
+105,Mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+106,"Biaya sms nya mahal, dulu 500/sms skrg udh 750/sms, mana sering transaksi jadi boros cuma buat bayar sms",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0012007679,0.0020466298,0.9967526
+107,Gampang,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9915359,0.007362533,0.0011014774
+108,Memudahkan,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.98852044,0.009026135,0.0024534937
+109,Oke mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9954906,0.0036753747,0.00083407416
+110,Ok,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9444047,0.048778873,0.00681639
+111,aplikasinya minta diupdate tapi setelah diupdate masukin username dan sandinya sudah betul tapi katanya tidak sesuaii setelah itu akum terblokir tidak sekali seperti ini tapi berkali² kendalanya sama mohon ditindaklanjutii,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.010308188,0.7461337,0.24355803
+112,Mantap man lukman,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99538726,0.0037007977,0.00091200415
+113,Top,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9970553,0.0020597896,0.00088492245
+114,"Saya sungguh kecewa kecewa, poin brimo saya tiba-tiba hilang begitu saja pas di tgl 2 Januari di tgl 1 , itu poin masih ada, na ini gmna gk ada notifikasi atau pemberitahuan , tolong dong aplikasi perlu di tingkatkan dan perbaiki, harusnya ada pemberitahuan jika poin itu akan hilang ini ma gk ada",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0014136956,0.0028537181,0.9957326
+115,👍Baguss,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9349061,0.055563238,0.009530655
+116,Aplikasi bermasalah padahal username sandi dan password benar tetapi tidak bisa masuk🙄,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.002770047,0.62964654,0.36758333
+117,Cepet dan lancar,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9944971,0.0045121307,0.0009908088
+118,Sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+119,Lgi butuh transfer cepet² malah lola,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0030001139,0.2814033,0.71559656
+120,"baru kali ini transfer via BRIVA status gagal dan saldo terpotong tidak dikembalikan, pengaduan status proses aja. tolong dong saldo dikembalikan",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0015879672,0.5550538,0.44335818
+121,BRIMO oke,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9820524,0.015550028,0.0023976425
+122,Baik,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.98441815,0.010699921,0.004881926
+123,Terima kasih,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.840497,0.15386884,0.0056341267
+124,Nomor handphone sudah sesuai dibilang tidak sesuai apa-apaan ini,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0003996495,0.0029665898,0.9966338
+125,Sangat membantu dan memudahkan dalam melakukan transaksi,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99197406,0.0067277267,0.0012981667
+126,Mantap mmng,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.996451,0.0026329472,0.000916096
+127,Sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+128,sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+129,Brimo sangat membantu kami ❤️👍🙏🏻 terimakasih banyak 🙏🏻,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.80466145,0.1842632,0.011075301
+130,"Apk macam apa ini!!! 😠Sebelum update sekarang baik² ja, pasti di update versi 2.55 0 banyak kali eror nya ,gak bisa liat Aktivitas keluar sndiri ,,",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.005471556,0.072111115,0.92241734
+131,waw,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9952041,0.0037779626,0.0010179257
+132,Sangat mudah digunakan,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99471986,0.0043956055,0.00088449806
+133,good,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9941697,0.0032172643,0.0026130367
+134,Mantab,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971136,0.0020506633,0.0008356878
+135,Sukaaaaa Terimakasih tidak meribetkan saat ganti hp🙏,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9865644,0.01181352,0.0016220664
+136,Sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+137,Ok,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9444047,0.048778873,0.00681639
+138,Mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+139,Mantap apknya,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99420774,0.0048978915,0.0008942908
+140,Cepat terbaik dan aman,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99062,0.008207172,0.0011727749
+141,sangat memuaskan & dan sangat membantu👍👏,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9883215,0.008965661,0.002712899
+142,Mantep,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9973002,0.0018133005,0.0008865663
+143,good job,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99296254,0.0050030216,0.0020344239
+144,Good,4,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9941697,0.0032172643,0.0026130367
+145,Mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+146,"Transaksi cepat setiap saat, biaya adminnya murah",5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9955609,0.003796621,0.0006425626
+147,Mantap 👍 sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9899442,0.0076199486,0.0024359126
+148,Good,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9941697,0.0032172643,0.0026130367
+149,Bagus sekarang bisa pulsa di rumah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.63115525,0.36481845,0.0040262626
+150,tersedot trs uang ku gara gara kalau datang SMS di brimo mana tersedotnya besar lagi 4 ribu 🤦🏻 kalau setiap SMS brimo datang pasti tersedot trs uang nya 🤦🏻 terlalu parah sih,3,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0024100307,0.010085002,0.98750496
+151,"Ribet susah ,. udah tak cek bolak balik tetep aja ga bisa daftar.. Bikin emosiii",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0014264246,0.0011348024,0.9974388
+152,Bikin semua jadi mudah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9911357,0.0077607203,0.0011035232
+153,"Semua urusan semakin cuan...,!",3,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.003654127,0.002598599,0.99374723
+154,Sangat bagus,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99656624,0.00200736,0.0014264148
+155,Mudah Untuk Pemula,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9906758,0.0056857346,0.0036384254
+156,Alhamdulillah sangat mudah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9883062,0.010657259,0.0010365101
+157,Saya mau tanya... Kan angsuran saya 1 lagi bulan ini Januari uang saya sisain 900rb. Langsung di potong. Sisa 300rb an pertanggal 17 jatoh tempo. Ko bisa ya belum lunas... Coba terangkan. Janga sampai saya turunin bintang nie,5,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.003225165,0.11850624,0.8782686
+158,Baik,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.98441815,0.010699921,0.004881926
+159,Aplikasi keren,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9953199,0.003935656,0.0007444754
+160,Sangat puas,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99635375,0.0023432586,0.0013029703
+161,Aplikasi BRImo memang 👍👍👍💞💓💗💖🌞,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.24548858,0.7489829,0.0055284444
+162,Sukaa simple,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9954455,0.003597084,0.00095744606
+163,"di apk lupa username gw klik trus masukin no telpon terakhir 4 digit dan datang sms ada linj dan damn linknya gabusa dibuka,lewat email di kasih waktu 3 menit dan 6 menit baru datang kodenya ke gmail anjg emg cuih",4,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0082043065,0.13707358,0.85472214
+164,sejauh ini bagus banget aplikasi nya memudahkan banget,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99570763,0.0031260147,0.0011663681
+165,Aplikasi ini sangat membantu dalam transaksi apapun,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9907128,0.008144144,0.0011430674
+166,Lumayan,4,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9945897,0.003754768,0.0016554818
+167,Good,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9941697,0.0032172643,0.0026130367
+168,Berkah selalu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.992539,0.006141212,0.0013198875
+169,Keren,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99715805,0.0018017847,0.0010400974
+170,Tidak bisa buat daftar gimna nih!!!!,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0012902907,0.5866829,0.41202685
+171,Pertama saya pake oke mantap aplikasinya,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.984175,0.01532633,0.0004986003
+172,Mantap.. klo ada fitur pinjaman,4,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9897441,0.009500787,0.0007551548
+173,Semakin maju ya BRI,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.97210306,0.024426615,0.003470291
+174,Sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+175,Aplikasi kehapus.. instal lagi tp ga bisa login.. melalui lupa pswood..dah berbagai macam cara tp ttp ga bisa.sekelas bri tp kok gini amat,3,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.00069026503,0.0054763495,0.9938334
+176,Bagus banget,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9969387,0.0019075399,0.0011537552
+177,memudahkan bertransaksi,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9867213,0.012326572,0.00095216575
+178,Mempermudah transaksi,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9856,0.013156198,0.0012437864
+179,Cukup mudah dalam bertrangsaksi. Semoga semakin membaik,4,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.97689193,0.018937977,0.004170143
+180,Simple dan praktis,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99592566,0.0031364681,0.00093791226
+181,Mudah utk bertransaksi di segala bidang.. pembayaran...tranfer semua bank....belanja2...dll,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.7993745,0.19902577,0.0015997754
+182,Oke lah tidak perlu repot repot ke ATM,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9119495,0.08706116,0.0009892883
+183,Oke mantap👍👍👍👍👍,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.58101445,0.404973,0.01401253
+184,mantap aplikasi nya,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9946444,0.004807071,0.0005485129
+185,Makasih sudah memudahkan,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9376453,0.05837941,0.0039753206
+186,ok gk masalah ada waktu maintenance tapi kalo keseringan jam tengah malam tidak bisa transaksi bikin ilfil juga,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.038419154,0.003012576,0.9585682
+187,sangat mengecewakan login susah gak bisa padahal sudah pake username dan password yang sama beda jauh dengan mobile banking sebelah,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0009869557,0.0014298755,0.99758315
+188,"Makin lama makin tolol ni apk, dah bener pake BCA aja",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.00042889948,0.0024358833,0.99713516
+189,Kacow gk bisa d instal malah balik lagi blk lgih,5,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.00107024,0.017272158,0.9816576
+190,kenapa selalu ggl saat rekam vidio,5,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0013682762,0.08618086,0.91245085
+191,Mudah digunakan,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99422306,0.0048789973,0.0008979092
+192,"ALAMAT Or AUTO UNINSTAL!! Ini Aplikasi Janco Bgt buat yg Belum Download MENDING GAK USAH DOWNLOAD!! PADAHAL VERIFIKASI Pembuatan Akun Brimo SUDAH BERHASIL Tapi, ko malah GAGAL TERUS GAK BISA LOGIN. Selalu USERNAMA SALAH PADAHAL SUDAH BENAR USERNAME nya. Ini Aplikasi Cuma Ngabisin WAKTU & KUOTA WIFI aja!! Bikin Tensi Darah Naik, masih Mending Livin by Mandiri ketimbang Brimo. Livin by Mandiri Ketika VERIFIKASI BERHASIL, GAK LAMA LANGSUNG ADA EMAIL MUNCUL DAN COBA LOGIN LANGSUNG BISA DIPERGUNAKAN!",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.103081994,0.0659916,0.8309265
+193,Baik,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.98441815,0.010699921,0.004881926
+194,Mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+195,Sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+196,Bgus,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99467,0.0021648102,0.0031651568
+197,Mantp,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.995004,0.002854902,0.0021411288
+198,mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+199,Aplikasinya mantap bangeeeet,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99612755,0.0033004722,0.0005719586
+200,Hubungkan ke ke BRI,5,neutral,neutral,unsure,unsure,neutral,unclear: maksud permintaan tidak jelas; unsure,0.0023555262,0.9961583,0.0014861595
+201,4 dulu yah,4,neutral,neutral,unsure,unsure,neutral,unclear: konteks angka tidak jelas; unsure,0.0020284348,0.98537815,0.01259347
+202,Cepat,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9793753,0.0134073105,0.007217353
+203,Bri sumber agung lampung pelayanan tidak bagus tidak sesuai antrian apa lagi kasir fara GP parah banget,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0006922873,0.0012924486,0.9980153
+204,"Alhamdulillah dengan ada nya BRImo saya bisa transfer dll dengan mudah dan cepat 👍👍, semoga bermanfaat bagi semua orang 🤲🙏",5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.5213086,0.46371648,0.01497492
+205,kenapa menu tarik nominalnya tidak ada tertera Rp.50.000 an,2,neutral,negative,confident,confident,negative,negative: pertanyaan mengandung keluhan nominal tarik tunai tidak tersedia,0.0021206667,0.9319809,0.065898396
+206,Ok,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9444047,0.048778873,0.00681639
+207,Gak bisa loging,5,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.00071849907,0.019671535,0.97960997
+208,"susaha daftarnya, udah jelas foto ktpnya, kan itu foto ktpnnya waktu usia 23 skarang 32 thun wajar lah kalo ada peubahan yang pnting kn nama dan alamat di ktp kn sesuai dengan yang ada di bank bosss",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.01857983,0.013296456,0.96812373
+209,Sangat ²memuas kam,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9923608,0.0055182385,0.0021209384
+210,Cara membuka brimo yang terblokir tanpa harus ke bank BRI,4,neutral,neutral,confident,confident,neutral,neutral: permintaan informasi cara membuka blokir,0.0014719474,0.99521047,0.003317637
+211,Hutang brimo sy,3,neutral,neutral,unsure,unsure,neutral,unclear: frasa utang tanpa penilaian; unsure,0.014620461,0.03836116,0.9470183
+212,Puas,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9965024,0.002304237,0.001193428
+213,Top jos,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9969995,0.0020435075,0.00095696835
+214,Penggunaan nya sangat nyaman,4,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9969283,0.0024286644,0.00064303784
+215,sangat membantu sekali,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9892268,0.0063790055,0.004394176
+216,Mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+217,Cepat dan mudah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.98868793,0.010167084,0.0011448648
+218,Very good,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99385,0.003978242,0.002171745
+219,"Aplikasi BRImo memudahkan untuk transaksi , semoga bank BRI selalu memberikan pelayanan yg terbaik untuk nasabahnya",5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9450305,0.05351675,0.0014526952
+220,Good,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9941697,0.0032172643,0.0026130367
+221,Ok,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9444047,0.048778873,0.00681639
+222,Bagus,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9961093,0.0022218488,0.0016688667
+223,Bagaimana cara mengajukan pinjaman,4,neutral,neutral,confident,confident,neutral,neutral: pertanyaan pengajuan pinjaman,0.011615349,0.9499834,0.03840118
+224,BRI sangat memuaskan pelayanannya,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99582326,0.0029818534,0.0011948413
+225,Sangat bermanfaat,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99339193,0.005126661,0.0014813894
+226,Tiap tengah malam mau top up e wallet selalu gangguan,2,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0011851162,0.052615896,0.94619894
+227,Sangat muday sekali untuk bertraksaksi dimana pun itu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.97748464,0.0063321823,0.016183155
+228,Terlalu bnyk penyimpanan yg di ambil dah banyak apk sy hapus di hp ttp gk bisa di update,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.00071258686,0.0041925395,0.9950949
+229,"Aplikasi sampah, daftar saha susah, jgn di download buang2 kuota",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.000668194,0.0026605856,0.99667126
+230,SANGAT MEMBANTU,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+231,Simple dan aman,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9956234,0.003591928,0.0007846172
+232,Sangat membantu bayar atau beli in it tanpa hrs keluar rmh.,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.97947305,0.019093612,0.0014332508
+233,Kenapa saat ganti hp gak bisa login di hp baru pada sudah benar semua username password dan nomor telepon yang terdaftar,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0015575817,0.96694237,0.031500015
+234,bagus,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9961093,0.0022218488,0.0016688667
+235,Simpel dan praktis,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9942688,0.00492398,0.0008073193
+236,Lumayan ga ribet - ribet amat.,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.96661544,0.018759418,0.014625191
+237,Good game broo,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9922185,0.005398669,0.002382935
+238,Tidak terlalu rumit cara pemakaiannya,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9928168,0.0060595516,0.0011236963
+239,Mudah bertransaksi saya suka,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99560624,0.003911906,0.00048188213
+240,Brimo mantapp Sangat membantu d setiap transaksi Kembangkan dn tingkatkan pelayanan lebih bagus lagi,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99292797,0.005894371,0.0011776454
+241,Mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+242,Gandemin dah,5,neutral,neutral,unsure,unsure,neutral,unclear: ungkapan tidak jelas; unsure,0.004409187,0.008881586,0.98670924
+243,Pengiriman cepat.. mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9970265,0.002316767,0.0006567378
+244,Keren..!!!ditingkatkan lagi pelayananya. Sangat membantu. Trima kasih brimo👍,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9635091,0.026977463,0.009513456
+245,Amat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99386215,0.004499606,0.0016381796
+246,"100× foto KTP padahal udah bener masuk bingkai, jernih foto nya ttp aja gabisa daftar, apk ga guna, buang² kouta",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.004845246,0.8781992,0.116955526
+247,"Sering gagal tf, saldo udah kepotong notif masih di proses duit belum nyampe.",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.00074515387,0.058975313,0.94027954
+248,Makin mudah segalanya,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9876939,0.008335667,0.003970435
+249,Sangat membantu sekali,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9892268,0.0063790055,0.004394176
+250,Semisal hanya buat akun dengan cara online apa kah bisa tarik tunai/atau kirim tunai/atau transaksi tunai🙏,5,neutral,neutral,confident,confident,neutral,neutral: pertanyaan fitur transaksi tanpa keluhan,0.008708935,0.9730143,0.018276848
+251,mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+252,Mempermudah transaksi,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9856,0.013156198,0.0012437864
+253,dengan adanya fasiltas Brimo BRi sangat manfaat dan efektif👍,2,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.88932717,0.107737154,0.0029356556
+254,Memuaskan,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9960061,0.0022750653,0.0017189519
+255,memudahkan pemborosan tnp harus ke atm :D + an kalo ngirim notif dijam wajar aja ya masa jam 2 pagi ngirim notif,5,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0057152067,0.9009514,0.09333345
+256,mantab,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971136,0.0020506633,0.0008356878
+257,Jos,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9966583,0.0020686127,0.0012730942
+258,Mantaaap,4,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9965076,0.002577293,0.0009150857
+259,Terbaik,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9959978,0.0029372983,0.0010648522
+260,"Aplikasi ini tidak bisa dklik pada pilihan ""punya akun/belum punya akun""....padahal sebelumnya lancar2 sj...dicoba konsul ke BRI cabang blm ada solusi..",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.012281525,0.08904651,0.8986719
+261,The best,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9959549,0.0028732503,0.0011719703
+262,BRImo emang joss,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99630463,0.0025195498,0.0011758591
+263,kenapa ya hp saya tidak bisa dipencet fitur2 di aplikasi ini.. padal internet ada mbuka aplikasi lain bisa pas login aja dipencet login tidak bisa udah uninstall lalu install kembali malah fitur sudah mempunyai akun tidak bisa dipencet heran 🤣🤣,3,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.007699182,0.21578656,0.77651423
+264,Alhamdulillah amanah dan mudah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99073154,0.008190112,0.0010783747
+265,Alhamdulillah jadi lebih mudah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9897133,0.00924674,0.0010400558
+266,Sangat membantu....,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9928982,0.004389108,0.0027126947
+267,"Pakai BRImo mudah di operasikan,bisa transfer ke semua tabungan tanpa biaya, kerahasiaan terjamin, terima kasih BRImo",5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.70365024,0.29451025,0.001839532
+268,"brimo sangat bisa d andalkan, lebih cepat,tepat,tanpa ribet.",4,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9941109,0.0053207106,0.00056834955
+269,Bagus,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9961093,0.0022218488,0.0016688667
+270,"Saya sangat kecewa dgn admin BRI pusat,, akun BRIMO sy posisi terblokir sy minta penjelasan agar bisa gunakan Lg malah gak di hiraukan.. Saya sangat kecewa bukanya di bantu mala di abaikan... Tolong perbaiki kinerjanya pihak brimo",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0010715352,0.001829485,0.99709904
+271,Amannnn cepat,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99414766,0.0041502514,0.0017020988
+272,Mempermudah transaksi,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9856,0.013156198,0.0012437864
+273,Bagus,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9961093,0.0022218488,0.0016688667
+274,Membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9882052,0.0075080665,0.0042866846
+275,Mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+276,Sangat mudah terimakasih BRimo BRI,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9079921,0.090303205,0.0017046467
+277,Mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+278,sangat bagus,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99656624,0.00200736,0.0014264148
+279,buat yang belum pake brimo mending pikir² lagi krna ini pelayanan.nya sangat mengecewakan... saya 2x setor tunai tp saldonya g masuk... bener² nyesal saya pake brimo,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0011375853,0.0065212334,0.99234116
+280,Sangat Bagus dan mudah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9963133,0.0023796519,0.0013070854
+281,Semua transaksi jd sangat mudah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9901191,0.009372716,0.00050816283
+282,Sangat memuaskan terima kasih brimo,4,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.98944783,0.008725665,0.0018264913
+283,Ok baik,4,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.95595396,0.031757984,0.012288079
+284,Melangkah lebih maju 🔥,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.44446617,0.50890964,0.046624165
+285,Cantik,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99701846,0.0020318555,0.00094975706
+286,Mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+287,Cepat dan mudah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.98868793,0.010167084,0.0011448648
+288,Sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+289,fitur nya kurang ga ada info exp sama CV di fitur pengelola kartu apk jadi agk malas kalo harus liat kartu fisiknya terus setiap kali harus transaksi online,3,neutral,negative,confident,confident,negative,negative: kritik kekurangan fitur dan ketidaknyamanan,0.006393651,0.007936239,0.98567015
+290,Nyaman,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99721473,0.0019170017,0.00086829136
+291,Layanan tranfer e walet ok,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.6906985,0.30656067,0.002740823
+292,Good job,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99296254,0.0050030216,0.0020344239
+293,"Kakehen sengek.,,ya online ya offline kakeen sengek",1,neutral,negative,unsure,confident,negative,negative: indikasi kritik berulang dalam bahasa Jawa; perlu validasi penutur,0.001542732,0.010429155,0.98802817
+294,The real applicat io n,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.02435808,0.97396886,0.0016730059
+295,Goood,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.90987206,0.07032149,0.019806527
+296,Mudah dan cepat. Top,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9875695,0.011643723,0.0007867979
+297,"Dapat mengecek dan mengirim uang secara singkat, dan tanpa mengantri",5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.008853238,0.9897424,0.0014044272
+298,Sangat memuaskan,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.996494,0.0022195762,0.0012864021
+299,Mantap....... Mantap.,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99604756,0.0025471775,0.0014052081
+300,Transaksi bertamba,5,positive,neutral,confident,unsure,neutral,unclear: frasa tidak lengkap; unsure,0.92193407,0.056909684,0.021156242
+301,Makasih,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9813952,0.016704908,0.0018999166
+302,Enak transaksi pakai apk ini,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9940321,0.0049780654,0.0009897758
+303,Mantab,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971136,0.0020506633,0.0008356878
+304,Semoga sukses trus bri,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9564511,0.040171705,0.0033771684
+305,"Aplikasi rekomendasi bnget,.. transaksi jd LBH mudah,... terimakasih Brimo",5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9780573,0.021198409,0.00074424944
+306,Good job 😊,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.98722494,0.009794418,0.0029806648
+307,Pelayan cepat Dan aman,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9934443,0.005701781,0.0008538963
+308,Bagus semoga keamanannya tetap terjamin,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9802847,0.01562053,0.0040947455
+309,Mudah untuk transaksi,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9938105,0.0055515068,0.0006380888
+310,Sangat sangat bagus dan gampang untuk transaksi apapun 😍😍😍,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99004644,0.007224869,0.0027287232
+311,Puas 🙏,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9954158,0.0031858543,0.0013983564
+312,Sangat membantu dalam transaksi pembayaran,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99414366,0.0047452236,0.0011111869
+313,Ko bisa nor hp saya hilang dari akun ini Jadi nga bisa loading lagi. alasan masukan nor hp,2,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0010742988,0.080136456,0.9187892
+314,Sangat mudah di gunakan,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99316335,0.0058539775,0.0009826439
+315,Sangat mudah utk dioperasikan,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99357694,0.0054544546,0.0009686678
+316,Mempercepat urusan 👍,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.79445314,0.14108089,0.0644659
+317,BRI.memang mantab,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9957948,0.0035837877,0.0006213961
+318,tolong pengajuan saya batalan,5,neutral,neutral,confident,confident,neutral,neutral: permintaan pembatalan tanpa keluhan,0.00049082073,0.006301942,0.99320716
+319,Lancar buat bisnis,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9952173,0.0036867948,0.0010958363
+320,Good,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9941697,0.0032172643,0.0026130367
+321,Mantap sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9946057,0.0036320891,0.001762199
+322,simple,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9956388,0.002769979,0.0015912955
+323,Aplikasinya oke banget.. memudahkan transaksi,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9961578,0.0033211166,0.0005211135
+324,FAST proses,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9475773,0.049921513,0.0025012163
+325,Okey,4,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.8855037,0.105898015,0.008598248
+326,Ok,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9444047,0.048778873,0.00681639
+327,sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+328,Mantabbb,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99720806,0.0019432359,0.000848675
+329,Good,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9941697,0.0032172643,0.0026130367
+330,Mudah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9932066,0.005643722,0.0011497135
+331,Tidak bisa didownload,2,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0018243592,0.111899704,0.88627595
+332,Sangat puas,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99635375,0.0023432586,0.0013029703
+333,Memudahkan dalam bertransaksi,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.97899973,0.020023504,0.0009767866
+334,Brimo aplikasi kurang sippp Top up brizzi gak masuk..ajukan pengaduan di terima tapi gak di proses Ajukan pengaduan ulang gagal...asemmmmm,2,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0020756542,0.0022405703,0.9956838
+335,"Bagus,suka",5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99587905,0.003298384,0.00082261907
+336,Min BRI knp uang saya keptong banyak ya dari 100k jadi 17k itu hitungannya giamana min saya cek transaksi keluar gak ada riwayat min tolong lah saya mau bayar hutang gak jadi karena tinggal 17 ribu tu uang,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0031803513,0.112648666,0.884171
+337,"Aplikasi mantap, mudah dan terpercaya",5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99304694,0.0063400627,0.0006130117
+338,"UI-nya udah bagus, tapi performanya ampas! masa iya salah satu bbank BUMN terbesar M-banking-nya kaya gini, BI Fast gagal mulu!!",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0016916455,0.0022251438,0.99608314
+339,Lebih mudah..,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.98658967,0.011469968,0.0019402958
+340,"mudah di aplikasikan,.. Mantab",5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.996101,0.0032932817,0.0006057226
+341,Sangat membantuku semoga menjadi lebih baik lagi,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.98124915,0.012231243,0.0065195384
+342,Sngt puas cepat mudah dan praktis bisa di bawa kemna aj tnpa ribet,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9938095,0.0044784294,0.0017120234
+343,Apikator bosok masak iya sms aja dipotong sampek 5 ribu bosok ruwet,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0011142016,0.0023856012,0.99650013
+344,Sangat membantu dan sangat memudahkan kita saat transaksi.,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9907418,0.008299734,0.0009583989
+345,Ribet .no hp gk terdaftar katanya Padahal nomor yg aku daftarkan.😭😭😭😭😭😭😭😭😭😭😭🥴🥴🥴🥴🥴🥴🥴🥴😭😭😭🥴🥴🥴😭😭😭😭😭😭,4,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0008574172,0.019162739,0.9799799
+346,T.O.P smua nya daah 👍🏻,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.297351,0.6692368,0.03341219
+347,Sangat bermanfaat,4,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99339193,0.005126661,0.0014813894
+348,Cepat aman,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9934228,0.005012317,0.0015649233
+349,Bagus sekali,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.996104,0.002255169,0.0016407628
+350,Baguz,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9957229,0.002692923,0.0015841291
+351,Sangat memudahkan transaksi,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99562573,0.0036884027,0.0006857511
+352,Sangat memudahkan,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99459994,0.004347632,0.0010523518
+353,"BRI gk jelas bgt potongan mulu udh kya pemerintah ajh, sms cmn brpa potongan nya brpa apme 2x potongan padahal sms kaga ada gk jelas bgt",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0008661979,0.0070316466,0.9921022
+354,keren dan sangat bermanfaat,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9958917,0.0027384853,0.001369799
+355,memuaskan,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9960061,0.0022750653,0.0017189519
+356,Membantu sekali,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9878647,0.006729357,0.005406038
+357,Mudah & cepat,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9894748,0.0073328465,0.0031923228
+358,Mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+359,Lebih mudah saat di gunakan,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.988644,0.009761079,0.0015949088
+360,Sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+361,"Apknya masih ribet, ganti pin saja masih harus ke kantor. (Lupa pin, lama ga dibuka)",5,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.001564944,0.1786076,0.81982744
+362,Sangat baik dan mudah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99481344,0.0037985295,0.0013880352
+363,Berimo mantap ga salah pilih,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9958841,0.003200881,0.00091501616
+364,Bagus,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9961093,0.0022218488,0.0016688667
+365,punyaku kok gabisa di update kenapa ya ka?,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0010160414,0.042321865,0.95666206
+366,Mantap semakin cepat transaksinya,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9952508,0.0040327976,0.0007164045
+367,Membantu bgt guys dalam transaksi kapanpun dan semoga Bri berinovasi ada aplikasi brimo buat perusahaan krn lbh mudah aplikasi daripada web.,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.97958404,0.019084888,0.0013311577
+368,"""KONEKSI INTERNETMU KURANG BAIK"" padahal yg bermasalah itu server nya. kan lawak",5,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0016306752,0.0008990272,0.9974704
+369,Mantabs,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9972766,0.0017801577,0.00094327674
+370,Puaaas,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.98610616,0.0023754598,0.011518319
+371,Oc,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.22887681,0.19392757,0.57719564
+372,Mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+373,Insyaallah berjalan lancar,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.97676986,0.021897841,0.0013322489
+374,Fitur-fiturnyaa sangat membantu sekali untuk kegiatan sehari-hari bertransaksi👍,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9273932,0.06594734,0.006659472
+375,Sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+376,Sangat terbantu🙏🙏,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9941977,0.0043154894,0.0014867991
+377,Untuk yang pertama kali masih memudahkan. Trimakasih.,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.024824947,0.9691505,0.0060244827
+378,Pertama kalinya transaksi pake Brimo..lgsg cuzz tanpa ngelag ke akun Briva..,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.023438137,0.97498757,0.0015743021
+379,Jiosssss,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9569699,0.0051675905,0.037862465
+380,Sangatt memuaskan dan cepatt bertrandaksii,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.98748106,0.0066121784,0.005906849
+381,Mantab,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971136,0.0020506633,0.0008356878
+382,Terima kasih,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.840497,0.15386884,0.0056341267
+383,Sangat puasss,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99673104,0.0022259841,0.0010430042
+384,Mantap,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9971998,0.0020699054,0.0007303734
+385,BRImo ini sangat memuaskan. Dan sangat cukup membantu!,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9936651,0.0034659947,0.0028689706
+386,apk sangat bagus mambantu banget,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9940573,0.004246127,0.001696593
+387,Sangat puas,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99635375,0.0023432586,0.0013029703
+388,"Sudah membayar cicilan pinjaman, tp jumlah sisa pinjaman yg tertera di brimo tidak berkurang, masih tetap.",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0024915289,0.99240714,0.0051013636
+389,Enak banget pakai brimo transaksi mna pun mudah,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99689156,0.0026338613,0.00047463132
+390,"Wow lumayan gampang ya, gak perlu lagi ke bri link atau atm klu mau transfer",5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.5770504,0.42088324,0.0020663904
+391,Cepat mudah dan membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9902406,0.0076368437,0.0021225647
+392,Ok,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9444047,0.048778873,0.00681639
+393,pembaruannya kok kayak gini ngga bisa diakses wooii,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0009627651,0.007918697,0.9911185
+394,Sangat membantu,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99348265,0.004534475,0.001982901
+395,Ok,4,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.9444047,0.048778873,0.00681639
+396,"Sangat bagus dan rekomendasi banget, untuk pembayaran onlinenya",5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.99734,0.001885392,0.0007745274
+397,bri tolong dong saya melakukan pengajuan perihal transfers ke bank lain di pending terus,1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0007335444,0.97827804,0.02098837
+398,Saya tidak bisa login kode(RUHE) padahal kartu SIM saya sudah benar,5,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.00058968796,0.9923881,0.007022122
+399,"Apaan sih brimo makin gajela, saya gbisa login padahal udah sesuai intruksi, masih enak yg dulu pas jaman SMS otp",1,negative,negative,confident,confident,negative,negative: keluhan/kritik/kekecewaan,0.0020976674,0.0065488536,0.99135345
+400,Transaksi pulsa cepat,5,positive,positive,confident,confident,positive,positive: pujian/kepuasan/terima kasih/harapan,0.98824817,0.011032293,0.00071958895

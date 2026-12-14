@@ -1,0 +1,31 @@
+{
+ "broken_profile": {
+  "n (mean/seed)": 8.8,
+  "gold class": {
+   "Neg": 0.66,
+   "Pos": 0.2,
+   "Neu": 0.14
+  },
+  "star bucket": {
+   "1-2": 0.43,
+   "4-5": 0.36,
+   "3": 0.2
+  },
+  "teacher conf>=.90": 0.52,
+  "evidence: low-conf": 0.48,
+  "evidence: rating conflict": 0.5,
+  "evidence: gate": 0.8,
+  ">=2 evidence": 0.66,
+  "median words": 21.0,
+  "<=3 words": 0.0,
+  "median margin": 0.472
+ },
+ "fixed_profile": {
+  "n (mean/seed)": 25.2,
+  "teacher conf>=.90": 0.21,
+  "evidence: rating conflict": 0.88,
+  ">=2 evidence": 0.9,
+  "median words": 12.0,
+  "median margin": 0.644
+ }
+}

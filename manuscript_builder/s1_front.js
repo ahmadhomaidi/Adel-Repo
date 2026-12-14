@@ -27,7 +27,7 @@ module.exports = (R) => {
     L.item('1)', 'Kerangka ADEL-Sent beserta varian v2 (dengan *small-loss gate* dan pembatasan bobot), dijabarkan lengkap dalam bentuk algoritma dan detail implementasi agar dapat direproduksi.'),
     L.item('2)', 'Evaluasi kualitas label otomatis IndoBERT-SmSA pada domain ulasan aplikasi terhadap label emas dari dua anotator manusia, termasuk pedoman anotasi, prosedur adjudikasi, dan analisis pola kesalahan.'),
     L.item('3)', 'Protokol evaluasi bersarang (*nested*) 5×5-fold yang memisahkan secara tegas kapan label emas diakses, dengan pembanding CL, co-teaching, DivideMix-lite, dan model yang dilatih dengan label emas sebagai batas atas, pada noise alami, noise acak, noise bergantung kelas, dan noise bergantung fitur.'),
-    L.item('4)', 'Analisis sensitivitas prior rating, hiperparameter, dan ablasi komponen pada tiga student, uji robustness pada empat jenis variasi teks informal, serta aplikasi sumber terbuka ADEL-Sent Studio untuk replikasi.'),
+    L.item('4)', 'Analisis sensitivitas prior rating, hiperparameter, dan ablasi komponen pada tiga student ringan (TF-IDF, embedding IndoBERT, dan Hybrid), uji robustness pada empat jenis variasi teks informal, serta aplikasi sumber terbuka ADEL-Sent Studio untuk replikasi.'),
   ];
   return { title, intro };
 };

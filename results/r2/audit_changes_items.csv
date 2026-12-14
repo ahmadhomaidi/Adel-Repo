@@ -1,0 +1,186 @@
+seed,idx,text,star,teacher,new,gold,outcome,conf,first_round,ev_lowconf,ev_star,ev_gate,n_evidence,margin,words,tech,star_agrees_new
+0,13,Semoga lebih memudahkan wali santri dalam memantau biaya pendidikan anaknya di pesanten 👍,5,Neu,Pos,Pos,fixed,0.7801,1,True,True,False,2,0.5246189652679262,13,False,True
+0,14,Semoga bermanfaat buat semua wali santri ponpes Sukorejo se-nusantara,5,Neu,Pos,Pos,fixed,0.6246,1,True,True,True,3,0.893947529806988,9,False,True
+0,17,"Kok gk bisa login, padahal udh diubah passwordnya,",4,Neg,Neu,Neg,broken,0.8378,1,True,True,False,2,0.36901968483487924,8,True,False
+0,24,Gmna jika nomor yang ada di data sudah tidak aktif???,3,Neg,Neu,Neu,fixed,0.8865,1,True,True,True,3,0.9107951196014278,10,False,True
+0,25,Mohon maap saya duabersaudara tpi kok yg muncul hanya punya adek yah?,3,Neg,Neu,Neu,fixed,0.789,1,True,True,False,2,-0.00385223692744624,12,False,True
+0,38,Bismillah... Langkah demi langkah terus berkembang demi kemudahan dan kenyamanan wali santri,5,Neu,Pos,Pos,fixed,0.7743,1,True,True,True,3,0.5776967333045449,12,False,True
+0,49,Bagu apliksai ini,5,Neg,Pos,Pos,fixed,0.4991,1,True,True,True,3,0.6437651721216656,3,False,True
+0,64,Daftarx masih susah mohon d kembangkan lagi dan mohon info untuk wali santri karna ngak semua wali santri bisa daftarnya !! Makasih,1,Neg,Neu,Neg,broken,0.4027,1,True,False,True,2,0.7715978886361954,22,True,False
+0,66,Saya berharap semua bisa LBH mudah,3,Neu,Pos,Pos,fixed,0.5385,1,True,False,True,2,0.6328444928652969,6,False,False
+0,71,Alhamdulillah datanya sdh benar,4,Neu,Pos,Pos,fixed,0.8869,1,True,True,True,3,0.6335816241409098,4,False,True
+0,92,Siip,5,Neg,Pos,Pos,fixed,0.8104,1,True,True,True,3,0.8137386041958172,1,False,True
+0,98,Mohon adakan sosialisasi kepada masyarakat terkait penggunaan apk ini. Karena banyak dari masyarakat yang tidak paham cara penggunaannya. Terima kasih. Semoga segera terealisasi. Agar masyarakat bisa lebih mudah menggunakannya. Salam kiai fawaid,1,Pos,Neu,Neu,fixed,0.4815,1,True,True,True,3,0.6716401139328101,32,False,False
+0,119,Semoga tambah maju dan maju lagi.. PP syalafiyah sukorejo,5,Neu,Pos,Pos,fixed,0.5354,1,True,True,True,3,0.8617122929893962,9,False,True
+0,142,Bismillahorang tua santri pusat,5,Neu,Pos,Neu,broken,0.9903,2,False,True,True,2,0.7818912095832574,4,False,True
+0,179,Saya sangat bersyukur dengan adanya aplikasi ini... Namun kesiapan SDM dalam mengelola aplikasi ini kayak nya kurang siap... Harusnya dengan kecanggihan teknologi semua ada di ujung jari.... Semoga simantap tidak jadi si lemot Krn mau bayar harus nunggu...,3,Pos,Neg,Pos,broken,0.9403,1,False,True,True,2,0.6886665636126975,38,False,False
+0,203,Assalamu'alaikum.. knapa yah untuk tagihan SPP sampai sekarang masih belum tampil...setelah saya logout kenapa tidak bisa login kembali... mohon untuk di respon case ini...,3,Neg,Neu,Neg,broken,0.6493,2,True,True,False,2,0.17100852358573387,24,True,True
+0,205,"Aplikasi masih sangat bnyak bug, baik dalam relog maupun beranda data, mohon untuk diperbaiki lagi agar lebih memudahkan transaksi 🙏",5,Neg,Pos,Neg,broken,0.7242,1,True,True,True,3,0.11831372988311042,20,False,True
+0,211,si mantap yang tak mantap,1,Neg,Pos,Neg,broken,0.9645,1,False,False,True,1,0.29948717494021615,5,False,False
+0,230,Simantap saya hilang terhrnti jadi gk bisa di buka bagaimana solusinya ustazd bagaimana bisa kmi melihat uang tanggungan sedangkan proses prmbayaran hanya bisa melalui simantap pke VA,2,Neg,Neu,Neu,fixed,0.6591,1,True,False,False,1,0.7765973101846252,27,False,False
+0,240,"Terima kasih telah mempermudah kami. Semoga bisa lebih baik lagi, terutama untuk info detail nilai, keaktifan dll nya",5,Neu,Pos,Pos,fixed,0.6385,1,True,True,True,3,0.3621556836999056,18,False,True
+0,245,Lanjutkan membantu wali santri mempermudah pembayaran.,4,Neu,Pos,Pos,fixed,0.9878,2,False,True,True,2,0.6655102637113929,6,False,True
+0,268,Sangat penting untuk pembayaran melalui rekening,5,Neu,Pos,Pos,fixed,0.9497,1,False,True,True,2,0.7513460920899734,6,False,True
+0,273,Ini aplikasi segerah d perbaiki,1,Neu,Neg,Neg,fixed,0.533,1,True,True,True,3,0.29697949343118935,5,False,True
+0,274,"Sangat mempermudah pembayaran tagihan spp, untap, dan lain-lain 🙏",5,Neu,Pos,Pos,fixed,0.561,2,True,True,True,3,0.1806357815554574,9,False,True
+0,284,Setiap buka aplikasi selalu minta di update,1,Neu,Neg,Neg,fixed,0.9939,1,False,True,True,2,0.7705643716391384,7,False,True
+0,290,Kenapa setiap buka kok minta update terus ya ? Dari bula Januari hingga Februari ini sudah 2 × minta update .,3,Neu,Neg,Neg,fixed,0.8896,1,True,False,True,2,0.5054617839326836,21,False,False
+0,331,dengan adanya aplikasi ini kita bisa lebih tahu tentang pengeluaran anak di pondok,5,Neu,Pos,Pos,fixed,0.93,1,False,True,True,2,0.647727147975983,13,False,True
+0,336,Barokallah...,5,Neg,Pos,Neu,wrong->wrong,0.8045,1,True,True,True,3,0.8322649446164406,1,False,True
+0,340,mau bertanya ust.. ko mau bayar utap dsni gak bisa y di pencet?,5,Neg,Neu,Neu,fixed,0.5125,1,True,True,False,2,0.39724793340425496,13,False,False
+0,365,Knp barusan mau masuk ke elsantri habis install keluar tulisan masukkan pin anda ya min? sy tulis lupa pin ganti pin baru..keluar kesalahan input gak bisa masuk ke elsantrinya ..knp ya min,3,Neg,Neu,Neu,fixed,0.5999,1,True,True,True,3,-0.14287177725681655,32,True,True
+0,370,"Sedih bgt tdk bisa dilakukan pembayaran melalui bank BRI, BNI, BSI dan BCA, walaupun sudah tersedia bank nya🙏🥹",1,Neg,Neu,Neg,broken,0.9651,1,False,False,True,1,0.47282412237678634,18,False,False
+0,377,mudah2n segera aktif semua fiturnya dan tambahkan dong pilihan bank nya utk top up uang saku,5,Neu,Pos,Pos,fixed,0.9738,2,False,True,False,1,-0.07328611777132316,16,False,True
+0,388,sejak adanya aplikasi elsantri kami sebagai pengurus iksass dan wali santri sangat membantu & memudahkan terimakasih 🙏,5,Neu,Pos,Pos,fixed,0.6758,1,True,True,True,3,0.8637061622663299,17,False,True
+0,393,"aplikasinya bagus tp untuk loginnya jgn trlalu ribet hrs mggunakan sidik jari atau scan wajah,banyak yg tdk bs kebaca jdinya ksulitan masuk nanti akan berpengaruh kpd pembayaran krn tdk bs mengases elsantri..smoga bs di sederhanakan untuk loginnya.",4,Pos,Neu,Neg,wrong->wrong,0.6275,1,True,False,True,2,0.6550289835085541,37,True,False
+0,423,aplikasi elsantri ini memudahkan untuk pembayaran santri putra putri nya dan melihat berita di pondok pesantren juga,5,Neu,Pos,Pos,fixed,0.6498,1,True,True,True,3,0.7765229690023433,17,False,True
+1,13,Semoga lebih memudahkan wali santri dalam memantau biaya pendidikan anaknya di pesanten 👍,5,Neu,Pos,Pos,fixed,0.7801,1,True,True,False,2,0.36528471529142675,13,False,True
+1,14,Semoga bermanfaat buat semua wali santri ponpes Sukorejo se-nusantara,5,Neu,Pos,Pos,fixed,0.6246,1,True,True,True,3,0.8963738577637677,9,False,True
+1,17,"Kok gk bisa login, padahal udh diubah passwordnya,",4,Neg,Neu,Neg,broken,0.8378,1,True,True,False,2,0.04561523785914107,8,True,False
+1,24,Gmna jika nomor yang ada di data sudah tidak aktif???,3,Neg,Neu,Neu,fixed,0.8865,1,True,True,True,3,0.8805805075604431,10,False,True
+1,38,Bismillah... Langkah demi langkah terus berkembang demi kemudahan dan kenyamanan wali santri,5,Neu,Pos,Pos,fixed,0.7743,1,True,True,True,3,0.8418885498701043,12,False,True
+1,49,Bagu apliksai ini,5,Neg,Pos,Pos,fixed,0.4991,1,True,True,True,3,0.37698265424469574,3,False,True
+1,64,Daftarx masih susah mohon d kembangkan lagi dan mohon info untuk wali santri karna ngak semua wali santri bisa daftarnya !! Makasih,1,Neg,Neu,Neg,broken,0.4027,1,True,False,True,2,0.8809610673026159,22,True,False
+1,66,Saya berharap semua bisa LBH mudah,3,Neu,Pos,Pos,fixed,0.5385,1,True,False,True,2,0.5690540159243126,6,False,False
+1,71,Alhamdulillah datanya sdh benar,4,Neu,Pos,Pos,fixed,0.8869,1,True,True,True,3,0.8642857105418706,4,False,True
+1,92,Siip,5,Neg,Pos,Pos,fixed,0.8104,1,True,True,True,3,0.8327316089688855,1,False,True
+1,98,Mohon adakan sosialisasi kepada masyarakat terkait penggunaan apk ini. Karena banyak dari masyarakat yang tidak paham cara penggunaannya. Terima kasih. Semoga segera terealisasi. Agar masyarakat bisa lebih mudah menggunakannya. Salam kiai fawaid,1,Pos,Neu,Neu,fixed,0.4815,1,True,True,True,3,0.43640395147726385,32,False,False
+1,119,Semoga tambah maju dan maju lagi.. PP syalafiyah sukorejo,5,Neu,Pos,Pos,fixed,0.5354,1,True,True,True,3,0.8430570567067069,9,False,True
+1,142,Bismillahorang tua santri pusat,5,Neu,Pos,Neu,broken,0.9903,1,False,True,True,2,0.7037709880831722,4,False,True
+1,179,Saya sangat bersyukur dengan adanya aplikasi ini... Namun kesiapan SDM dalam mengelola aplikasi ini kayak nya kurang siap... Harusnya dengan kecanggihan teknologi semua ada di ujung jari.... Semoga simantap tidak jadi si lemot Krn mau bayar harus nunggu...,3,Pos,Neg,Pos,broken,0.9403,1,False,True,True,2,0.33124507971165007,38,False,False
+1,198,"Sebagai wali santri kami sangat mendukung adanya simantap,akan tetapi setiap kami mau lihat tagihan kayaknya masih harus merepotkan operator untuk mengadate tagihan",3,Neg,Neu,Pos,wrong->wrong,0.8321,1,True,True,False,2,-0.004969319187225929,22,False,True
+1,199,Aplikasi ribet bikin pusing wali santri.gc semua wali santri paham hp android.gc semua wali santri ngerti maksud aplikasi ini.malah jadi ngeribetin wali santri .bayar utap masih mau daftar.iya yang tau caranya daftar enak.yg gc tau terus gimana?da aplikasi gampang gangguan lagi.bikin wali santri takut anaknya gc ikut ujian,1,Neg,Neu,Neg,broken,0.9905,1,False,False,True,1,0.6522460573611365,48,False,False
+1,203,Assalamu'alaikum.. knapa yah untuk tagihan SPP sampai sekarang masih belum tampil...setelah saya logout kenapa tidak bisa login kembali... mohon untuk di respon case ini...,3,Neg,Neu,Neg,broken,0.6493,2,True,True,False,2,0.025689106651874682,24,True,True
+1,205,"Aplikasi masih sangat bnyak bug, baik dalam relog maupun beranda data, mohon untuk diperbaiki lagi agar lebih memudahkan transaksi 🙏",5,Neg,Neu,Neg,broken,0.7242,1,True,True,True,3,0.6817514571858563,20,False,False
+1,230,Simantap saya hilang terhrnti jadi gk bisa di buka bagaimana solusinya ustazd bagaimana bisa kmi melihat uang tanggungan sedangkan proses prmbayaran hanya bisa melalui simantap pke VA,2,Neg,Neu,Neu,fixed,0.6591,1,True,False,False,1,0.551847865297936,27,False,False
+1,240,"Terima kasih telah mempermudah kami. Semoga bisa lebih baik lagi, terutama untuk info detail nilai, keaktifan dll nya",5,Neu,Pos,Pos,fixed,0.6385,1,True,True,False,2,0.4308291920751791,18,False,True
+1,245,Lanjutkan membantu wali santri mempermudah pembayaran.,4,Neu,Pos,Pos,fixed,0.9878,1,False,True,False,1,0.8567043801492483,6,False,True
+1,268,Sangat penting untuk pembayaran melalui rekening,5,Neu,Pos,Pos,fixed,0.9497,1,False,True,True,2,0.6341399256009422,6,False,True
+1,273,Ini aplikasi segerah d perbaiki,1,Neu,Neg,Neg,fixed,0.533,1,True,True,True,3,0.3984514522577055,5,False,True
+1,274,"Sangat mempermudah pembayaran tagihan spp, untap, dan lain-lain 🙏",5,Neu,Pos,Pos,fixed,0.561,3,True,True,True,3,0.47281090903437634,9,False,True
+1,284,Setiap buka aplikasi selalu minta di update,1,Neu,Neg,Neg,fixed,0.9939,1,False,True,True,2,0.6684369188896363,7,False,True
+1,290,Kenapa setiap buka kok minta update terus ya ? Dari bula Januari hingga Februari ini sudah 2 × minta update .,3,Neu,Neg,Neg,fixed,0.8896,1,True,False,True,2,0.7745010266939384,21,False,False
+1,331,dengan adanya aplikasi ini kita bisa lebih tahu tentang pengeluaran anak di pondok,5,Neu,Pos,Pos,fixed,0.93,1,False,True,True,2,0.6137000335814207,13,False,True
+1,336,Barokallah...,5,Neg,Pos,Neu,wrong->wrong,0.8045,1,True,True,True,3,0.8377880156553432,1,False,True
+1,340,mau bertanya ust.. ko mau bayar utap dsni gak bisa y di pencet?,5,Neg,Neu,Neu,fixed,0.5125,1,True,True,False,2,0.5312288040752767,13,False,False
+1,363,aplikasi nya bagus dan mudah tapi untuk topup uang saku mohon di tambah dari bank lain selain bni dan bca. karena sebagian gak punya rekening bank tersebut. untuk sebagian besar masyarakat yang menengah ke bawah yang pasti menggunakan bank BRI.,5,Pos,Neu,Pos,broken,0.4932,1,True,False,True,2,0.47037730581597414,40,False,False
+1,365,Knp barusan mau masuk ke elsantri habis install keluar tulisan masukkan pin anda ya min? sy tulis lupa pin ganti pin baru..keluar kesalahan input gak bisa masuk ke elsantrinya ..knp ya min,3,Neg,Neu,Neu,fixed,0.5999,1,True,True,True,3,0.553359257069588,32,True,True
+1,370,"Sedih bgt tdk bisa dilakukan pembayaran melalui bank BRI, BNI, BSI dan BCA, walaupun sudah tersedia bank nya🙏🥹",1,Neg,Neu,Neg,broken,0.9651,1,False,False,True,1,0.13401461259611813,18,False,False
+1,377,mudah2n segera aktif semua fiturnya dan tambahkan dong pilihan bank nya utk top up uang saku,5,Neu,Pos,Pos,fixed,0.9738,3,False,True,False,1,0.18688232208632694,16,False,True
+1,388,sejak adanya aplikasi elsantri kami sebagai pengurus iksass dan wali santri sangat membantu & memudahkan terimakasih 🙏,5,Neu,Pos,Pos,fixed,0.6758,1,True,True,True,3,0.8278955149580326,17,False,True
+1,393,"aplikasinya bagus tp untuk loginnya jgn trlalu ribet hrs mggunakan sidik jari atau scan wajah,banyak yg tdk bs kebaca jdinya ksulitan masuk nanti akan berpengaruh kpd pembayaran krn tdk bs mengases elsantri..smoga bs di sederhanakan untuk loginnya.",4,Pos,Neu,Neg,wrong->wrong,0.6275,1,True,False,True,2,0.6482454237089512,37,True,False
+1,423,aplikasi elsantri ini memudahkan untuk pembayaran santri putra putri nya dan melihat berita di pondok pesantren juga,5,Neu,Pos,Pos,fixed,0.6498,1,True,True,True,3,0.749454967483641,17,False,True
+2,13,Semoga lebih memudahkan wali santri dalam memantau biaya pendidikan anaknya di pesanten 👍,5,Neu,Pos,Pos,fixed,0.7801,1,True,True,False,2,0.6550318773834074,13,False,True
+2,14,Semoga bermanfaat buat semua wali santri ponpes Sukorejo se-nusantara,5,Neu,Pos,Pos,fixed,0.6246,1,True,True,True,3,0.8184064451691124,9,False,True
+2,24,Gmna jika nomor yang ada di data sudah tidak aktif???,3,Neg,Neu,Neu,fixed,0.8865,1,True,True,True,3,0.9006152812924904,10,False,True
+2,38,Bismillah... Langkah demi langkah terus berkembang demi kemudahan dan kenyamanan wali santri,5,Neu,Pos,Pos,fixed,0.7743,1,True,True,True,3,0.7901522550229112,12,False,True
+2,49,Bagu apliksai ini,5,Neg,Pos,Pos,fixed,0.4991,1,True,True,True,3,0.6161768467341,3,False,True
+2,64,Daftarx masih susah mohon d kembangkan lagi dan mohon info untuk wali santri karna ngak semua wali santri bisa daftarnya !! Makasih,1,Neg,Neu,Neg,broken,0.4027,1,True,False,True,2,0.901760430581977,22,True,False
+2,66,Saya berharap semua bisa LBH mudah,3,Neu,Pos,Pos,fixed,0.5385,1,True,False,True,2,0.7216852958361064,6,False,False
+2,71,Alhamdulillah datanya sdh benar,4,Neu,Pos,Pos,fixed,0.8869,2,True,True,True,3,0.7029014511719082,4,False,True
+2,80,Kurang membantu.. ?! Hny berisi info pembayaran.. !!! sudah nyicil waktu pendaftaran tp blum masuk jg di aplikasi.,1,Neg,Neu,Neg,broken,0.9728,1,False,False,True,1,0.5177810015403009,18,False,False
+2,92,Siip,5,Neg,Pos,Pos,fixed,0.8104,1,True,True,True,3,0.8204088689847334,1,False,True
+2,98,Mohon adakan sosialisasi kepada masyarakat terkait penggunaan apk ini. Karena banyak dari masyarakat yang tidak paham cara penggunaannya. Terima kasih. Semoga segera terealisasi. Agar masyarakat bisa lebih mudah menggunakannya. Salam kiai fawaid,1,Pos,Neu,Neu,fixed,0.4815,1,True,True,True,3,0.4486249191389524,32,False,False
+2,119,Semoga tambah maju dan maju lagi.. PP syalafiyah sukorejo,5,Neu,Pos,Pos,fixed,0.5354,1,True,True,True,3,0.8555007674053102,9,False,True
+2,142,Bismillahorang tua santri pusat,5,Neu,Pos,Neu,broken,0.9903,2,False,True,True,2,0.11809305102970591,4,False,True
+2,179,Saya sangat bersyukur dengan adanya aplikasi ini... Namun kesiapan SDM dalam mengelola aplikasi ini kayak nya kurang siap... Harusnya dengan kecanggihan teknologi semua ada di ujung jari.... Semoga simantap tidak jadi si lemot Krn mau bayar harus nunggu...,3,Pos,Neg,Pos,broken,0.9403,1,False,True,True,2,0.11363128555718272,38,False,False
+2,198,"Sebagai wali santri kami sangat mendukung adanya simantap,akan tetapi setiap kami mau lihat tagihan kayaknya masih harus merepotkan operator untuk mengadate tagihan",3,Neg,Neu,Pos,wrong->wrong,0.8321,1,True,True,False,2,0.19469599188729664,22,False,True
+2,199,Aplikasi ribet bikin pusing wali santri.gc semua wali santri paham hp android.gc semua wali santri ngerti maksud aplikasi ini.malah jadi ngeribetin wali santri .bayar utap masih mau daftar.iya yang tau caranya daftar enak.yg gc tau terus gimana?da aplikasi gampang gangguan lagi.bikin wali santri takut anaknya gc ikut ujian,1,Neg,Neu,Neg,broken,0.9905,1,False,False,True,1,0.6055115022950631,48,False,False
+2,203,Assalamu'alaikum.. knapa yah untuk tagihan SPP sampai sekarang masih belum tampil...setelah saya logout kenapa tidak bisa login kembali... mohon untuk di respon case ini...,3,Neg,Neu,Neg,broken,0.6493,2,True,True,False,2,0.07861382681258733,24,True,True
+2,205,"Aplikasi masih sangat bnyak bug, baik dalam relog maupun beranda data, mohon untuk diperbaiki lagi agar lebih memudahkan transaksi 🙏",5,Neg,Pos,Neg,broken,0.7242,1,True,True,False,2,0.24831104617855296,20,False,True
+2,230,Simantap saya hilang terhrnti jadi gk bisa di buka bagaimana solusinya ustazd bagaimana bisa kmi melihat uang tanggungan sedangkan proses prmbayaran hanya bisa melalui simantap pke VA,2,Neg,Neu,Neu,fixed,0.6591,1,True,False,True,2,0.6134807554042305,27,False,False
+2,240,"Terima kasih telah mempermudah kami. Semoga bisa lebih baik lagi, terutama untuk info detail nilai, keaktifan dll nya",5,Neu,Pos,Pos,fixed,0.6385,2,True,True,True,3,0.4733730845461628,18,False,True
+2,245,Lanjutkan membantu wali santri mempermudah pembayaran.,4,Neu,Pos,Pos,fixed,0.9878,1,False,True,False,1,0.8851039630636934,6,False,True
+2,268,Sangat penting untuk pembayaran melalui rekening,5,Neu,Pos,Pos,fixed,0.9497,1,False,True,True,2,0.7143777879626014,6,False,True
+2,273,Ini aplikasi segerah d perbaiki,1,Neu,Neg,Neg,fixed,0.533,1,True,True,True,3,0.4759267069767722,5,False,True
+2,274,"Sangat mempermudah pembayaran tagihan spp, untap, dan lain-lain 🙏",5,Neu,Pos,Pos,fixed,0.561,2,True,True,False,2,0.3030801566005693,9,False,True
+2,284,Setiap buka aplikasi selalu minta di update,1,Neu,Neg,Neg,fixed,0.9939,1,False,True,True,2,0.7352891363394428,7,False,True
+2,290,Kenapa setiap buka kok minta update terus ya ? Dari bula Januari hingga Februari ini sudah 2 × minta update .,3,Neu,Neg,Neg,fixed,0.8896,1,True,False,True,2,0.7805990084487443,21,False,False
+2,331,dengan adanya aplikasi ini kita bisa lebih tahu tentang pengeluaran anak di pondok,5,Neu,Pos,Pos,fixed,0.93,1,False,True,True,2,0.6447829337035893,13,False,True
+2,334,masih perlu perbaikan,4,Neu,Pos,Neg,wrong->wrong,0.6839,2,True,True,True,3,0.39078395955426826,3,False,True
+2,336,Barokallah...,5,Neg,Pos,Neu,wrong->wrong,0.8045,1,True,True,True,3,0.8579300842524862,1,False,True
+2,340,mau bertanya ust.. ko mau bayar utap dsni gak bisa y di pencet?,5,Neg,Neu,Neu,fixed,0.5125,1,True,True,False,2,0.3480130292965133,13,False,False
+2,341,lebih lengkap namun perlu pembenahan,4,Neu,Pos,Pos,fixed,0.5359,1,True,True,True,3,0.4573207826139136,5,False,True
+2,342,masih banyak yang perlu d benahi,5,Neu,Pos,Pos,fixed,0.5981,1,True,True,True,3,0.30942970301392514,6,False,True
+2,363,aplikasi nya bagus dan mudah tapi untuk topup uang saku mohon di tambah dari bank lain selain bni dan bca. karena sebagian gak punya rekening bank tersebut. untuk sebagian besar masyarakat yang menengah ke bawah yang pasti menggunakan bank BRI.,5,Pos,Neu,Pos,broken,0.4932,1,True,False,True,2,0.7627438176193561,40,False,False
+2,365,Knp barusan mau masuk ke elsantri habis install keluar tulisan masukkan pin anda ya min? sy tulis lupa pin ganti pin baru..keluar kesalahan input gak bisa masuk ke elsantrinya ..knp ya min,3,Neg,Neu,Neu,fixed,0.5999,1,True,True,False,2,0.43835312602466153,32,True,True
+2,370,"Sedih bgt tdk bisa dilakukan pembayaran melalui bank BRI, BNI, BSI dan BCA, walaupun sudah tersedia bank nya🙏🥹",1,Neg,Neu,Neg,broken,0.9651,1,False,False,True,1,0.6894252349128648,18,False,False
+2,388,sejak adanya aplikasi elsantri kami sebagai pengurus iksass dan wali santri sangat membantu & memudahkan terimakasih 🙏,5,Neu,Pos,Pos,fixed,0.6758,1,True,True,True,3,0.8594225587637213,17,False,True
+2,393,"aplikasinya bagus tp untuk loginnya jgn trlalu ribet hrs mggunakan sidik jari atau scan wajah,banyak yg tdk bs kebaca jdinya ksulitan masuk nanti akan berpengaruh kpd pembayaran krn tdk bs mengases elsantri..smoga bs di sederhanakan untuk loginnya.",4,Pos,Neu,Neg,wrong->wrong,0.6275,1,True,False,True,2,0.7040139453328945,37,True,False
+2,423,aplikasi elsantri ini memudahkan untuk pembayaran santri putra putri nya dan melihat berita di pondok pesantren juga,5,Neu,Pos,Pos,fixed,0.6498,1,True,True,True,3,0.7579827069623754,17,False,True
+2,437,knp saat saya sdh bayar tpi di aplkasi blm bayar spp padahal sudah bayar,2,Neu,Neg,Neu,broken,0.6553,1,True,True,True,3,-0.2879888564688175,14,False,True
+3,13,Semoga lebih memudahkan wali santri dalam memantau biaya pendidikan anaknya di pesanten 👍,5,Neu,Pos,Pos,fixed,0.7801,1,True,True,False,2,0.8356267870982327,13,False,True
+3,14,Semoga bermanfaat buat semua wali santri ponpes Sukorejo se-nusantara,5,Neu,Pos,Pos,fixed,0.6246,1,True,True,True,3,0.8159375137289309,9,False,True
+3,24,Gmna jika nomor yang ada di data sudah tidak aktif???,3,Neg,Neu,Neu,fixed,0.8865,1,True,True,True,3,0.9224179442743553,10,False,True
+3,25,Mohon maap saya duabersaudara tpi kok yg muncul hanya punya adek yah?,3,Neg,Neu,Neu,fixed,0.789,1,True,True,False,2,0.02573314740992766,12,False,True
+3,34,Ini aplksinya kok gak bisa login trus kode vrivksinya gak muncul²ini gimna,1,Neu,Neg,Neg,fixed,0.9068,1,False,True,True,2,0.1374664926226108,12,True,True
+3,38,Bismillah... Langkah demi langkah terus berkembang demi kemudahan dan kenyamanan wali santri,5,Neu,Pos,Pos,fixed,0.7743,1,True,True,True,3,0.6159056101514186,12,False,True
+3,49,Bagu apliksai ini,5,Neg,Pos,Pos,fixed,0.4991,1,True,True,True,3,0.6444762810151676,3,False,True
+3,64,Daftarx masih susah mohon d kembangkan lagi dan mohon info untuk wali santri karna ngak semua wali santri bisa daftarnya !! Makasih,1,Neg,Neu,Neg,broken,0.4027,1,True,False,True,2,0.8646348228349028,22,True,False
+3,66,Saya berharap semua bisa LBH mudah,3,Neu,Pos,Pos,fixed,0.5385,1,True,False,True,2,0.5198455861120524,6,False,False
+3,71,Alhamdulillah datanya sdh benar,4,Neu,Pos,Pos,fixed,0.8869,2,True,True,False,2,0.6481794103140397,4,False,True
+3,80,Kurang membantu.. ?! Hny berisi info pembayaran.. !!! sudah nyicil waktu pendaftaran tp blum masuk jg di aplikasi.,1,Neg,Neu,Neg,broken,0.9728,2,False,False,True,1,0.5449677159664605,18,False,False
+3,92,Siip,5,Neg,Pos,Pos,fixed,0.8104,1,True,True,True,3,0.7632388684346871,1,False,True
+3,98,Mohon adakan sosialisasi kepada masyarakat terkait penggunaan apk ini. Karena banyak dari masyarakat yang tidak paham cara penggunaannya. Terima kasih. Semoga segera terealisasi. Agar masyarakat bisa lebih mudah menggunakannya. Salam kiai fawaid,1,Pos,Neu,Neu,fixed,0.4815,1,True,True,True,3,0.5953085453582692,32,False,False
+3,119,Semoga tambah maju dan maju lagi.. PP syalafiyah sukorejo,5,Neu,Pos,Pos,fixed,0.5354,1,True,True,True,3,0.8385889312075505,9,False,True
+3,142,Bismillahorang tua santri pusat,5,Neu,Pos,Neu,broken,0.9903,1,False,True,False,1,0.12560727114010273,4,False,True
+3,160,Bagus.sangat membantu untuk transaksi pembiayaan di ponpes salafiyah syafi'iyah. Tapi untuk santri baru kok belum muncul tagihan nya.mhon pencerahan nya.🙏🙏🙏🙏🙏,5,Neu,Pos,Pos,fixed,0.6926,1,True,True,False,2,0.023511480809146224,20,False,True
+3,179,Saya sangat bersyukur dengan adanya aplikasi ini... Namun kesiapan SDM dalam mengelola aplikasi ini kayak nya kurang siap... Harusnya dengan kecanggihan teknologi semua ada di ujung jari.... Semoga simantap tidak jadi si lemot Krn mau bayar harus nunggu...,3,Pos,Neg,Pos,broken,0.9403,1,False,True,True,2,0.44030628323579823,38,False,False
+3,198,"Sebagai wali santri kami sangat mendukung adanya simantap,akan tetapi setiap kami mau lihat tagihan kayaknya masih harus merepotkan operator untuk mengadate tagihan",3,Neg,Neu,Pos,wrong->wrong,0.8321,1,True,True,True,3,-0.11826857353227771,22,False,True
+3,199,Aplikasi ribet bikin pusing wali santri.gc semua wali santri paham hp android.gc semua wali santri ngerti maksud aplikasi ini.malah jadi ngeribetin wali santri .bayar utap masih mau daftar.iya yang tau caranya daftar enak.yg gc tau terus gimana?da aplikasi gampang gangguan lagi.bikin wali santri takut anaknya gc ikut ujian,1,Neg,Neu,Neg,broken,0.9905,1,False,False,True,1,0.44652789450042457,48,False,False
+3,203,Assalamu'alaikum.. knapa yah untuk tagihan SPP sampai sekarang masih belum tampil...setelah saya logout kenapa tidak bisa login kembali... mohon untuk di respon case ini...,3,Neg,Neu,Neg,broken,0.6493,1,True,True,False,2,0.49991675557787296,24,True,True
+3,205,"Aplikasi masih sangat bnyak bug, baik dalam relog maupun beranda data, mohon untuk diperbaiki lagi agar lebih memudahkan transaksi 🙏",5,Neg,Pos,Neg,broken,0.7242,1,True,True,True,3,0.07192400308010782,20,False,True
+3,230,Simantap saya hilang terhrnti jadi gk bisa di buka bagaimana solusinya ustazd bagaimana bisa kmi melihat uang tanggungan sedangkan proses prmbayaran hanya bisa melalui simantap pke VA,2,Neg,Neu,Neu,fixed,0.6591,1,True,False,False,1,0.361042434569703,27,False,False
+3,240,"Terima kasih telah mempermudah kami. Semoga bisa lebih baik lagi, terutama untuk info detail nilai, keaktifan dll nya",5,Neu,Pos,Pos,fixed,0.6385,2,True,True,True,3,0.29642741181006427,18,False,True
+3,245,Lanjutkan membantu wali santri mempermudah pembayaran.,4,Neu,Pos,Pos,fixed,0.9878,1,False,True,False,1,0.8722393801602202,6,False,True
+3,268,Sangat penting untuk pembayaran melalui rekening,5,Neu,Pos,Pos,fixed,0.9497,1,False,True,True,2,0.6338857953772352,6,False,True
+3,273,Ini aplikasi segerah d perbaiki,1,Neu,Neg,Neg,fixed,0.533,1,True,True,True,3,-0.0369390347492749,5,False,True
+3,274,"Sangat mempermudah pembayaran tagihan spp, untap, dan lain-lain 🙏",5,Neu,Pos,Pos,fixed,0.561,1,True,True,True,3,-0.04081455450371346,9,False,True
+3,284,Setiap buka aplikasi selalu minta di update,1,Neu,Neg,Neg,fixed,0.9939,1,False,True,True,2,0.7961774368647591,7,False,True
+3,290,Kenapa setiap buka kok minta update terus ya ? Dari bula Januari hingga Februari ini sudah 2 × minta update .,3,Neu,Neg,Neg,fixed,0.8896,1,True,False,True,2,0.49842239944148004,21,False,False
+3,331,dengan adanya aplikasi ini kita bisa lebih tahu tentang pengeluaran anak di pondok,5,Neu,Pos,Pos,fixed,0.93,1,False,True,True,2,0.6079864307460292,13,False,True
+3,336,Barokallah...,5,Neg,Pos,Neu,wrong->wrong,0.8045,1,True,True,True,3,0.8746676843287894,1,False,True
+3,340,mau bertanya ust.. ko mau bayar utap dsni gak bisa y di pencet?,5,Neg,Neu,Neu,fixed,0.5125,1,True,True,False,2,0.7014560833275458,13,False,False
+3,363,aplikasi nya bagus dan mudah tapi untuk topup uang saku mohon di tambah dari bank lain selain bni dan bca. karena sebagian gak punya rekening bank tersebut. untuk sebagian besar masyarakat yang menengah ke bawah yang pasti menggunakan bank BRI.,5,Pos,Neu,Pos,broken,0.4932,1,True,False,True,2,0.5945534582640142,40,False,False
+3,365,Knp barusan mau masuk ke elsantri habis install keluar tulisan masukkan pin anda ya min? sy tulis lupa pin ganti pin baru..keluar kesalahan input gak bisa masuk ke elsantrinya ..knp ya min,3,Neg,Neu,Neu,fixed,0.5999,1,True,True,False,2,0.42644460644131055,32,True,True
+3,370,"Sedih bgt tdk bisa dilakukan pembayaran melalui bank BRI, BNI, BSI dan BCA, walaupun sudah tersedia bank nya🙏🥹",1,Neg,Neu,Neg,broken,0.9651,1,False,False,True,1,0.6141330865324577,18,False,False
+3,377,mudah2n segera aktif semua fiturnya dan tambahkan dong pilihan bank nya utk top up uang saku,5,Neu,Pos,Pos,fixed,0.9738,1,False,True,False,1,0.23068020761327307,16,False,True
+3,388,sejak adanya aplikasi elsantri kami sebagai pengurus iksass dan wali santri sangat membantu & memudahkan terimakasih 🙏,5,Neu,Pos,Pos,fixed,0.6758,1,True,True,True,3,0.8252276029088003,17,False,True
+3,393,"aplikasinya bagus tp untuk loginnya jgn trlalu ribet hrs mggunakan sidik jari atau scan wajah,banyak yg tdk bs kebaca jdinya ksulitan masuk nanti akan berpengaruh kpd pembayaran krn tdk bs mengases elsantri..smoga bs di sederhanakan untuk loginnya.",4,Pos,Neu,Neg,wrong->wrong,0.6275,1,True,False,True,2,0.733980078829652,37,True,False
+3,423,aplikasi elsantri ini memudahkan untuk pembayaran santri putra putri nya dan melihat berita di pondok pesantren juga,5,Neu,Pos,Pos,fixed,0.6498,1,True,True,True,3,0.6896392094092333,17,False,True
+4,13,Semoga lebih memudahkan wali santri dalam memantau biaya pendidikan anaknya di pesanten 👍,5,Neu,Pos,Pos,fixed,0.7801,1,True,True,False,2,0.545584127560661,13,False,True
+4,14,Semoga bermanfaat buat semua wali santri ponpes Sukorejo se-nusantara,5,Neu,Pos,Pos,fixed,0.6246,1,True,True,True,3,0.7327061739226147,9,False,True
+4,24,Gmna jika nomor yang ada di data sudah tidak aktif???,3,Neg,Neu,Neu,fixed,0.8865,1,True,True,True,3,0.9212599862103747,10,False,True
+4,25,Mohon maap saya duabersaudara tpi kok yg muncul hanya punya adek yah?,3,Neg,Neu,Neu,fixed,0.789,1,True,True,False,2,0.2878952281577797,12,False,True
+4,38,Bismillah... Langkah demi langkah terus berkembang demi kemudahan dan kenyamanan wali santri,5,Neu,Pos,Pos,fixed,0.7743,1,True,True,True,3,0.7962709362360331,12,False,True
+4,49,Bagu apliksai ini,5,Neg,Pos,Pos,fixed,0.4991,1,True,True,True,3,0.5744760736446076,3,False,True
+4,64,Daftarx masih susah mohon d kembangkan lagi dan mohon info untuk wali santri karna ngak semua wali santri bisa daftarnya !! Makasih,1,Neg,Neu,Neg,broken,0.4027,1,True,False,True,2,0.9266006877526494,22,True,False
+4,66,Saya berharap semua bisa LBH mudah,3,Neu,Pos,Pos,fixed,0.5385,1,True,False,True,2,0.6557790407975053,6,False,False
+4,71,Alhamdulillah datanya sdh benar,4,Neu,Pos,Pos,fixed,0.8869,1,True,True,False,2,0.6499486406208388,4,False,True
+4,80,Kurang membantu.. ?! Hny berisi info pembayaran.. !!! sudah nyicil waktu pendaftaran tp blum masuk jg di aplikasi.,1,Neg,Neu,Neg,broken,0.9728,1,False,False,True,1,0.43850834376873354,18,False,False
+4,92,Siip,5,Neg,Pos,Pos,fixed,0.8104,1,True,True,True,3,0.825660555965073,1,False,True
+4,98,Mohon adakan sosialisasi kepada masyarakat terkait penggunaan apk ini. Karena banyak dari masyarakat yang tidak paham cara penggunaannya. Terima kasih. Semoga segera terealisasi. Agar masyarakat bisa lebih mudah menggunakannya. Salam kiai fawaid,1,Pos,Neu,Neu,fixed,0.4815,1,True,True,True,3,0.5172167821562272,32,False,False
+4,119,Semoga tambah maju dan maju lagi.. PP syalafiyah sukorejo,5,Neu,Pos,Pos,fixed,0.5354,1,True,True,True,3,0.725804420654883,9,False,True
+4,142,Bismillahorang tua santri pusat,5,Neu,Pos,Neu,broken,0.9903,1,False,True,False,1,0.6903164795702215,4,False,True
+4,179,Saya sangat bersyukur dengan adanya aplikasi ini... Namun kesiapan SDM dalam mengelola aplikasi ini kayak nya kurang siap... Harusnya dengan kecanggihan teknologi semua ada di ujung jari.... Semoga simantap tidak jadi si lemot Krn mau bayar harus nunggu...,3,Pos,Neg,Pos,broken,0.9403,1,False,True,True,2,0.17096951977177832,38,False,False
+4,198,"Sebagai wali santri kami sangat mendukung adanya simantap,akan tetapi setiap kami mau lihat tagihan kayaknya masih harus merepotkan operator untuk mengadate tagihan",3,Neg,Neu,Pos,wrong->wrong,0.8321,1,True,True,False,2,-0.08819001666131471,22,False,True
+4,199,Aplikasi ribet bikin pusing wali santri.gc semua wali santri paham hp android.gc semua wali santri ngerti maksud aplikasi ini.malah jadi ngeribetin wali santri .bayar utap masih mau daftar.iya yang tau caranya daftar enak.yg gc tau terus gimana?da aplikasi gampang gangguan lagi.bikin wali santri takut anaknya gc ikut ujian,1,Neg,Neu,Neg,broken,0.9905,1,False,False,True,1,0.3855285296285302,48,False,False
+4,205,"Aplikasi masih sangat bnyak bug, baik dalam relog maupun beranda data, mohon untuk diperbaiki lagi agar lebih memudahkan transaksi 🙏",5,Neg,Neu,Neg,broken,0.7242,1,True,True,True,3,0.41688857396762413,20,False,False
+4,230,Simantap saya hilang terhrnti jadi gk bisa di buka bagaimana solusinya ustazd bagaimana bisa kmi melihat uang tanggungan sedangkan proses prmbayaran hanya bisa melalui simantap pke VA,2,Neg,Neu,Neu,fixed,0.6591,1,True,False,False,1,0.49022736079357987,27,False,False
+4,240,"Terima kasih telah mempermudah kami. Semoga bisa lebih baik lagi, terutama untuk info detail nilai, keaktifan dll nya",5,Neu,Pos,Pos,fixed,0.6385,1,True,True,True,3,0.5946859799335154,18,False,True
+4,245,Lanjutkan membantu wali santri mempermudah pembayaran.,4,Neu,Pos,Pos,fixed,0.9878,1,False,True,True,2,0.8594864782356029,6,False,True
+4,268,Sangat penting untuk pembayaran melalui rekening,5,Neu,Pos,Pos,fixed,0.9497,1,False,True,True,2,0.7816531763638793,6,False,True
+4,273,Ini aplikasi segerah d perbaiki,1,Neu,Neg,Neg,fixed,0.533,1,True,True,True,3,0.38591996514870897,5,False,True
+4,284,Setiap buka aplikasi selalu minta di update,1,Neu,Neg,Neg,fixed,0.9939,1,False,True,True,2,0.6979476166790151,7,False,True
+4,290,Kenapa setiap buka kok minta update terus ya ? Dari bula Januari hingga Februari ini sudah 2 × minta update .,3,Neu,Neg,Neg,fixed,0.8896,1,True,False,True,2,0.5298167786896149,21,False,False
+4,314,i like this app bcz make the payment of islamic student will be easily and for the money will controlled by the parents from house,5,Neu,Pos,Pos,fixed,0.9778,1,False,True,False,1,0.002342485485069934,25,False,True
+4,331,dengan adanya aplikasi ini kita bisa lebih tahu tentang pengeluaran anak di pondok,5,Neu,Pos,Pos,fixed,0.93,1,False,True,True,2,0.5808483056409468,13,False,True
+4,336,Barokallah...,5,Neg,Pos,Neu,wrong->wrong,0.8045,1,True,True,True,3,0.8722371425504085,1,False,True
+4,340,mau bertanya ust.. ko mau bayar utap dsni gak bisa y di pencet?,5,Neg,Neu,Neu,fixed,0.5125,1,True,True,False,2,0.5168356451690973,13,False,False
+4,363,aplikasi nya bagus dan mudah tapi untuk topup uang saku mohon di tambah dari bank lain selain bni dan bca. karena sebagian gak punya rekening bank tersebut. untuk sebagian besar masyarakat yang menengah ke bawah yang pasti menggunakan bank BRI.,5,Pos,Neu,Pos,broken,0.4932,1,True,False,True,2,0.5350449618910198,40,False,False
+4,365,Knp barusan mau masuk ke elsantri habis install keluar tulisan masukkan pin anda ya min? sy tulis lupa pin ganti pin baru..keluar kesalahan input gak bisa masuk ke elsantrinya ..knp ya min,3,Neg,Neu,Neu,fixed,0.5999,1,True,True,False,2,0.7179988173411975,32,True,True
+4,370,"Sedih bgt tdk bisa dilakukan pembayaran melalui bank BRI, BNI, BSI dan BCA, walaupun sudah tersedia bank nya🙏🥹",1,Neg,Neu,Neg,broken,0.9651,1,False,False,True,1,0.5351590769173566,18,False,False
+4,377,mudah2n segera aktif semua fiturnya dan tambahkan dong pilihan bank nya utk top up uang saku,5,Neu,Pos,Pos,fixed,0.9738,2,False,True,False,1,-0.43665141414418607,16,False,True
+4,388,sejak adanya aplikasi elsantri kami sebagai pengurus iksass dan wali santri sangat membantu & memudahkan terimakasih 🙏,5,Neu,Pos,Pos,fixed,0.6758,1,True,True,True,3,0.8375781865968956,17,False,True
+4,393,"aplikasinya bagus tp untuk loginnya jgn trlalu ribet hrs mggunakan sidik jari atau scan wajah,banyak yg tdk bs kebaca jdinya ksulitan masuk nanti akan berpengaruh kpd pembayaran krn tdk bs mengases elsantri..smoga bs di sederhanakan untuk loginnya.",4,Pos,Neu,Neg,wrong->wrong,0.6275,1,True,False,True,2,0.6933560492411364,37,True,False
+4,423,aplikasi elsantri ini memudahkan untuk pembayaran santri putra putri nya dan melihat berita di pondok pesantren juga,5,Neu,Pos,Pos,fixed,0.6498,1,True,True,True,3,0.7332727590218613,17,False,True

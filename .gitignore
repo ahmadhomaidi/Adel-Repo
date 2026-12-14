@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+experiments/emb_cache.pkl
+experiments/res/
+models/
+.DS_Store
+Thumbs.db

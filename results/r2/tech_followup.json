@@ -1,0 +1,44 @@
+{
+ "teacher_neu_to_neg_errors": 24,
+ "teacher_neutral_total": 96,
+ "neutral & keyword": {
+  "size": 46,
+  "gold_neg": 16,
+  "gold_neu": 27,
+  "gold_pos": 3,
+  "precision_neg": 0.34782608695652173,
+  "recall_of_errors": 0.6666666666666666
+ },
+ "neutral & keyword & problem cue": {
+  "size": 24,
+  "gold_neg": 15,
+  "gold_neu": 8,
+  "gold_pos": 1,
+  "precision_neg": 0.625,
+  "recall_of_errors": 0.625
+ },
+ "random teacher-neutral audit: expected precision": 0.25,
+ "all reviews flagged (any teacher label)": 44,
+ "refinement": {
+  "ADEL-Sent v2": {
+   "acc": 0.8677200902934536,
+   "f1": 0.7774258084478746,
+   "neg_recall": 0.5971830985915493,
+   "neu_precision": 0.5921388284407337,
+   "changed": 37.0,
+   "fixed": 25.2,
+   "broken": 8.8,
+   "err_fixed": 3.2
+  },
+  "v2 + tech signal": {
+   "acc": 0.8830699774266366,
+   "f1": 0.8089732900582265,
+   "neg_recall": 0.7295774647887324,
+   "neu_precision": 0.6593492429451334,
+   "changed": 42.2,
+   "fixed": 31.2,
+   "broken": 8.0,
+   "err_fixed": 10.6
+  }
+ }
+}

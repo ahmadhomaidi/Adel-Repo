@@ -74,7 +74,7 @@ function algorithm(title, lines) {
 // equation: content built with docx Math + right-aligned number via tab
 function eq(mathChildren, num) {
   return new Paragraph({ children: [new D.Math({ children: mathChildren }), new TextRun({ text: `\t(${num})`, font: FONT, size: 20 })],
-    tabStops: [{ type: D.TabStopType.CENTER, position: 2480 }, { type: D.TabStopType.RIGHT, position: 4960 }], spacing: { before: 60, after: 60 } });
+    tabStops: [{ type: D.TabStopType.RIGHT, position: 4960 }], spacing: { before: 60, after: 60 } });
 }
 const M = {
   r: t => new D.MathRun(t),

@@ -57,6 +57,10 @@ def changed_frac(op):
 _CACHE_F = os.path.join(HERE, 'emb_cache.pkl')
 def get_cached_embedder():
     cache = pickle.load(open(_CACHE_F, 'rb')) if os.path.exists(_CACHE_F) else {}
+    _npz = os.path.join(HERE, 'emb_cache_r2.npz')
+    if not cache and os.path.exists(_npz):                # released frozen-embedding cache (revision 2)
+        X = np.load(_npz)['X']; T_ = __import__('json').load(open(os.path.join(HERE, 'emb_cache_r2_texts.json'), encoding='utf-8'))
+        cache = dict(zip(T_, X))
     state = {'model': None}
     def emb(tt):
         new = [t for t in dict.fromkeys(tt) if t not in cache]
